@@ -18,7 +18,7 @@
 //   ...next question
 //
 // *text* renders as italics (use it for case names). Each exam becomes a note in the course's
-// "Practice Exams" ring; the reader (lawlibrary/app.js) makes the choices clickable.
+// ring (JOIN_RING below, else its own "Practice Exams" ring); the reader (lawlibrary/app.js) makes the choices clickable.
 
 import fs from 'node:fs';
 import path from 'node:path';
@@ -27,6 +27,9 @@ import { fileURLToPath } from 'node:url';
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const SRC = path.join(HERE, 'lawlibrary-extras');
 const GROUP = 'Practice Exams';
+// Courses whose exams join an existing orbit ring instead of getting their own (key = the vault folder of that ring).
+// Contracts: the innermost, gold (citrine) ring, next to the study guides.
+const JOIN_RING = { contracts: 'Formal Notes/Study Guides' };
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
 const inline = (s) => esc(s).replace(/\*([^*\n]+)\*/g, '<em>$1</em>');
@@ -103,6 +106,7 @@ export function applyExtras(OUT) {
     // idempotent: drop what an earlier run added
     manifest.notes = manifest.notes.filter((n) => !(n.course === courseId && n.folder === GROUP));
     course.groups = course.groups.filter((g) => g.key !== GROUP);
+    for (const g of course.groups) g.notes = g.notes.filter((x) => !ids.includes(x));
     for (const e of exams) {
       const id = `${courseId}/${e.slug}`;
       const siblings = exams.filter((x) => x !== e).map((x) => ({ id: `${courseId}/${x.slug}`, title: x.title }));
@@ -122,7 +126,9 @@ export function applyExtras(OUT) {
       fs.writeFileSync(path.join(pdir, 'index.html'), page(`${e.title} · Walker's Law Library`, `${course.name} practice exam: ${e.questions.length} multiple-choice questions on ${topics.length} topics.`));
       added.push(`${id} (${e.questions.length} questions)`);
     }
-    if (exams.length) course.groups.push({ name: GROUP, key: GROUP, notes: ids });
+    const host = course.groups.find((g) => g.key === JOIN_RING[courseId]);
+    if (exams.length && host) host.notes.push(...ids);
+    else if (exams.length) course.groups.push({ name: GROUP, key: GROUP, notes: ids });
     course.count = manifest.notes.filter((n) => n.course === courseId).length;
   }
   fs.writeFileSync(manifestPath, JSON.stringify(manifest));
