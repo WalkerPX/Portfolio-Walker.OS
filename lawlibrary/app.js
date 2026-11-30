@@ -832,6 +832,7 @@
     const blHtml = bl.length ? `<section class="backlinks"><h4>Linked from ${bl.length} note${bl.length === 1 ? '' : 's'}</h4><ul>${bl.map((b) => `<li><a class="wl" data-note="${b.id}" href="${BASE}${b.id}/">${esc(b.title)}</a></li>`).join('')}</ul></section>` : '';
     els.doc.innerHTML = head + `<div class="d-body">${html}</div>` + blHtml;
     for (const a of els.doc.querySelectorAll('a.wl')) { const t = notesById.get(a.dataset.note); if (t) a.style.setProperty('--c', courseById.get(t.course).color); }
+    if (els.doc.querySelector('.mcq')) quizRestore(id);
     if (heading) {
       const h = els.doc.querySelector('#' + CSS.escape(heading));
       if (h) { h.scrollIntoView({ block: 'start' }); h.classList.add('flash'); }
@@ -848,6 +849,64 @@
     const id = a.dataset.note, h = a.dataset.h || (a.hash ? a.hash.slice(1) : null);
     if (id === selected && h) { const el = els.doc.querySelector('#' + CSS.escape(h)); if (el) { el.scrollIntoView({ behavior: REDUCED ? 'auto' : 'smooth', block: 'start' }); el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash'); } return; }
     openNote(id, { heading: h });
+  });
+  // ---------------------------------------------------------------- practice exams
+  // Exam notes (tools/lawlibrary-extras) render each question as .mcq with data-answer; a click locks in a choice,
+  // colours it right or wrong, shows the answer and every explanation. Answers persist per exam in localStorage.
+  const QKEY = (id) => 'wll-exam:' + id;
+  function quizLoad(id) { try { return JSON.parse(localStorage.getItem(QKEY(id)) || '{}') || {}; } catch (_) { return {}; } }
+  function quizSave(id, st) { try { localStorage.setItem(QKEY(id), JSON.stringify(st)); } catch (_) {} }
+  function quizMark(q, i) {
+    const ans = +q.dataset.answer, opts = q.querySelectorAll('.mcq-opt');
+    if (!opts[i]) return false;
+    q.classList.add('answered', i === ans ? 'got-it' : 'missed');
+    opts.forEach((li, k) => {
+      li.querySelector('.mcq-btn').disabled = true;
+      if (k === ans) li.classList.add('is-answer');
+      if (k === i) li.classList.add('is-picked', k === ans ? 'is-right' : 'is-wrong');
+    });
+    return i === ans;
+  }
+  function quizScore() {
+    const bar = els.doc.querySelector('.mcq-bar'); if (!bar) return;
+    const total = +bar.dataset.total, done = els.doc.querySelectorAll('.mcq.answered').length, right = els.doc.querySelectorAll('.mcq.got-it').length;
+    bar.querySelector('.mcq-score').textContent = `${done} / ${total} answered · ${right} correct` + (done ? ` (${Math.round((100 * right) / done)}%)` : '');
+    const fin = els.doc.querySelector('.mcq-done');
+    if (fin) {
+      fin.hidden = done < total;
+      if (done >= total) {
+        const missed = [...els.doc.querySelectorAll('.mcq.missed')].map((q) => `<a href="#${q.id}" data-q="${q.id}">${q.id.slice(1)}</a>`);
+        fin.innerHTML = `<div class="mcq-final">Final score: <strong>${right} / ${total}</strong> (${Math.round((100 * right) / total)}%)</div>`
+          + (missed.length ? `<p>Review the ones you missed: ${missed.join(', ')}</p>` : '<p>Perfect score.</p>');
+      }
+    }
+  }
+  function quizRestore(id) {
+    const st = quizLoad(id);
+    for (const [qid, i] of Object.entries(st)) { const q = els.doc.querySelector('#' + CSS.escape(qid)); if (q && q.classList.contains('mcq')) quizMark(q, +i); }
+    quizScore();
+  }
+  els.doc.addEventListener('click', (e) => {
+    const jump = e.target.closest('.mcq-done a[data-q]');
+    if (jump) { e.preventDefault(); const q = els.doc.querySelector('#' + CSS.escape(jump.dataset.q)); if (q) q.scrollIntoView({ behavior: REDUCED ? 'auto' : 'smooth', block: 'start' }); return; }
+    if (e.target.closest('.mcq-reset')) {
+      if (!selected) return;
+      quizSave(selected, {});
+      els.doc.querySelectorAll('.mcq').forEach((q) => {
+        q.classList.remove('answered', 'got-it', 'missed');
+        q.querySelectorAll('.mcq-opt').forEach((li) => { li.classList.remove('is-answer', 'is-picked', 'is-right', 'is-wrong'); li.querySelector('.mcq-btn').disabled = false; });
+      });
+      quizScore();
+      const first = els.doc.querySelector('.mcq'); if (first) first.scrollIntoView({ block: 'start' });
+      return;
+    }
+    const b = e.target.closest('.mcq-btn');
+    if (!b || b.disabled) return;
+    const q = b.closest('.mcq');
+    if (!q || q.classList.contains('answered')) return;
+    quizMark(q, +b.dataset.i);
+    if (selected) { const st = quizLoad(selected); st[q.id] = +b.dataset.i; quizSave(selected, st); }
+    quizScore();
   });
   els.doc.addEventListener('mouseover', (e) => { const a = e.target.closest('a.wl'); linkHover = a ? a.dataset.note : null; });
   els.doc.addEventListener('mouseleave', () => { linkHover = null; });

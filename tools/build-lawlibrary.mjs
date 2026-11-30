@@ -15,6 +15,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { Marked } from 'marked';
+import { applyExtras } from './lawlibrary-extras.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const SITE = path.resolve(HERE, '..');
@@ -313,8 +314,12 @@ for (const n of notes) {
   fs.writeFileSync(path.join(dir, 'index.html'), page(`${n.title} · Walker's Law Library`, desc));
 }
 
+// Pages that live in this repo, not the vault (practice exams): tools/lawlibrary-extras/
+const extras = applyExtras(OUT);
+
 const linkCount = notes.reduce((s, n) => s + n.links.size, 0);
 console.log(`Law Library built from ${SRC}`);
 for (const c of courses) console.log(`  ${c.name.padEnd(24)} ${String(c.count).padStart(4)} notes  ${c.groups.map((g) => `${g.name} (${g.notes.length})`).join(', ') || '(empty orbit)'}`);
 console.log(`  ${notes.length} notes, ${linkCount} note-to-note links, ${allUnresolved.size} unresolved targets`);
+if (extras.length) console.log(`  extras: ${extras.join(', ')}`);
 if (allUnresolved.size) console.log('  unresolved:', [...allUnresolved].sort((a, b) => b[1] - a[1]).slice(0, 15).map(([k, v]) => `${k} (${v})`).join('; '));

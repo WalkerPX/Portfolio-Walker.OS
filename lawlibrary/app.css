@@ -192,3 +192,40 @@ body.standalone #rClose { display: none; }
   .reader { animation: none; }
   .doc .flash { animation: none; }
 }
+
+/* practice exams (tools/lawlibrary-extras): click a choice -> green if right, red if wrong, explanations open */
+.doc { --ok: 111, 195, 140; --bad: 224, 108, 96; }
+.doc .mcq-bar { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 1.2em 0 0.4em; padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel-solid); font: 12px var(--mono); color: var(--ink-2); }
+.doc .mcq-reset { font: 11px var(--mono); color: var(--ink-2); background: none; border: 1px solid var(--line); border-radius: 6px; padding: 4px 10px; cursor: pointer; }
+.doc .mcq-reset:hover { color: var(--ink); border-color: rgba(233, 230, 223, 0.3); }
+.doc .mcq { margin: 1.6em 0; padding-top: 1.1em; border-top: 1px solid var(--line); scroll-margin-top: 52px; }
+.doc .mcq-h { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin-bottom: 0.3em; }
+.doc .mcq-n { font: 500 16px/1.3 var(--serif); color: var(--ink); }
+.doc .mcq-topic { font: 10px var(--mono); letter-spacing: 0.04em; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--line); color: var(--ink-3); }
+.doc .mcq.got-it .mcq-n::after { content: " \2713"; color: rgb(var(--ok)); }
+.doc .mcq.missed .mcq-n::after { content: " \2717"; color: rgb(var(--bad)); }
+.doc ol.mcq-opts { list-style: none; padding: 0; margin: 0.7em 0 0; display: grid; gap: 7px; }
+.doc .mcq-opt { margin: 0; }
+.doc .mcq-btn { display: flex; gap: 10px; align-items: flex-start; width: 100%; text-align: left; font: inherit; line-height: 1.5; color: #dedbd3; background: rgba(233, 230, 223, 0.035); border: 1px solid var(--line); border-radius: 8px; padding: 9px 12px; cursor: pointer; transition: background 0.15s, border-color 0.15s; }
+.doc .mcq-btn:hover:not(:disabled) { background: rgba(233, 230, 223, 0.08); border-color: rgba(233, 230, 223, 0.28); }
+.doc .mcq-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.doc .mcq-btn:disabled { cursor: default; }
+.doc .mcq-l { flex: none; width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; font: 500 11px var(--mono); color: var(--ink-2); border: 1px solid var(--line); margin-top: 1px; }
+.doc .mcq-t { flex: 1; min-width: 0; }
+.doc .mcq.answered .mcq-opt:not(.is-answer):not(.is-picked) .mcq-btn { opacity: 0.6; }
+.doc .mcq-opt.is-answer .mcq-btn { background: rgba(var(--ok), 0.14); border-color: rgba(var(--ok), 0.75); color: var(--ink); }
+.doc .mcq-opt.is-answer .mcq-l { background: rgb(var(--ok)); border-color: rgb(var(--ok)); color: #06140b; }
+.doc .mcq-opt.is-wrong .mcq-btn { background: rgba(var(--bad), 0.15); border-color: rgba(var(--bad), 0.8); color: var(--ink); }
+.doc .mcq-opt.is-wrong .mcq-l { background: rgb(var(--bad)); border-color: rgb(var(--bad)); color: #1a0806; }
+.doc .mcq-why { display: none; margin: 5px 0 2px 32px; padding: 6px 10px; font-size: 13.5px; line-height: 1.55; color: var(--ink-2); border-left: 2px solid rgba(var(--bad), 0.45); }
+.doc .mcq.answered .mcq-why { display: block; }
+.doc .mcq-opt.is-answer .mcq-why { border-left-color: rgba(var(--ok), 0.8); }
+.doc .mcq-why strong { color: rgb(var(--bad)); }
+.doc .mcq-opt.is-answer .mcq-why strong { color: rgb(var(--ok)); }
+.doc .mcq-done { margin: 2em 0 1em; padding: 12px 14px; border-radius: 8px; border: 1px solid rgba(var(--ok), 0.5); background: rgba(var(--ok), 0.08); }
+.doc .mcq-final { font: 500 18px var(--serif); color: var(--ink); }
+.doc .mcq-done[hidden] { display: none; }
+@media (max-width: 760px) {
+  .doc .mcq-why { margin-left: 0; }
+  .doc .mcq-bar { font-size: 11px; }
+}

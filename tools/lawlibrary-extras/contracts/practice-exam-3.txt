@@ -1,0 +1,552 @@
+title: Practice Exam 3
+intro: The hardest of the three. More questions ask for the best argument, the missing element, or the right measure of damages, and several require working through two steps of the attack plan. Every answer is based on the rules and cases from class.
+===
+topic: Which law applies
+Two farmers orally agreed that one would sell the other a used tractor for $18,000, delivery next month. Before delivery, they disagreed about whether a contract was formed and whether it had to be in writing. In working through the problem, what should a lawyer decide first?
+A) Whether the farmers had capacity to contract.
+= Incorrect. Defenses come later in the attack plan. The first question is which body of law governs formation, enforceability and terms.
+B) Whether there was consideration.
+= Incorrect. Consideration is part of formation, but the rules for formation differ depending on which law applies.
+C) Whether promissory estoppel applies.
+= Incorrect. Promissory estoppel is a fallback if there is no enforceable contract. You get there after deciding which law applies and whether a contract was formed.
+D*) Whether the UCC applies, which it does because a tractor is a good.
+= Correct. The attack plan starts with "What law applies?" Goods go to UCC Article 2. Services, land and employment go to the common law. That choice controls formation (§ 2-204), the statute of frauds (§ 2-201) and gap-fillers.
+===
+topic: Offers
+Brenda asked Carl about the price, acreage and access of his land. Carl wrote back describing the property, said he would take $1 million, and added, "I'm expecting other buyers, so you'll need to decide fast." Brenda wrote, "I accept." Carl had already sold the land. Was Carl's letter an offer?
+A) Yes, because it stated a price and described the land.
+= Incorrect. Stating a price in response to an inquiry is often just a step in negotiations. The question is whether a reasonable person would think "I accept" would close the deal.
+B*) No, because answering questions and urging a quick decision were preliminary negotiations, not an offer.
+= Correct. In *Lonergan v. Scolnick*, letters answering a buyer's questions and urging him to "decide fast" were preliminary negotiations, so there was nothing to accept.
+C) Yes, because "decide fast" created urgency, which shows intent to be bound.
+= Incorrect. In *Lonergan*, the "decide fast" language suggested that the seller was talking to others and hadn't committed to this buyer.
+D) No, because offers to sell land must be in writing.
+= Incorrect. Carl's letter was in writing. The problem is that it was not an offer.
+===
+topic: Advertisements
+A car dealer's newspaper ad announced in large type: "Brand-new sedans, $19,999 to everyone this weekend!" Barely legible fine print at the bottom said the price applied only to buyers trading in a car of the same model. A customer with no trade-in came in and demanded a sedan at $19,999. The dealer refused. Which argument best supports the customer's claim?
+A*) A misleading "bait and switch" ad can be treated as a binding offer.
+= Correct. *Izadi v. Machado Ford* held that a dealer's misleading bait-and-switch ad could be treated as an offer. That is the exception to the general rule that ads are not offers.
+B) All ads with a specific price are offers.
+= Incorrect. The general rule is that ads are invitations to deal (*Lonergan v. Scolnick*). *Izadi* is an exception for deceptive ads.
+C) The dealer is bound by its fine print, so the customer wins.
+= Incorrect. The fine print helps the dealer, not the customer. The customer's argument is that the dealer can't hide behind it.
+D) The customer relied on the ad, so the dealer is estopped.
+= Incorrect. Promissory estoppel needs a promise reasonably expected to induce reliance, and a trip to the dealership is thin reliance. The stronger theory is *Izadi*.
+===
+topic: Unilateral contracts
+Diane told Eric, "I'll pay you $1,000 if you paint my barn by Saturday." Eric bought paint and finished half the barn by Wednesday. Diane then said, "I revoke my offer." What is the legal effect of Eric's partial performance under Restatement § 45?
+A) None, because a unilateral offer can be revoked until performance is complete.
+= Incorrect. That was the classical rule. Section 45 changed it.
+B) A bilateral contract was formed, so Eric is obligated to finish.
+= Incorrect. Eric accepted by performing, not by promising. Under § 45, he is not bound to finish.
+C*) An option contract arose, so Diane can't revoke, but Eric isn't obligated to finish.
+= Correct. Under § 45, beginning performance of a unilateral offer creates an option. Diane's duty is conditional on Eric's completing the work on time, but she can't revoke while he finishes.
+D) Diane must pay $500 because Eric did half the work.
+= Incorrect. Eric earns the $1,000 by completing performance. Paying for half the work would be a restitution theory, not the contract.
+===
+topic: Mirror-image rule
+A contractor offered to repave a parking lot for $50,000. The owner signed and returned the offer with this added line: "Work to start by June 1." The offer had said nothing about a start date. The contractor never responded and later refused to do the work. Under the common law, was a contract formed?
+A) Yes, because the owner signed the contractor's offer.
+= Incorrect. The owner's signature came with an added term.
+B) Yes, because the added term was minor and reasonable.
+= Incorrect. Under the common law, any material variance turns an acceptance into a counteroffer. Minor additions are not automatically allowed as they are under § 2-207.
+C*) No, because a reply that adds a term is a counteroffer under the mirror-image rule, and the contractor never accepted it.
+= Correct. At common law, an acceptance must mirror the offer. Adding a start date made the owner's reply a counteroffer, which the contractor never accepted.
+D) No, because paving contracts must be in writing.
+= Incorrect. Paving a lot is a service contract performable within a year, so it isn't within the statute of frauds.
+===
+topic: UCC open terms
+A bakery and a flour mill, both merchants, agreed in writing that the mill would deliver 200 tons of flour in March. Both intended to be bound, but they forgot to set a price. The mill delivered and the bakery refused to pay, arguing there was no contract because the price was missing. What result?
+A*) A contract exists, and the court will supply a reasonable price, because the UCC allows open terms when the parties intended to contract.
+= Correct. Under UCC § 2-204, a contract doesn't fail for indefiniteness if the parties intended to make one and there is a reasonably certain basis for a remedy. The UCC's gap-fillers supply missing terms like price.
+B) No contract, because price is an essential term.
+= Incorrect. At common law a missing price can be fatal (*Walker v. Keith*), but the UCC is more forgiving for goods when intent is clear.
+C) No contract, because the parties didn't agree on all terms.
+= Incorrect. Agreement on every term isn't required under the UCC.
+D) A contract exists, at whatever price the mill names.
+= Incorrect. The UCC supplies a reasonable price, not one set by one side alone.
+===
+topic: Consideration
+A recycling company produced a byproduct called "Aggro" that it would otherwise have to pay to dispose of. It promised a paving contractor "free Aggro" for a school project. The contractor hauled it away and used it. The Aggro turned out to be defective, and the contractor sued for breach. The recycler argued the promise was a gift and lacked consideration. What result?
+A) The recycler wins, because the Aggro was free.
+= Incorrect. Calling something "free" doesn't decide whether there was a bargain.
+B) The recycler wins, because hauling the Aggro was only a condition of a gift.
+= Incorrect. Unlike a typical conditional gift, the recycler wanted the material hauled away. That was the point of the deal.
+C) The contractor wins, because it relied on the promise.
+= Incorrect. Reliance would matter for promissory estoppel, but here there is real consideration.
+D*) The contractor wins, because taking the Aggro saved the recycler disposal costs, so the exchange was bargained for.
+= Correct. In *Pennsy Supply v. American Ash Recycling*, "free" AggRite was not a gift. Removing it saved the supplier disposal costs, so it was bargained-for consideration.
+===
+topic: Charitable pledges
+In a letter, a famous civil-rights leader told a university that he was placing his papers in its custody and that "it is my intention" that they become its property at his death. The university then catalogued and cared for the papers for decades. After his death, his estate sued to get them back. Which statement is most accurate?
+A) The estate wins, because the letter showed only an intention, not a promise.
+= Incorrect. The language was arguably a promise, and the question was for the jury.
+B*) A jury could find the letter was an enforceable charitable pledge, supported by consideration or reliance.
+= Correct. *King v. Trustees of Boston University* held that a jury could find Dr. King's letter promised his papers to the university as an enforceable charitable pledge, supported by consideration or reliance. The question was properly left to the jury.
+C) The university wins automatically, because charitable pledges never need consideration or reliance.
+= Incorrect. Section 90(2) relaxes the reliance requirement, but there still must be a promise.
+D) The estate wins, because gifts of property must be completed by delivery of title.
+= Incorrect. The question was whether there was an enforceable promise, which was for the jury.
+===
+topic: Promissory estoppel: remedy
+A car manufacturer's regional manager mistakenly assured a group of investors that their application for a dealership would be approved. Relying on this, they bought land and hired staff, spending $230,000. The manufacturer then denied the application. The investors won on promissory estoppel. What damages are they most likely to receive?
+A*) Their out-of-pocket reliance losses of $230,000.
+= Correct. In *Walser v. Toyota Motor Sales*, would-be Lexus dealers who won on promissory estoppel were properly limited to out-of-pocket reliance damages, not the profits the dealership would have earned.
+B) The profits the dealership would have earned.
+= Incorrect. The remedy for promissory estoppel may be limited as justice requires. *Walser* refused lost profits.
+C) Nothing, because the manager's assurance was a mistake.
+= Incorrect. A mistaken promise can still support promissory estoppel if reliance was reasonable.
+D) Punitive damages, because the manufacturer's assurances were false.
+= Incorrect. Punitive damages aren't available for promissory estoppel based on a mistaken assurance.
+===
+topic: Firm offers
+A seller of industrial pumps, a merchant, received a buyer's purchase order form. The form included a pre-printed clause: "Seller agrees that this quote will remain open for 60 days." The seller signed only at the bottom of the form. Two weeks later, the seller revoked. Is the revocation effective?
+A) No, because a signed firm offer by a merchant is irrevocable.
+= Incorrect. When the assurance appears on a form supplied by the offeree, it must be separately signed by the offeror.
+B) No, because 60 days is within the three-month limit.
+= Incorrect. The time limit is satisfied, but the separate-signature requirement isn't.
+C) Yes, because firm offers apply only to sellers.
+= Incorrect. Section 2-205 applies to an offer by a merchant to buy or sell.
+D*) Yes, because a firm offer term on the offeree's form must be separately signed by the offeror.
+= Correct. Under § 2-205, if the assurance of irrevocability is on a form supplied by the offeree, it must be separately signed by the offeror. A single signature at the bottom isn't enough.
+===
+topic: Promissory restitution
+A lifeguard rescued a wealthy swimmer from drowning. Afterward, the swimmer promised to pay her $1 million. The lifeguard had been on duty and had received her regular wage. Under Restatement § 86, which is the swimmer's strongest argument?
+A) Past consideration is no consideration, so § 86 never applies to rescues.
+= Incorrect. *Webb v. McGowin* applied the material-benefit rule to a rescue.
+B*) The promise isn't binding to the extent it is disproportionate to the benefit, and the lifeguard may have been compensated already.
+= Correct. Under § 86(2), a promise for a past benefit isn't binding if the benefit was conferred as a gift or the promisor wasn't otherwise unjustly enriched, or to the extent its value is disproportionate to the benefit.
+C) The lifeguard didn't rely on the promise.
+= Incorrect. Section 86 doesn't require reliance.
+D) Only family members can recover under § 86.
+= Incorrect. There is no family requirement. *Webb* involved an employee.
+===
+topic: Restitution
+After threatening to harm himself, a man was involuntarily committed to a hospital under a court order and treated for several days. He signed a form agreeing to pay, but he argued he was in no condition to consent and the form was invalid. The hospital sued for its charges. What result?
+A) The man wins, because the form was invalid.
+= Incorrect. The hospital's claim doesn't depend on the form.
+B) The man wins, because he didn't request the services.
+= Incorrect. Restitution can apply even when the defendant didn't request the services.
+C*) The hospital recovers the reasonable value of the necessary services, whatever the form's validity.
+= Correct. In *Credit Bureau Enterprises v. Pelo*, a man hospitalized under a court order had to pay the reasonable value of the necessary services in restitution (a contract implied in law).
+D) The hospital recovers its full charges under the form.
+= Incorrect. The recovery is the reasonable value, not the form's price.
+===
+topic: Restitution and express contracts
+University students paid tuition for a semester. When a pandemic forced classes online midway, they sued for partial refunds. No written document expressly promised in-person classes, but the school's materials and tuition differences suggested it. Which claims are likely to survive a motion to dismiss?
+A) Breach of an express contract only.
+= Incorrect. Nothing in the materials made in-person instruction an explicit term.
+B*) Breach of an implied-in-fact contract and restitution, but not breach of an express contract.
+= Correct. In *Shaffer v. George Washington University*, the students stated claims for implied-in-fact contract and unjust enrichment, but not for express contract.
+C) No claims, because a pandemic excuses performance.
+= Incorrect. Impracticability might come up on remand, but it didn't defeat the claims at the pleading stage.
+D) Restitution only, because there was no contract of any kind.
+= Incorrect. The court found a plausible implied-in-fact contract.
+===
+topic: Restitution for the breaching party
+Frank agreed to buy a sandwich shop for $50,000 and paid $25,000 up front. He ran the shop for a season, then defaulted. The seller took the shop back. Frank's breach caused the seller $10,000 in harm. Under Restatement § 374, can Frank recover anything?
+A) No, because a breaching party forfeits everything it paid.
+= Incorrect. That was the old forfeiture rule, which many courts have rejected.
+B) Yes, all $25,000, because the seller got the shop back.
+= Incorrect. The seller is entitled to offset the harm Frank's breach caused.
+C) No, because Frank had the use of the shop.
+= Incorrect. The value of his use can be part of the offset, but it doesn't bar recovery entirely.
+D*) Yes, the amount by which his payments exceed the harm his breach caused, here $15,000.
+= Correct. *Lancellotti v. Thomas* adopted § 374: a breaching party may recover the benefit it conferred in excess of the loss its breach caused.
+===
+topic: Battle of the forms
+A buyer sent a purchase order for 300 valves. The seller, a merchant, replied with a form that said "We accept your order," but added a term the buyer's form didn't have. The seller's form didn't say its acceptance was conditional on the buyer agreeing to the new term. Was a contract formed?
+A*) Yes, because under § 2-207(1) a definite expression of acceptance works even if it states additional terms.
+= Correct. Section 2-207(1) rejects the mirror-image rule for goods. A definite and seasonable expression of acceptance is an acceptance unless it is expressly conditional on assent to the new terms.
+B) No, because the acceptance didn't mirror the offer.
+= Incorrect. That is the common law rule, which § 2-207 changed for goods.
+C) No, because both parties must sign the same form.
+= Incorrect. There is no such requirement.
+D) Yes, and the seller's added term automatically becomes part of the contract.
+= Incorrect. Whether the added term becomes part of the contract is a separate question under § 2-207(2).
+===
+topic: Good faith
+Under *Seidenberg v. Summit Bank*, which situation is NOT one of the three categories where courts have successfully invoked the implied covenant of good faith and fair dealing?
+A) Implying a term needed to protect the parties' reasonable expectations.
+= Incorrect. This is the first category, illustrated by *Wood* and *Leibel*.
+B) A pretextual or bad-faith termination.
+= Incorrect. This is the second category, illustrated by *Seidenberg* itself.
+C*) Overriding an express term that one party now finds unfair.
+= Correct. The covenant doesn't override express terms. The three categories are implying necessary terms, bad-faith or pretextual termination, and the exercise of contractual discretion.
+D) Limiting the exercise of discretion granted by the contract.
+= Incorrect. This is the third category, illustrated by *Locke v. Warner Bros.*
+===
+topic: Statute of frauds: categories
+Which of the following oral agreements is within the statute of frauds?
+A) An agreement to tutor a student for six months for $3,000.
+= Incorrect. It can be performed within a year and isn't a sale of goods.
+B) An agreement to sell a used bicycle for $300.
+= Incorrect. A sale of goods is covered only if the price is $500 or more.
+C) An agreement to employ someone "for life."
+= Incorrect. A lifetime contract could be fully performed within a year if the employee dies, so it is traditionally outside the one-year provision.
+D*) A promise by a parent to pay her adult son's debt to a bank if he doesn't.
+= Correct. A promise to answer for the debt of another (suretyship) is within the statute. The other categories are marriage, land, contracts that can't be performed within a year, and goods of $500 or more.
+===
+topic: Statute of frauds: UCC exceptions
+A buyer ordered by phone 500 specially designed containers bearing its logo for $25,000. The seller, which couldn't sell them to anyone else, made 300 before the buyer cancelled. Nothing was in writing. Can the seller enforce the contract?
+A*) Yes, because the goods were specially manufactured, not suitable for sale to others, and the seller had substantially begun making them.
+= Correct. Under § 2-201(3)(a), the specially manufactured goods exception makes an oral contract enforceable when these conditions are met.
+B) No, because a $25,000 sale of goods must be in writing.
+= Incorrect. The specially manufactured goods exception applies.
+C) Only to the extent of the 300 containers already made.
+= Incorrect. The exception isn't limited to goods already finished.
+D) No, because the buyer cancelled before delivery.
+= Incorrect. Cancellation was a breach.
+===
+topic: Statute of frauds: UCC exceptions
+A seller sued a buyer for breach of an oral contract for 1,000 bags of fertilizer at $20 each. In its answer and at deposition, the buyer admitted it had agreed to buy 600 bags but claimed it was never more. The buyer argued the statute of frauds barred enforcement. What result?
+A) Barred entirely, because there was no signed writing.
+= Incorrect. Admitting the contract in court satisfies the statute.
+B) Enforceable for 1,000 bags, because the buyer admitted a contract.
+= Incorrect. The admission exception enforces the contract only up to the quantity admitted.
+C*) Enforceable for 600 bags, because the buyer admitted in court that a contract was made for that quantity.
+= Correct. Under § 2-201(3)(b), a party who admits in pleadings, testimony or otherwise in court that a contract was made is bound up to the quantity admitted.
+D) Enforceable for 1,000 bags, because the seller performed.
+= Incorrect. Nothing shows the seller delivered, and the admission exception is limited to the admitted quantity.
+===
+topic: Statute of frauds: land
+Owners orally agreed to sell a lot to buyers. With the owners' knowledge, the buyers moved onto the lot, installed utilities and built a house. Under the modern approach in *Beaver v. Brumlow*, which fact best supports enforcement despite the statute of frauds?
+A) The buyers' promise to pay was oral.
+= Incorrect. An oral promise to pay is what the statute requires to be in writing.
+B*) The buyers took possession and made substantial improvements in reliance on the agreement.
+= Correct. *Beaver v. Brumlow* specifically enforced an oral land sale where the buyers took possession and spent about $85,000 on improvements in reliance.
+C) The owners never complained.
+= Incorrect. Silence helps, but the key facts are possession and improvements.
+D) The buyers intended to pay the full price.
+= Incorrect. Intent alone doesn't satisfy the part-performance exception.
+===
+topic: Parol evidence: later modifications
+A signed, fully integrated supply contract set the price at $100 per unit. Three months later, the parties orally agreed to raise the price to $110. When the buyer later refused to pay the higher price, it argued the parol evidence rule excluded evidence of the oral modification. What result?
+A*) The evidence is admissible, because the parol evidence rule doesn't bar later agreements.
+= Correct. The parol evidence rule bars prior and contemporaneous agreements that contradict an integrated writing. It doesn't bar evidence of a later modification.
+B) The evidence is barred, because the writing is fully integrated.
+= Incorrect. Full integration matters only for agreements made before or at signing.
+C) The evidence is barred, because it contradicts the price term.
+= Incorrect. Contradiction is the test only for prior or contemporaneous agreements.
+D) The evidence is admissible only if the buyer committed fraud.
+= Incorrect. Later modifications are outside the rule without regard to fraud.
+===
+topic: Parol evidence: fraud
+A buyer signed a fully integrated contract to buy a machine. The buyer then claimed the seller fraudulently told her, before signing, that the machine had passed an inspection that it hadn't. In a jurisdiction that follows the majority rule, is evidence of the statement admissible?
+A) No, because the writing is fully integrated.
+= Incorrect. Fraud evidence is not barred by integration under the majority rule.
+B) No, because the statement contradicts the writing.
+= Incorrect. That is the restrictive minority rule of *Sherrodd*.
+C*) Yes, because most courts and the Restatement allow evidence of fraud to show the contract is voidable, even if it contradicts the writing.
+= Correct. *Sherrodd v. Morrison-Knudsen* represents the minority, restrictive approach. Most courts admit fraud evidence to show voidability.
+D) Yes, but only to interpret the price term.
+= Incorrect. The evidence is admitted to show fraud, not to interpret a term.
+===
+topic: Capacity: minors
+Gina, age 17, moved out of her parents' home and rented an apartment for $900 a month, the going rate. After three months she moved out and refused to pay the rest of the lease, citing her minority. Which statement is most accurate?
+A) She owes nothing, because a minor's contract is void.
+= Incorrect. A minor's contract is voidable, not void.
+B) She owes the full lease, because she rented voluntarily.
+= Incorrect. A minor can usually disaffirm.
+C) She owes the full lease, because she was close to 18.
+= Incorrect. Being close to majority doesn't remove the power to disaffirm.
+D*) She can disaffirm, but she may be liable for the reasonable value of shelter actually provided as a necessary.
+= Correct. Minors can disaffirm their contracts, but they are liable for the reasonable value of necessaries, like shelter, actually furnished.
+===
+topic: Capacity: adjudicated incompetence
+A court had appointed a guardian for Hector after finding him mentally incompetent. Later, without the guardian's knowledge, Hector signed a contract to sell his car. What is the status of the contract?
+A) Voidable, only if the buyer knew of his condition.
+= Incorrect. That is the rule for the volitional test when there is no adjudication.
+B*) Void, because a person adjudicated incompetent lacks capacity to contract.
+= Correct. A person adjudicated incompetent and placed under guardianship has no capacity to contract, so the contract is void.
+C) Valid, if the price was fair.
+= Incorrect. Fairness doesn't cure adjudicated incapacity.
+D) Voidable only if he can show he didn't understand the deal.
+= Incorrect. The cognitive test applies when there was no prior adjudication.
+===
+topic: Duress
+A contractor claims it was forced to accept a low settlement because the owner withheld payment. Which additional fact would most weaken the contractor's economic duress claim?
+A) The owner knew the contractor was in financial trouble.
+= Incorrect. That strengthens the claim, as in *Totem Marine*.
+B*) The contractor had a line of credit that would have carried it through a lawsuit.
+= Correct. Economic duress requires that the victim had no reasonable alternative. A ready source of funds suggests suing was a reasonable alternative.
+C) The settlement was far below the amount owed.
+= Incorrect. A low amount is consistent with duress.
+D) The owner demanded an answer within 24 hours.
+= Incorrect. Time pressure strengthens the claim.
+===
+topic: Undue influence
+A party seeking to avoid a contract for undue influence proves that the deal was concluded at an unusual time, that she was given no chance to consult a lawyer, and that she was in a weakened state. The other side argues she didn't prove all seven *Odorizzi* factors. What is the best response?
+A) The factors are mandatory, so she loses.
+= Incorrect. The *Odorizzi* factors are indicators, not elements.
+B) Undue influence requires a family or fiduciary relationship.
+= Incorrect. Undue influence doesn't require a special relationship. *Odorizzi* involved school officials.
+C) She doesn't need to show susceptibility.
+= Incorrect. Undue susceptibility is part of the doctrine.
+D*) Not all factors are required; the court looks at the totality to decide whether there was excessive pressure on a susceptible person.
+= Correct. The *Odorizzi* factors indicate excessive pressure, but not all are required (Note 2). The elements are unfair persuasion and undue susceptibility, among others.
+===
+topic: Misrepresentation
+A seller of a boat falsely told a buyer the engine had been rebuilt. Before buying, the buyer had a mechanic inspect the boat, and the mechanic told the buyer the engine had not been rebuilt. The buyer bought anyway and now seeks to rescind for fraud. Which element is the buyer most likely missing?
+A*) Justified reliance, because the buyer knew the truth before buying.
+= Correct. Fraud in the inducement requires that the misrepresentation induced assent with justified reliance. A buyer who knew the statement was false didn't rely on it.
+B) A misrepresentation, because the seller's statement was true.
+= Incorrect. The facts say the statement was false.
+C) Intent, because the seller didn't mean to deceive.
+= Incorrect. The facts suggest a knowing misstatement.
+D) Materiality, because engine condition doesn't matter.
+= Incorrect. Engine condition is material in a boat sale.
+===
+topic: Nondisclosure
+Under the modern view (Restatement § 161), nondisclosure is treated as an assertion that a fact doesn't exist in certain situations. Which of the following is NOT one of them?
+A) The party knows disclosure would correct a mistake of the other party about a basic assumption, and nondisclosure would be a failure to act in good faith.
+= Incorrect. This is one of the § 161 categories.
+B) The party actively conceals the fact.
+= Incorrect. Concealment is treated as an assertion.
+C*) The party knows general market information that the other side could learn as easily.
+= Correct. Market information like that in *Laidlaw v. Organ* doesn't trigger a duty to disclose. Section 161 covers concealment, correcting a mistake, relationships of trust, and statutory duties.
+D) The parties are in a relationship of trust and confidence.
+= Incorrect. A relationship of trust creates a duty to disclose.
+===
+topic: Unconscionability
+A court finds that one clause in a consumer contract is unconscionable but the rest of the contract is fair. What may the court do?
+A) Only refuse to enforce the entire contract.
+= Incorrect. The court has more options.
+B) Rewrite the contract to make it fair.
+= Incorrect. The court doesn't rewrite the parties' bargain.
+C*) Refuse to enforce the contract, enforce the rest without the clause, or limit the clause to avoid an unconscionable result.
+= Correct. Under Restatement § 208 and UCC § 2-302, the court may refuse to enforce the contract, strike the clause, or limit its application.
+D) Send the question to the jury.
+= Incorrect. Unconscionability is decided by the court as a matter of law.
+===
+topic: Unconscionability
+In *Williams v. Walker-Thomas Furniture*, the store sold household goods under contracts with a cross-collateral clause. What did the D.C. Circuit actually hold?
+A*) Unconscionability was an available defense, and the case was remanded for findings.
+= Correct. The court defined unconscionability and held it could be a defense, but it didn't decide that the contract was unconscionable. It remanded for a hearing.
+B) The contract was unconscionable and void.
+= Incorrect. The court didn't reach that conclusion.
+C) Cross-collateral clauses are illegal.
+= Incorrect. The court didn't hold these clauses illegal.
+D) The buyer lost because she signed.
+= Incorrect. The court reversed and remanded.
+===
+topic: Mutual mistake
+Before buying a painting at a yard sale for $50, a buyer said, "I have no idea who painted this, but I'll take the chance." It turned out to be a valuable original. The seller seeks to rescind for mutual mistake. What is the buyer's best argument?
+A) There was no mistake, because the buyer suspected it might be valuable.
+= Incorrect. Both parties were unsure. The issue is who bore the risk.
+B*) The seller bore the risk, because both parties knowingly treated their limited knowledge as sufficient (conscious ignorance).
+= Correct. Under § 154(b), a party bears the risk when it is aware that its knowledge is limited but treats it as enough. The seller sold knowing she didn't know the painter.
+C) Mistakes about value are never grounds for rescission.
+= Incorrect. Courts look at risk allocation rather than a nature/value test (*Lenawee*).
+D) The buyer was a good-faith purchaser.
+= Incorrect. That doesn't answer whether the seller can rescind for mistake.
+===
+topic: Unilateral mistake
+A contractor submitted a bid for $500,000 that left out a $200,000 item because of a clerical error. The owner's engineer, who estimated the job at $700,000, noticed that the bid was far too low but accepted it anyway. The contractor seeks to avoid the contract. What is its best argument?
+A) Its mistake was in good faith.
+= Incorrect. Good faith alone isn't enough.
+B) The bid was too low to be enforced.
+= Incorrect. Courts don't review adequacy.
+C) The contract was unconscionable because the owner benefited.
+= Incorrect. An owner's benefit doesn't make the contract unconscionable on its own.
+D*) The owner had reason to know of the mistake.
+= Correct. Unilateral mistake requires the basic elements plus either unconscionable enforcement or that the other party had reason to know of or caused the mistake.
+===
+topic: Frustration of purpose
+In *Krell v. Henry*, a man who rented rooms to watch a coronation procession was excused when it was postponed. In *Mel Frank Tool v. Di-Chem*, a tenant whose warehouse could no longer hold hazardous chemicals was not excused. What best explains the different results?
+A) In *Krell*, the tenant had already paid part of the rent.
+= Incorrect. Payment wasn't the reason for the result. The doctrine turns on how badly the event damaged the value of the deal.
+B) In *Mel Frank*, the ordinance was foreseeable, while in *Krell*, the postponement was not.
+= Incorrect. Foreseeability matters to whether the risk was assumed, but the decisive difference in these two cases is how much value remained.
+C) In *Krell*, a government regulation caused the event.
+= Incorrect. It was *Mel Frank* that involved a new ordinance. The postponement in *Krell* wasn't a regulation.
+D*) In *Krell*, the procession was the foundation of the contract and its cancellation left the rooms virtually worthless to the renter, while in *Mel Frank*, the warehouse still had serviceable uses.
+= Correct. Frustration requires that the principal purpose, known to both parties, be substantially frustrated, so the contract is "virtually worthless." The *Mel Frank* warehouse could still be put to other uses.
+===
+topic: Impracticability
+Which of the following fact patterns most strongly supports excusing a party's performance?
+A) A supplier's costs rose 30% because of ordinary inflation over a five-year contract.
+= Incorrect. Increased cost alone isn't enough. Ordinary inflation is a risk every long-term contract carries.
+B*) The music hall that was the subject of a rental contract burned down without either party's fault before the first performance.
+= Correct. When something essential to performance is destroyed without fault, the contract is excused because it rested on that thing's continued existence (*Taylor v. Caldwell*).
+C) A buyer under a long-term, fixed-price, take-or-pay contract saw the market price collapse.
+= Incorrect. A fixed-price, take-or-pay structure allocates market risk to the buyer (*Hemlock Semiconductor v. Solarworld*).
+D) A seller concluded the deal was no longer profitable after a competitor cut prices.
+= Incorrect. A bad bargain is not impracticability. The party bears the ordinary risks of the market.
+===
+topic: Impracticability
+A manufacturer's only plant was shut down for three months by a fire. Investigators found the fire started because the manufacturer had ignored repeated warnings to repair faulty wiring. The manufacturer missed its delivery dates and claims impracticability. What is the likely result?
+A) Excused, because a fire is a classic supervening event.
+= Incorrect. A fire can be a supervening event, but only if it happened without the party's fault.
+B) Excused, because fires are unforeseeable.
+= Incorrect. Foreseeability isn't the problem here. The manufacturer's own fault is.
+C*) Not excused, because impracticability is not available when the event was caused by the party's own fault.
+= Correct. Impracticability requires a supervening event, a basic assumption that it wouldn't happen, no fault of the party seeking excuse, and no assumption of the risk. The manufacturer caused the fire.
+D) Not excused, because impracticability applies only to contracts for land.
+= Incorrect. Impracticability applies to all contracts, and the UCC has its own version for goods.
+===
+topic: Express conditions
+A sublease stated: "It is a condition precedent to the effectiveness of this agreement that Landlord's written consent be delivered to Subtenant by February 25. If it is not, this agreement shall be deemed null and void." The landlord's consent was given by phone on February 25 and in writing on March 1. How should a court treat the clause?
+A*) As an express condition requiring strict compliance, so the agreement never became effective.
+= Correct. Language like "condition precedent" and "null and void" clearly creates an express condition. Strict compliance is required, and substantial performance (phone notice) doesn't count (*Oppenheimer v. Oppenheim, Appel, Dixon*).
+B) As a promise, so the late delivery gives rise only to a claim for damages.
+= Incorrect. Courts read doubtful language as a promise (§ 227), but this language isn't doubtful.
+C) As a constructive condition, satisfied by substantial performance.
+= Incorrect. Constructive conditions are supplied by courts. This condition was expressly created by the parties.
+D) As unenforceable, because conditions that cause forfeiture are void.
+= Incorrect. Courts may excuse a condition to avoid disproportionate forfeiture, but clear express conditions are enforceable.
+===
+topic: Waiver
+A contract required a buyer to give written notice of any defects within 10 days of delivery. On day 8, the buyer phoned the seller about a defect. The seller said, "No need to send anything in writing. We'll take care of it." The seller later refused to repair, pointing out that the buyer never gave written notice. What result?
+A) The seller wins, because express conditions require strict compliance.
+= Incorrect. Express conditions can be excused, including by waiver.
+B*) The buyer wins, because the seller waived the written-notice requirement, which was not a material part of the exchange.
+= Correct. A party may waive a condition that isn't a material part of the agreed exchange. The seller's statement excused written notice.
+C) The seller wins, because a waiver must be in writing.
+= Incorrect. A waiver can be oral or by conduct.
+D) The buyer wins, because phone notice was substantial performance.
+= Incorrect. Substantial performance doesn't satisfy an express condition. The buyer's theory is waiver.
+===
+topic: Substantial performance
+A builder deviated from a construction contract's specifications. In deciding whether the builder substantially performed, which fact weighs most heavily against it?
+A*) The builder knowingly substituted cheaper materials to save money.
+= Correct. The factors include the reason for the non-performance. *Jacob & Youngs v. Kent* stressed that the builder's omission was neither fraudulent nor willful: "the willful transgressor must accept the penalty of his transgression."
+B) Fixing the deviation would require expensive demolition.
+= Incorrect. A high cost of cure supports substantial performance and measuring damages by diminution in value.
+C) The substituted materials were of equal quality.
+= Incorrect. Equal quality supports the builder.
+D) The owner didn't discover the deviation until after the walls were closed.
+= Incorrect. When the owner discovered it isn't one of the factors. If anything, it makes a cure more costly.
+===
+topic: Material and total breach
+Under a contract to deliver monthly shipments, a buyer failed to pay for one shipment, a material breach. The seller, angry, wants to cancel the whole contract immediately and sue for all future profits. What is the seller's most appropriate course?
+A) Cancel immediately, because any material breach is a total breach.
+= Incorrect. A material breach becomes total only if it isn't cured within a reasonable time.
+B) Keep shipping and sue only for the missed payment.
+= Incorrect. The seller doesn't have to keep performing. After a material breach it may suspend.
+C) Do nothing until the end of the contract term.
+= Incorrect. The seller has rights now.
+D*) Suspend further shipments and give the buyer a reasonable chance to cure. If the breach isn't cured, treat it as total and terminate.
+= Correct. Breaches run from partial (damages only) to material (suspend and allow cure) to total (terminate). In *Sackett v. Spindler*, the seller could terminate only after the buyer's repeated failures made the breach total.
+===
+topic: Repudiation remedies
+Two months before delivery, a seller of goods told its buyer, clearly and unequivocally, that it would not deliver. The buyer isn't sure whether it must wait for the delivery date before doing anything. What are the buyer's options?
+A) It must wait until the delivery date to see if the seller performs.
+= Incorrect. An anticipatory repudiation is treated as a total breach. The buyer doesn't have to wait.
+B) It can only seek a court order compelling the seller to deliver.
+= Incorrect. Specific performance is an exceptional remedy. The buyer has ordinary remedies too.
+C*) It may suspend its own performance and sue immediately, or wait a commercially reasonable time for the seller to perform.
+= Correct. The injured party may treat the repudiation as a total breach, suspend, cancel and sue right away, or wait a commercially reasonable time and urge performance (UCC § 2-610). Either way, it must still mitigate.
+D) It may recover only nominal damages until the delivery date passes.
+= Incorrect. A repudiation lets the buyer recover full damages.
+===
+topic: Adequate assurance
+A seller learned that its buyer had missed payments to other suppliers, giving it reasonable grounds for insecurity. The seller's sales manager called the buyer and asked for "some kind of assurance." The buyer said nothing useful. The seller stopped shipping and declared the contract repudiated. Was that proper under § 2-609?
+A*) Probably not, because § 2-609 requires a written demand for adequate assurance.
+= Correct. Under § 2-609, a party with reasonable grounds for insecurity may demand adequate assurance in writing. Failure to respond to a proper demand within a reasonable time (no more than 30 days) is a repudiation (*Hornell Brewing v. Spry*).
+B) Yes, because the buyer failed to respond.
+= Incorrect. A non-response counts as repudiation only after a proper written demand.
+C) Yes, because reasonable insecurity alone justifies termination.
+= Incorrect. Insecurity justifies a demand, not termination.
+D) No, because only buyers may demand assurance.
+= Incorrect. Either party with reasonable grounds for insecurity may demand assurance.
+===
+topic: Expectation damages
+A contractor agreed to build a garage for $50,000. Its total costs would have been $40,000. After it had spent $15,000, the owner repudiated. The contractor saved the remaining $25,000 of costs and had no other losses. The owner had paid nothing. What are the contractor's expectation damages under § 347?
+A) $50,000, the contract price.
+= Incorrect. That ignores the $25,000 of costs the contractor avoided by not finishing.
+B) $10,000, its lost profit only.
+= Incorrect. That ignores the $15,000 the contractor already spent, which it would have recovered from the price.
+C) $15,000, its costs so far.
+= Incorrect. That is reliance, not expectation. It leaves out the profit.
+D*) $25,000: the $50,000 loss in value minus the $25,000 cost avoided.
+= Correct. Under § 347, damages equal loss in value plus other loss minus cost avoided minus loss avoided: $50,000 − $25,000 = $25,000. That equals the $15,000 spent plus the $10,000 profit.
+===
+topic: Certainty
+A telemarketing vendor understaffed its call center, breaching its contract with a floral company. As a result, the floral company lost a lucrative contract with a third party, and it sued the vendor for two years of lost net profits on that third-party contract. When can it recover them?
+A) Never, because profits from a contract with a third party are always too speculative.
+= Incorrect. *Florafax* allowed exactly these profits.
+B*) When the lost profits were foreseeable, proved with reasonable certainty, and caused by the breach.
+= Correct. In *Florafax v. GTE Market Resources*, the client recovered two years of lost net profits on a third-party contract because they were foreseeable, reasonably certain and caused by the breach.
+C) Always, because the vendor breached.
+= Incorrect. Lost profits must satisfy the limits of foreseeability, certainty and causation.
+D) Only if the contract with the vendor named the third party.
+= Incorrect. That isn't required. What matters is whether the vendor had reason to foresee the loss.
+===
+topic: Emotional distress
+A couple hired a contractor to build their "dream house." Because of the contractor's negligent work, the house leaked everywhere, and the couple suffered real anxiety and distress. They sued for the cost of repairs and for emotional distress. What can they recover?
+A) Repair costs and emotional distress damages, because the house was their dream home.
+= Incorrect. Calling it a dream home doesn't make emotional security the essence of a construction contract.
+B) Repair costs and emotional distress damages, because the contractor was negligent.
+= Incorrect. Negligent performance of a contract doesn't create a separate tort recovery for distress here.
+C*) Repair costs, but not emotional distress damages, because distress damages are generally unavailable unless emotional concerns are the essence of the contract.
+= Correct. *Erlich v. Menezes* allowed repair costs but denied emotional distress damages under either a contract or a tort theory.
+D) Nothing, because the couple can't prove the exact amount of their distress.
+= Incorrect. Repair costs are recoverable. Distress damages fail for a different reason.
+===
+topic: Specific performance
+Developers promised a department store a lease in their planned shopping center, on terms as favorable as other major stores received, if the store supported their rezoning application. The store did, the rezoning was granted, and the developers then refused to give the store a lease. The store sought specific performance. What result?
+A) Denied, because a lease on "terms as favorable" is too indefinite to enforce.
+= Incorrect. The court found the terms definite enough, because they could be measured against the leases of other major stores.
+B) Denied, because damages are always adequate for commercial leases.
+= Incorrect. Damages were inadequate because the store's losses from being shut out of the center were hard to measure.
+C*) Granted, because damages were inadequate and the terms were definite enough to frame and supervise an order.
+= Correct. In *City Stores v. Ammerman*, the court ordered the developers to give the store a lease on terms as favorable as the other major stores got.
+D) Granted, but only if the store paid the developers' rezoning costs.
+= Incorrect. There was no such condition.
+===
+topic: Specific performance: land
+A seller refused to convey a house under a valid contract of sale. The buyer sued for specific performance. The seller argued that money damages would be adequate because there were many similar houses on the market. What result?
+A) Specific performance denied, because similar houses are available.
+= Incorrect. Land is presumed unique, so the availability of similar houses doesn't make damages adequate.
+B*) Specific performance granted, because land is presumed unique, so damages are inadequate.
+= Correct. Specific performance requires inadequate damages. Each parcel of land is presumed unique, which satisfies that requirement.
+C) Damages only, because the buyer can buy another house.
+= Incorrect. That ignores the presumption that land is unique.
+D) Specific performance only if the buyer has already paid the price.
+= Incorrect. Payment isn't a prerequisite. The buyer must be ready to perform.
+===
+topic: Liquidated damages
+A $1 million contract to build a warehouse provided that the builder would pay "$100,000 per day for each day of delay." When the contract was made, the owner's likely harm from delay was easy to estimate at about $1,000 per day in lost rent. The builder finished ten days late. Is the clause enforceable?
+A*) No, because the amount is unreasonably large in light of the anticipated loss, which was easy to prove, so it is a penalty.
+= Correct. Under Restatement § 356 and UCC § 2-718, a liquidated damages clause is enforceable only if the amount is reasonable in light of the anticipated or actual loss and the difficulty of proof. A term fixing an unreasonably large amount is a penalty.
+B) Yes, because the parties freely agreed to it.
+= Incorrect. Courts scrutinize agreed remedies. Freedom of contract doesn't extend to penalties.
+C) Yes, because delay damages are always hard to estimate.
+= Incorrect. Here the loss was easy to estimate, which makes it harder to justify a large fixed amount.
+D) Yes, but only up to the contract price.
+= Incorrect. Courts don't partially enforce a penalty clause by capping it.
+===
+topic: Liquidated damages
+A clause was a reasonable forecast of hard-to-estimate harm when the contract was signed. As it turned out, the breach caused almost no actual harm. In a majority jurisdiction, what result?
+A) The clause is unenforceable, because actual harm was minimal.
+= Incorrect. That reasoning reflects the minority "second look" approach.
+B) The court averages the stipulated amount and the actual harm.
+= Incorrect. Courts don't split the difference.
+C) The clause is enforceable only if the injured party mitigated.
+= Incorrect. A valid liquidated damages clause replaces court-assessed damages, so there is no mitigation inquiry (*Barrie School v. Patch*).
+D*) The clause is enforceable, because most courts take a "single look" at reasonableness at the time of contracting.
+= Correct. Most courts judge the clause at formation. A growing minority also considers actual harm at the time of breach.
+===
+topic: Foreseeability
+A miller shipped his broken mill shaft by carrier to the maker so a new one could be made. When booking, he told the carrier's clerk that the mill was stopped and could not run until the new shaft arrived, and that speed was essential. The carrier delayed delivery for a week. Can the miller recover his lost profits for that week?
+A) No, because lost profits are never recoverable from a carrier.
+= Incorrect. Carriers can be liable for lost profits if they were foreseeable.
+B*) Yes, because the special circumstances were communicated when the contract was made, so the loss was within the parties' contemplation.
+= Correct. *Hadley v. Baxendale*: consequential damages are recoverable if the breaching party had reason to know of the special circumstances at the time of contracting. Here, unlike in *Hadley*, the carrier was told.
+C) No, because the carrier never expressly agreed to pay lost profits.
+= Incorrect. Foreseeability, not an express promise to pay, is the test.
+D) Yes, because a breaching party is liable for every loss its breach causes.
+= Incorrect. Liability is limited to losses foreseeable at the time of contracting.
+===
+topic: Alternative theories
+An employer orally promised a candidate a job, and she quit her old job and moved across the country. The employer then hired someone else. Her lawyer isn't sure a court will find an enforceable contract. How should the lawyer frame the claims?
+A*) In the alternative: breach of contract, then promissory estoppel, then restitution if the employer received any benefit.
+= Correct. The attack plan says to argue in the alternative: contract, then promissory estoppel, then restitution. If the contract claim fails (for example, on the statute of frauds or definiteness), § 90 or § 139 may still protect her reliance.
+B) Breach of contract only, because promissory estoppel isn't allowed if a contract might exist.
+= Incorrect. Parties may plead inconsistent theories in the alternative.
+C) Restitution only, because the employer was unjustly enriched.
+= Incorrect. The employer received no benefit from her move, so restitution is the weakest theory.
+D) Promissory estoppel only, with lost wages as the guaranteed remedy.
+= Incorrect. Promissory estoppel remedies may be limited as justice requires, often to reliance (*Walser v. Toyota Motor Sales*).
