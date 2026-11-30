@@ -105,7 +105,10 @@ a { color: inherit; }
 /* standalone note page: the reader is the page */
 body.standalone #sky { cursor: default; opacity: 0.55; }
 body.standalone .legend, body.standalone .hint { display: none; }
-body.standalone .reader { top: 64px; left: 50%; right: auto; transform: translateX(-50%); width: min(860px, calc(100% - 24px)); height: calc(100% - 76px); resize: none; animation: none; }
+/* "Open in new tab": the reader fills the window under the top bar; the text keeps a readable measure */
+body.standalone .reader { top: 56px; left: 0; right: 0; bottom: 0; width: 100%; height: auto; min-width: 0; transform: none; resize: none; animation: none; border: 0; border-top: 1px solid rgba(233,230,223,0.14); border-radius: 0; box-shadow: none; }
+body.standalone .rbar { padding: 0 max(10px, calc((100% - 900px) / 2)); }
+body.standalone .doc { max-width: 900px; margin: 0 auto; }
 body.standalone .rbar { cursor: default; }
 body.standalone #rClose { display: none; }
 
