@@ -60,7 +60,7 @@ topic: Acceptance by mail
 On Monday, Leo mailed Mia an offer to sell his printing press. Mia received it Tuesday and mailed a proper acceptance Wednesday morning. Wednesday afternoon, Leo called Mia and said, "I revoke my offer." Mia's letter reached Leo on Friday. Is there a contract?
 A) No, because Leo's revocation reached Mia before her acceptance reached Leo.
 = Incorrect. Under the mailbox rule, acceptance was effective when Mia mailed it, before Leo's revocation.
-B) No, because a revocation is effective when sent and an acceptance is effective when received.
+B) No, because a revocation takes effect when sent, before receipt.
 = Incorrect. This reverses the rules for acceptance. An acceptance is effective on dispatch. A revocation is effective when the offeree receives it.
 C) Yes, but only if Mia had relied on the contract before Leo called.
 = Incorrect. Reliance is not required. The contract formed when the acceptance was dispatched.
@@ -71,11 +71,11 @@ topic: Definiteness
 A five-year commercial lease gave the tenant an option to renew for another five years "at a rental to be agreed upon, in line with comparable business properties." When the tenant tried to exercise the option, the parties could not agree on rent, and the tenant asked the court to set a reasonable rent. What will the court most likely do?
 A) Set a fair market rent, because courts supply reasonable terms when the parties intended to be bound.
 = Incorrect. Courts sometimes fill gaps, but here the parties expressly left price to their future agreement. *Walker v. Keith* refused to set the rent.
-B*) Refuse to enforce the renewal option, because an agreement to agree on future rent is too indefinite to enforce.
+B*) Refuse to enforce the option, because an agreement to agree on rent is too indefinite.
 = Correct. In *Walker v. Keith*, a renewal option with rent "to be agreed upon" on a vague comparative basis was too indefinite to enforce, and the court would not make the agreement for the parties.
-C) Enforce the option at the original rent, because that is the only rent the parties ever agreed on.
+C) Enforce the option at the original rent.
 = Incorrect. Nothing in the clause adopts the old rent. The parties contemplated a new rent, which they never agreed on.
-D) Enforce the option, because the reference to comparable properties provides an objective standard.
+D) Enforce it, because comparable properties give an objective standard.
 = Incorrect. The comparison was too vague to tell a court what rent the parties agreed to. That was the problem in *Walker v. Keith*.
 ===
 topic: Letters of intent
@@ -102,7 +102,7 @@ D) Yes, but only under promissory estoppel, because Nora relied on the promise f
 ===
 topic: Gift or bargain
 Oscar told his niece, who lived 80 miles away, "If you come visit me next weekend, I'll give you my late wife's piano." She drove to his house, but Oscar changed his mind and kept the piano. She sues. Which argument best supports Oscar?
-A) The niece's 80-mile drive was a legal detriment she incurred at Oscar's request, so it was consideration.
+A) The niece's 80-mile drive was a legal detriment, so it was consideration.
 = Incorrect. This argument helps the niece, not Oscar. In any event, a detriment counts only if it was bargained for.
 B) A promise to give away valuable personal property is unenforceable unless it is in a signed writing.
 = Incorrect. No statute of frauds category covers this gift promise.
@@ -119,7 +119,7 @@ B*) Quinn, because the exclusive deal implies Quinn's promise to use reasonable 
 = Correct. In *Wood v. Lucy, Lady Duff-Gordon*, Cardozo read an implied promise of reasonable efforts into an exclusive agency. Without it, the deal would make no business sense, so the contract was not illusory.
 C) Pat, because an exclusive license must be in writing.
 = Incorrect. A one-year deal can be performed within a year, so it isn't within the statute of frauds, and the issue here is consideration.
-D) Quinn, because Pat's promise of exclusivity was enough consideration for the whole contract.
+D) Quinn, because Pat's exclusivity promise was enough consideration.
 = Incorrect. Pat's promise is consideration for Quinn's, but Pat's argument was that Quinn gave nothing in return. The answer is the implied promise of reasonable efforts.
 ===
 topic: Promissory estoppel
@@ -146,7 +146,7 @@ D) No, because Sub's bid rested on a mistake, and a mistaken bid may be withdraw
 ===
 topic: Options
 In a signed writing, Seller gave Buyer "an option to purchase Blackacre for $200,000 any time before December 31, in consideration of $10 and other valuable consideration." Buyer never paid the $10. In October, Buyer learned that Seller had sold Blackacre to someone else. In November, Buyer tried to exercise the option. What result?
-A) Buyer can exercise the option, because the signed writing recites $10 and other valuable consideration.
+A) Buyer can exercise the option, because the writing recites consideration.
 = Incorrect. In *Berryman v. Kmoch*, a recital of $10 that was never paid did not make the option binding.
 B) Buyer can exercise the option, because Seller's signed writing is enough without consideration.
 = Incorrect. That is the UCC firm offer rule (§ 2-205), which covers merchants' offers for goods, not land.
@@ -207,7 +207,7 @@ B) The UCC does not apply, because the contract includes $80,000 of installation
 = Incorrect. Including services doesn't remove a contract from Article 2. The test is the predominant purpose.
 C) The UCC applies only to the equipment, and the common law applies to installation.
 = Incorrect. Most courts classify the whole contract by its predominant purpose rather than splitting it.
-D) The common law applies, because equipment custom-built to the buyer's specifications isn't a good.
+D) The common law applies, because custom-built equipment isn't a good.
 = Incorrect. Specially made goods are still goods.
 ===
 topic: Battle of the forms
@@ -216,20 +216,20 @@ A) Seller's form, because it was the last form sent and Buyer accepted it by pay
 = Incorrect. That is the common law "last shot" approach, which § 2-207 rejects.
 B) Buyer's form, because Seller's form was an acceptance and its extra clause materially altered the deal.
 = Incorrect. Seller's form was not an acceptance, because it was expressly conditional on Buyer's assent to Seller's terms.
-C*) A contract formed by conduct under § 2-207(3), consisting of the terms the writings agree on plus UCC gap-fillers.
+C*) A contract by conduct under § 2-207(3): agreed terms plus UCC gap-fillers.
 = Correct. An expressly conditional response is not an acceptance under § 2-207(1). When the parties perform anyway, § 2-207(3) creates a contract consisting of the agreed terms plus UCC gap-fillers.
-D) No contract exists, because the forms do not match and neither party assented to the other's terms.
+D) No contract exists, because the forms don't match.
 = Incorrect. The parties' conduct recognized a contract, so § 2-207(3) supplies one.
 ===
 topic: Good faith
 A film studio agreed to pay a director $1 million and to "consider" her film proposals, with the right to accept or reject them in its sole discretion. The studio rejected every proposal. Evidence showed it had never intended to consider any of them. The director sues. What is the likely result?
 A) The studio wins, because its express "sole discretion" clause let it reject every proposal for any reason.
 = Incorrect. Express discretion is still subject to the implied covenant of good faith (*Locke v. Warner Bros.*).
-B) The studio wins, because it paid the $1 million fee, which fully performed its side of the deal.
+B) The studio wins, because it paid the $1 million fee.
 = Incorrect. Paying the fee doesn't satisfy the separate promise to consider proposals in good faith.
 C) The director wins, because the promise to consider proposals required the studio to make at least one film.
 = Incorrect. The studio had no duty to produce any film. It had a duty to exercise its discretion honestly.
-D*) The director can proceed, because evidence that the studio never meant to consider her proposals shows bad faith.
+D*) The director can proceed, because the discretion had to be exercised in good faith.
 = Correct. In *Locke v. Warner Bros.*, the implied covenant of good faith limited Warner's "sole discretion," and evidence that it never meant to consider Locke's proposals defeated summary judgment.
 ===
 topic: Statute of frauds: one-year provision
@@ -280,7 +280,7 @@ topic: Parol evidence
 A signed equipment lease, fully integrated with a merger clause, set the rent at $5,000 per month. The tenant offers evidence that before signing, the landlord orally agreed to accept $4,000 per month for the first year. Is the evidence admissible?
 A*) No, because it contradicts a term of an integrated writing.
 = Correct. Prior agreements that contradict an integrated writing are excluded. Since this writing is fully integrated, even consistent additional terms would be excluded.
-B) Yes, because the oral agreement was made before the writing.
+B) Yes, because it was agreed before the writing.
 = Incorrect. The parol evidence rule excludes exactly these prior agreements.
 C) Yes, because merger clauses are not enforceable.
 = Incorrect. A merger clause is strong evidence of full integration.
@@ -322,11 +322,11 @@ D) Nothing, because a truck she needed for transportation is a necessary.
 ===
 topic: Capacity: mental illness
 Vera, a public school teacher, was on medical leave for a severe mental illness, which her pension board knew about from her leave papers. While ill, she switched her retirement election to the option paying her the most during her life and nothing to her husband at her death. She understood the options, but her illness left her unable to make a reasonable choice. She died two months later. Her husband sues to set aside the election. What is his best argument?
-A*) Her illness kept her from acting reasonably in the transaction, and the board knew or should have known of it.
+A*) Her illness kept her from acting reasonably, and the board had reason to know.
 = Correct. This is the volitional test from *Ortelere v. Teachers Retirement Board*: a contract is voidable if mental illness prevents a party from acting reasonably and the other party knew or had reason to know of the condition. The board's knowledge of her leave satisfies the second part.
 B) She did not understand the nature and consequences of the transaction when she made the election.
 = Incorrect. That is the cognitive test, and the facts say she understood the options. The husband needs the volitional test, which *Ortelere* adopted for exactly this situation.
-C) The election was so unwise that it shows she lacked capacity, since it left her husband nothing.
+C) The election was so unwise that it shows incapacity.
 = Incorrect. A foolish choice alone doesn't show incapacity. The question is whether illness impaired her ability to act reasonably.
 D) Lay testimony from family members that she seemed emotionally overwhelmed is enough to prove incapacity.
 = Incorrect. In *Sparrow v. Demonico*, lay testimony about an emotional breakdown was not enough. A party claiming incapacity generally needs medical or expert evidence.
@@ -366,11 +366,11 @@ D) Yes, because a seller must disclose every fact that could affect the buyer's 
 ===
 topic: Unconscionability
 QuickLoan made an unsecured $5,000 loan to a borrower with poor credit at a 120% annual interest rate, using a standard form with no room to negotiate. State law sets no interest cap on loans of this size. The borrower defaulted and argues the interest rate is unconscionable. What is the best statement of the law?
-A*) It can be unconscionable despite no cap, if procedural and substantive unconscionability existed at formation.
+A*) It can be unconscionable despite no cap, if both prongs existed at formation.
 = Correct. *De La Torre v. CashCall* held that a rate on a loan with no statutory cap can still be unconscionable. Under *Williams v. Walker-Thomas Furniture*, the test asks about procedural and substantive unfairness measured at formation, on a sliding scale.
 B) It cannot be unconscionable, because the legislature deliberately chose not to cap rates on loans this size.
 = Incorrect. *De La Torre* rejected this argument. The absence of a cap doesn't immunize a rate from the unconscionability doctrine.
-C) The rate is unconscionable, because 120% is far above market rates for unsecured consumer loans.
+C) The rate is unconscionable, because 120% is far above market.
 = Incorrect. A high price alone usually isn't enough. Courts also look for procedural problems, like an adhesion form and lack of meaningful choice.
 D) The rate can be challenged only if the borrower was a minor or otherwise lacked capacity to contract.
 = Incorrect. Unconscionability is a separate defense that doesn't depend on incapacity.
@@ -379,11 +379,11 @@ topic: Mutual mistake
 The Delgados bought a small apartment building from Ewing. The contract said the buyers took the property "in its present condition." Neither party knew that a previous owner had installed an illegal septic system. After closing, the health department condemned the building. The Delgados seek rescission for mutual mistake. What result?
 A) Rescission, because both parties shared a mistaken basic assumption with a material effect.
 = Incorrect. Those are the first two elements, but rescission also requires that the party seeking relief not bear the risk of the mistake.
-B) Rescission, because Ewing was the seller and sellers bear the risk of hidden defects.
+B) Rescission, because sellers bear the risk of hidden defects.
 = Incorrect. There is no such general rule. The contract here allocated the risk the other way.
 C) No rescission, because the mistake was about the property's quality rather than its nature.
 = Incorrect. *Lenawee* criticized the *Sherwood* line between "nature" and "quality" as unhelpful. The deciding issue is allocation of risk.
-D*) No rescission, because the "present condition" clause allocated the risk of the mistake to the buyers.
+D*) No rescission, because the "present condition" clause put the risk on the buyers.
 = Correct. In *Lenawee County Board of Health v. Messerly*, a mutual mistake about an illegal septic system did not allow rescission because the "as is" clause placed the risk on the buyers (Restatement § 154).
 ===
 topic: Unilateral mistake
@@ -434,7 +434,7 @@ topic: Excuse of conditions
 A restaurant tenant's ten-year lease gave it an option to renew if it gave notice six months before expiration. The tenant, which had spent $150,000 on improvements and built a loyal customer base, overlooked the deadline and gave notice two months late. The landlord, who had not relied on non-renewal, refused to renew. Can the tenant get relief?
 A*) Yes, if the delay was venial inattention that caused no prejudice and the tenant faces forfeiture.
 = Correct. In *J.N.A. Realty v. Cross Bay Chelsea*, equity could excuse a late renewal notice to avoid forfeiting the tenant's improvements and goodwill where the delay was mere inattention and caused the landlord no prejudice.
-B) No, because the notice deadline was an express condition, and express conditions require strict compliance.
+B) No, because express conditions require strict compliance.
 = Incorrect. Express conditions normally require strict compliance, but courts may excuse them to avoid disproportionate forfeiture.
 C) No, because the tenant's own carelessness caused the delay, which bars equitable relief.
 = Incorrect. Ordinary carelessness ("venial inattention") doesn't bar relief. Gross negligence or bad faith might.
@@ -469,7 +469,7 @@ A*) Yes: reasonable insecurity, a written demand, and no response add up to a re
 = Correct. This is UCC § 2-609 as applied in *Hornell Brewing v. Spry*. Failure to respond within a reasonable time, not more than 30 days, is a repudiation.
 B) No, because the distributor hadn't yet missed a payment on the new $390,000 order.
 = Incorrect. Section 2-609 lets a party act on reasonable insecurity before a breach.
-C) No, because a demand for assurance must be approved by a court before it has any effect.
+C) No, because a demand for assurance needs a court's approval.
 = Incorrect. The demand is a private, written request. No court is involved.
 D) Yes, but only after the distributor actually fails to pay for the new order when due.
 = Incorrect. The distributor's failure to give assurance is itself a repudiation.
@@ -489,7 +489,7 @@ topic: Foreseeability
 A mill sent its broken crankshaft by carrier to the manufacturer to make a new one. The carrier did not know the mill had no spare and would sit idle. The carrier delayed delivery by five days, and the mill lost $2,500 in profits. Can the mill recover them?
 A) Yes, because a breaching party is liable for all losses its breach causes.
 = Incorrect. Damages are limited to losses that were foreseeable when the contract was made.
-B) Yes, because a carrier should always expect a business to lose profits from delay.
+B) Yes, because carriers should always expect lost profits.
 = Incorrect. In *Hadley v. Baxendale*, the court said a carrier wouldn't ordinarily assume a mill would stop entirely. Many mills had spares.
 C) No, because lost profits are never recoverable against a carrier for delay.
 = Incorrect. Lost profits are recoverable if foreseeable and proved with reasonable certainty (*Florafax v. GTE Market Resources*).
