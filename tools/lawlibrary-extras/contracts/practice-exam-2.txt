@@ -3,550 +3,550 @@ intro: A second full-course set with new fact patterns. It leans on the note cas
 ===
 topic: Objective theory
 A soft drink company ran a TV commercial showing a teenager landing a military fighter jet at his school, with the caption "Fighter Jet: 10,000,000 Fizz Points." The company's rewards catalog listed only T-shirts and hats. Owen collected 15 points, bought the rest for $700,000 as the catalog's rules allowed, and demanded the jet. Must the company deliver it?
-A) Yes, because the commercial was an offer that Owen accepted by performing.
+A) Yes, because the commercial named the prize and its price in points, and Owen accepted by collecting and paying.
 = Incorrect. Most ads are invitations to deal, and this one was not even serious. No reasonable viewer would think the company was really offering a fighter jet.
-B*) No, because no reasonable person would have understood the commercial as a serious offer to provide a jet.
+B*) No, because no reasonable viewer would take the commercial as a serious offer to provide a fighter jet.
 = Correct. In *Leonard v. Pepsico*, a Harrier jet commercial was not an offer: it was obvious puffery, and an objective, reasonable viewer would see it as a joke. Ads are generally not offers either.
-C) No, because Owen didn't subjectively believe the offer was serious.
+C) No, because Owen didn't subjectively believe the offer was serious when he sent in his points and check.
 = Incorrect. The test is objective. The question is how a reasonable person in Owen's position would understand the ad, not what Owen privately thought.
-D) Yes, because Owen relied by spending $700,000.
+D) Yes, because Owen relied on the commercial by spending $700,000, so the company is estopped to deny it.
 = Incorrect. Reliance can't create an offer where none existed. Promissory estoppel needs a promise the promisor should expect to be relied on.
 ===
 topic: Duty to read
 A builder signed a construction contract that expressly incorporated the owners' detailed specifications. The builder had submitted its own, cheaper specifications earlier and assumed those applied. It never read the incorporated specifications closely. When the owners demanded construction according to their specifications, the builder refused. Is the builder bound by the owners' specifications?
 A*) Yes, because a party who signs a contract is bound by its terms, judged objectively, whether or not it read them.
 = Correct. In *Ray v. Eurice Bros.*, a builder that signed a contract incorporating the owners' specifications was bound by them, even though it subjectively believed its own specifications governed. Assent is objective and there is a duty to read.
-B) No, because there was no meeting of the minds on the specifications.
+B) No, because the builder honestly believed its own specifications applied, so there was no meeting of the minds.
 = Incorrect. A secret, subjective understanding doesn't prevent assent. The builder's signature on a contract incorporating the owners' specifications is what counts.
-C) No, because the builder's earlier specifications were the first offer.
+C) No, because the builder's earlier specifications were the first offer, and the owners never rejected them.
 = Incorrect. The signed contract incorporating the owners' specifications was the final agreement, which superseded earlier proposals.
-D) Yes, but only if the owners pointed out the specifications before signing.
+D) Yes, but only if the owners pointed out the incorporated specifications before the builder signed.
 = Incorrect. The duty to read applies regardless. Absent fraud or similar misconduct, a signer is bound by what it signs.
 ===
 topic: Unilateral contracts
 A coffee chain's loyalty program said: "Earn a star with every purchase. Redeem 100 stars for a free espresso machine." Over two years, Petra bought hundreds of drinks and saved 100 stars. The chain then ended the program without notice and refused to redeem her stars. Petra sued for breach. The chain argued that its program was not an offer. What is the best statement of the law?
-A) The program cannot be an offer, because advertisements and promotions are never offers.
+A) The program cannot be an offer, because advertisements and promotions are invitations to deal, never offers.
 = Incorrect. Most ads are not offers, but a promotion that invites a specific performance in exchange for a promised reward can be.
-B) The program is a gift, so no contract can result.
+B) The program is a gift to loyal customers, so no contract can result from redeeming the stars.
 = Incorrect. The chain sought purchases in exchange for the reward. That is a bargain, not a gift.
-C) The program created only an illusory promise, because the chain could end it at any time.
+C) The program created only an illusory promise, because the chain kept the power to end it at any time.
 = Incorrect. Once customers perform, the chain can't simply withdraw the reward they've earned.
-D*) The program could be an offer for a unilateral contract, accepted by making purchases, saving stars and redeeming them.
+D*) It could be an offer for a unilateral contract, accepted by buying, saving and redeeming.
 = Correct. In *Sateriale v. R.J. Reynolds*, a rewards program like "Camel Cash" could be an offer for a unilateral contract accepted by performance. The breach-of-contract claim survived dismissal.
 ===
 topic: Termination of offers
 On May 1, Quentin wrote to Rosa offering to sell her his antique clock for $8,000, and said the offer would stay open through May 31. Quentin died on May 10. On May 15, not knowing of his death, Rosa mailed her acceptance. Quentin's estate refuses to sell. Is there a contract?
-A) Yes, because Quentin promised to keep the offer open through May 31.
+A) Yes, because Quentin promised in writing to keep the offer open through May 31, and Rosa accepted before then.
 = Incorrect. A promise to hold an offer open without consideration doesn't make it irrevocable.
-B) Yes, because Rosa didn't know about Quentin's death.
+B) Yes, because Rosa didn't know of Quentin's death when she mailed her acceptance on May 15.
 = Incorrect. Death of the offeror is one of the events that ends an offer. Once the offer has ended, there is nothing left to accept.
-C*) No, because Quentin's death terminated the offer before Rosa accepted.
+C*) No, because Quentin's death on May 10 terminated the offer before Rosa ever accepted it.
 = Correct. An offer terminates on rejection, lapse, revocation, or the death or incapacity of the offeror. Rosa's acceptance came after the offer had ended.
-D) No, because an acceptance by mail is effective only when received.
+D) No, because an acceptance by mail takes effect only when the offeror receives it.
 = Incorrect. An acceptance by mail is generally effective when sent. The problem is that the offer was already dead.
 ===
 topic: Common law formation
 A cruise line asked an equipment maker to repair a ship's propulsion system. The maker sent a final price quotation with a term limiting its liability to the price of the repair. The cruise line sent back a purchase order with different terms, but then let the maker do the work and paid the bill without objection. A repair defect caused $4 million in losses. Whose terms govern?
-A*) The maker's terms, because the contract was predominantly for services, so the common law applies, and the cruise line accepted the maker's final offer by its conduct.
+A*) The maker's terms: services predominate, so the common law applies, and the cruise line accepted by conduct.
 = Correct. In *Princess Cruises v. General Electric*, a ship repair contract was predominantly for services, so § 2-207 didn't apply. Under the common law, GE's final quotation was accepted by conduct, and its liability limit governed.
-B) The cruise line's terms, because its purchase order was the last form sent.
+B) The cruise line's terms, because its purchase order was the last form sent before the work began and was paid for.
 = Incorrect. The maker's final quotation, sent after the purchase order, was the offer the cruise line accepted when it allowed the work to proceed.
-C) Neither, because UCC § 2-207(3) applies and the conflicting terms drop out.
+C) Neither party's, because UCC § 2-207(3) applies and the conflicting liability terms drop out of the contract.
 = Incorrect. Section 2-207 applies only to sales of goods. This was a service contract.
-D) The cruise line's terms, because limitation of liability clauses are unenforceable.
+D) The cruise line's terms, because a clause limiting liability for a defective repair is unenforceable.
 = Incorrect. Sophisticated parties may agree to limit liability. The clause cut the award to the price of the repair.
 ===
 topic: Formation
 Two sophisticated companies traded e-mails about a supply deal for 13,000 brake units. The seller's e-mails suggested a minimum purchase commitment, but the buyer never sent a purchase order. In past dealings, the parties always signed formal purchase orders before committing to quantities. The seller sued when the buyer ordered fewer units. Did the parties form a contract for 13,000 units?
-A) Yes, because under the UCC a contract can be formed by any conduct.
+A) Yes, because under the UCC a contract can be formed by any conduct, including e-mail exchanges.
 = Incorrect. Section 2-204 allows formation by conduct, but only when the conduct shows the parties actually reached agreement.
-B*) No, because their course of dealing showed they did not intend to be bound until they signed a formal purchase order.
+B*) No, because their past practice of formal purchase orders showed they hadn't intended to be bound yet.
 = Correct. In *EC Styberg Engineering v. Eaton*, the parties' practice of using formal purchase orders showed that the e-mails didn't create a binding minimum purchase commitment.
-C) No, because e-mails can never form a contract.
+C) No, because e-mails between companies can never form a binding contract for goods.
 = Incorrect. E-mails can form a contract. The problem here was the lack of intent to be bound.
-D) Yes, because open terms don't prevent formation under the UCC.
+D) Yes, because open terms like the exact quantity don't prevent formation under the UCC.
 = Incorrect. Open terms are allowed only if the parties intended to make a contract, which was the missing piece here.
 ===
 topic: Past consideration
 After an oil company's longtime employees retired, the company's president announced that each of them would receive half-pay for life "in recognition of your many years of loyal service." To collect, the retirees had to come to the office to pick up their checks. Several years later, the company stopped paying. Can the retirees enforce the promise?
-A) Yes, because the retirees gave consideration by picking up their checks.
+A) Yes, because the retirees gave consideration by coming to the office each month to pick up their checks.
 = Incorrect. Picking up a check is a condition of receiving a gift, not something the company wanted in exchange.
-B) Yes, because the company received the benefit of their years of service.
+B) Yes, because the company had already received the benefit of their many years of loyal service.
 = Incorrect. Past services already given are not consideration for a later promise.
-C) Yes, because moral obligation supports a promise to former employees.
+C) Yes, because the company's moral obligation to longtime employees supports its promise to them.
 = Incorrect. Moral obligation is not consideration.
-D*) No, because past service, moral obligation and picking up the checks are not consideration.
-= Correct. In *Plowman v. Indian Refining*, a lifetime half-pay promise to older employees was unenforceable for exactly these reasons.
+D*) No, because none of those things was consideration for the promise.
+= Correct. In *Plowman v. Indian Refining*, a lifetime half-pay promise to older employees was unenforceable: past service, moral obligation and picking up the checks were not consideration.
 ===
 topic: Adequacy of consideration
 During a currency crisis abroad, Stella lent Tom local currency worth about $50 at the time. In return, Tom signed a promise to repay $2,000 plus 8% interest. Tom later refused to pay more than $50, arguing that the consideration was grossly inadequate. What result?
-A) Tom wins, because courts set aside contracts with grossly inadequate consideration.
+A) Tom wins, because courts set aside contracts where the consideration is grossly inadequate.
 = Incorrect. Courts don't review the adequacy of consideration absent another defense like fraud or duress.
-B) Tom wins, because he received only a $50 benefit.
+B) Tom wins, because he received only a $50 benefit, so he should repay only that amount plus interest.
 = Incorrect. The question isn't the value Tom got. It is whether he bargained for it.
-C*) Stella wins, because courts do not inquire into the adequacy of consideration.
+C*) Stella wins, because courts don't inquire into the adequacy of consideration.
 = Correct. In *Batsakis v. Demotsis*, a wartime promise to repay $2,000 for drachmae worth about $25 was enforced. The bargain was legally sufficient however lopsided.
-D) Stella wins, but only for the $50 value plus interest.
+D) Stella wins, but only for the $50 value she actually lent, plus 8% interest.
 = Incorrect. That reflects a fairness inquiry the classical consideration doctrine doesn't make. The promise was enforced as written.
 ===
 topic: Nominal consideration
 A magazine sent a mass mailing promising a "free calculator watch, just for opening this envelope." Uri opened it, saw that the watch required a subscription, and sued, claiming he had accepted the offer by opening the envelope. What is the most likely result?
-A) Uri wins, because opening the envelope was valid consideration.
+A) Uri wins, because opening the envelope was valid consideration for the magazine's promise of a watch.
 = Incorrect. It may be consideration in theory, but the court dismissed the claim.
-B*) The claim is dismissed, because even if opening the envelope was consideration, the law disregards trifles.
+B*) Dismissed: even if opening the envelope was consideration, the law disregards trifles.
 = Correct. In *Harris v. Time*, the court agreed that opening the envelope was technically consideration but dismissed the case under the maxim that the law does not concern itself with trifles.
-C) Uri loses, because a mass mailing can never be an offer.
+C) Uri loses, because a mass mailing sent to thousands of people can never be an offer.
 = Incorrect. A mass mailing can be an offer in some circumstances. The court's actual ground was that the claim was too trivial.
-D) Uri wins, because consumer-protection law requires the watch.
+D) Uri wins, because consumer-protection law requires the magazine to honor its "free watch" promise.
 = Incorrect. *Harris* involved a contract claim. The dismissal rested on the trifles maxim.
 ===
 topic: Illusory promises
 An at-will executive stayed with his company through a difficult period after it promised: "If the company is sold or you are fired, we will pay you your salary for five years." When the company was sold, it refused to pay, arguing that its promise lacked consideration because the executive could have quit at any time. What result?
 A*) The executive wins, because his continued service was consideration and the company's promise was conditional, not illusory.
 = Correct. In *Marshall Durbin Food v. Baker*, an at-will executive's continued service through a crisis was consideration for a promise of post-employment pay triggered by specified events.
-B) The company wins, because at-will employment can't support a promise.
+B) The company wins, because an at-will employee's service can't support a promise of future pay.
 = Incorrect. Continued at-will service can be bargained-for consideration.
-C) The company wins, because its promise was illusory.
+C) The company wins, because a promise that depends on events the company controls is illusory.
 = Incorrect. The promise depended on specific triggering events. A conditional promise is not illusory.
-D) The executive wins, but only under promissory estoppel.
+D) The executive wins, but only under promissory estoppel, because he relied by staying on.
 = Incorrect. Promissory estoppel isn't needed, because there was consideration.
 ===
 topic: Recitals and gifts
 Victoria gave her eight-year-old grandson a signed note: "For value received, I promise to pay Wyatt $5,000 one year after my death." She had given nothing for it except love and affection. Her estate refuses to pay. Is the note enforceable?
-A) Yes, because the note recites that value was received.
+A) Yes, because the note recites that value was received, which supplies the needed consideration.
 = Incorrect. A false recital of consideration doesn't create it.
-B) Yes, because Wyatt relied on the promise.
+B) Yes, because Wyatt and his family relied on the promise in planning for his future.
 = Incorrect. Nothing suggests reliance, and an eight-year-old's expectation isn't the kind of reliance § 90 protects.
-C*) No, because it was a promise to make a gift, and the recital of "value received" was not real consideration.
+C*) No, because it was a promise to make a gift, and the recital didn't create consideration.
 = Correct. In *Dougherty v. Salt*, a note to a young nephew marked "value received" but given out of affection was an unenforceable promise to make a gift.
-D) No, because a promise to pay after death must be in a will.
+D) No, because a promise to pay money after death must be made in a will.
 = Incorrect. The note fails for lack of consideration, not for a lack of testamentary formality.
 ===
 topic: Promissory estoppel in negotiations
 Xena's ice cream shop negotiated for a lease at a casino resort. The resort's representative repeatedly told Xena "the deal is done" and told her to give up her current lease, which she did. The resort then refused to sign. There was no binding lease. Xena sues on promissory estoppel. The resort argues its statements were not a clear and definite promise. What is the likely result?
-A) The resort wins, because promissory estoppel requires a clear and definite promise.
+A) The resort wins, because promissory estoppel requires a clear and definite promise, not general assurances.
 = Incorrect. New Jersey courts in *Pops Cones* no longer require a "clear and definite" promise. The question is whether the reliance was reasonable.
-B) The resort wins, because there was no signed lease.
+B) The resort wins, because there was no signed lease and the parties were still negotiating.
 = Incorrect. Promissory estoppel is designed for situations where there is no enforceable contract.
-C) Xena wins the profits she would have earned at the resort.
+C) Xena wins, and she recovers the profits she would have earned operating at the resort.
 = Incorrect. Promissory estoppel damages in a negotiation case are usually limited to reliance.
-D*) Xena's claim can proceed, because the resort's assurances could reasonably induce her to give up her lease.
+D*) Xena's claim can proceed, because the assurances could reasonably induce her to give up her lease.
 = Correct. In *Pops Cones v. Resorts International*, repeated assurances that the deal was "done" could support promissory estoppel for a tenant who gave up its lease in reliance.
 ===
 topic: Promissory estoppel
 Yvonne's brother-in-law wrote to her after her husband's death: "If you will come down and see me, I will let you have a place to raise your family." She gave up her rented home and moved 60 miles. Two years later, he made her leave. Under the classical rule his promise was a gratuity. How would a modern court likely analyze her claim?
-A*) Under § 90, the promise is enforceable to the extent needed to avoid injustice, because he should have expected her to move in reliance, and she did.
+A*) Under § 90, it is enforceable to the extent needed to avoid injustice, because her move was foreseeable reliance.
 = Correct. *Kirksey v. Kirksey* held the promise was a "mere gratuity," but modern courts would likely enforce it under § 90, typically limiting the remedy to reliance.
-B) The promise is unenforceable, because her move was only a condition of a gift.
+B) The promise is unenforceable, because her move was only a condition of a gift, as *Kirksey* held.
 = Incorrect. That was the classical analysis in *Kirksey*. Under § 90, a gift promise can still be enforced when reasonably relied on.
-C) The promise is enforceable as a contract, because moving was consideration.
+C) The promise is enforceable as an ordinary contract, because moving 60 miles was consideration.
 = Incorrect. The move wasn't bargained for. It was a condition of a gift, which is why § 90 is needed.
-D) The promise is unenforceable, because promises within families are presumed to be unenforceable.
+D) The promise is unenforceable, because promises within families are presumed to be gratuitous.
 = Incorrect. There is no such presumption. Family promises can be enforced through § 90.
 ===
 topic: Subcontractor bids
 A linoleum supplier sent offers to general contractors bidding on a public building. The supplier's price was half what it should have been because of a calculation error. A general contractor used it in its bid and won the job. Before the contractor accepted the supplier's offer, the supplier withdrew it. A court held the supplier could withdraw. Which statement describes that result?
-A) It is the majority view, under § 87(2).
-= Incorrect. Section 87(2) and *Drennan* would make the bid irrevocable once relied on. That is the majority approach.
-B*) It reflects *James Baird v. Gimbel Bros.*, the minority view that there is no unilateral contract, promissory estoppel or option in this setting.
+A) It is the majority view, because § 87(2) makes a sub's offer revocable until the general contractor accepts.
+= Incorrect. Section 87(2) and *Drennan* make the bid irrevocable once relied on, and that is the majority approach.
+B*) It reflects *James Baird v. Gimbel Bros.*, which is now the minority view.
 = Correct. Judge Learned Hand in *James Baird v. Gimbel Bros.* held the supplier's offer could be withdrawn before acceptance. Most courts now follow *Drennan v. Star Paving*.
-C) It follows from the rule that a mistaken bid is always void.
+C) It follows from the rule that a bid based on a calculation error is void and can't be accepted.
 = Incorrect. A mistaken bid isn't automatically void. In *Drennan*, the sub was bound despite its error.
-D) It follows from the UCC firm offer rule.
+D) It follows from the UCC firm offer rule, because the supplier never signed an assurance of irrevocability.
 = Incorrect. The supplier didn't make a signed firm offer promising to hold its price open.
 ===
 topic: Restitution
 While his neighbor was away for a month, Zane decided the neighbor's house needed paint. Without asking, he painted it, raising its value by $5,000. When the neighbor returned, Zane demanded payment. Can Zane recover in restitution?
-A) Yes, because the neighbor received a $5,000 benefit.
+A) Yes, because the neighbor received a $5,000 increase in value and would be unjustly enriched otherwise.
 = Incorrect. Restitution requires that retaining the benefit be unjust. A benefit forced on someone without a chance to decline isn't unjust enrichment.
-B) Yes, the reasonable value of his labor and paint.
+B) Yes, but only the reasonable value of his labor and paint, not the increase in the home's value.
 = Incorrect. Zane can't recover because he was a volunteer.
-C*) No, because Zane was a volunteer who conferred the benefit without request when the neighbor could have been asked.
+C*) No, because Zane was a volunteer who acted without asking.
 = Correct. Volunteers who confer unrequested benefits generally can't recover. The exceptions are emergencies and cases where the recipient had a chance to decline the benefit.
-D) No, because restitution requires a contract.
+D) No, because restitution requires a contract between the parties, and Zane and his neighbor had none.
 = Incorrect. Restitution is based on unjust enrichment and doesn't require a contract.
 ===
 topic: Restitution: subcontractors
 An electrical subcontractor finished its work on an office building, but the general contractor went bankrupt without paying it. The owner had already paid the general contractor in full for the work. The subcontractor sued the owner in unjust enrichment. What result?
-A) The subcontractor wins, because the owner received the benefit of its work.
+A) The subcontractor wins, because the owner received and kept the benefit of its electrical work.
 = Incorrect. A benefit alone isn't enough. It must be unjust for the owner to keep it without paying.
-B) The subcontractor wins, because subcontractors always have a claim against the owner.
+B) The subcontractor wins, because unpaid subcontractors always have a claim against the property owner.
 = Incorrect. There is no such rule.
 C) The owner wins, because there was no contract between the owner and the subcontractor.
 = Incorrect. Restitution doesn't need a contract. The issue is whether enrichment is unjust.
-D*) The owner wins, because it paid the general contractor for the work, so it was not unjustly enriched.
+D*) The owner wins, because it already paid the general contractor in full for the subcontractor's work.
 = Correct. In *Commerce Partnership v. Equity Contracting*, a subcontractor can recover from the owner only if the owner hasn't paid anyone for the work (and the sub exhausted its remedies against the GC).
 ===
 topic: Cohabitants
 Ann and Ben lived together for 12 years without marrying. Ann gave up her career and worked unpaid in Ben's business, which grew substantially. They split up, and Ben kept everything. Ann sues. Which statement is most accurate?
-A) Ann has no claim, because unmarried partners can't enforce agreements about property.
+A) Ann has no claim, because agreements between unmarried partners about property are against public policy.
 = Incorrect. *Marvin v. Marvin* and *Watts v. Watts* rejected that view.
-B*) Ann may pursue claims for an express or implied-in-fact contract and for unjust enrichment, as long as the agreement doesn't rest on sexual services.
+B*) Ann may pursue contract and unjust enrichment claims, so long as they don't rest on sexual services.
 = Correct. *Watts v. Watts* allowed contract and unjust enrichment claims on facts like these, and *Marvin v. Marvin* held that agreements between cohabitants are enforceable except to the extent based on sexual services.
-C) Ann may recover under the divorce statute.
+C) Ann may recover under the divorce statute, because they lived together as a married couple would.
 = Incorrect. *Watts* held the divorce statute didn't apply to unmarried partners.
-D) Ann may recover only if she and Ben had a written agreement.
+D) Ann may recover only if she and Ben signed a written agreement about sharing property.
 = Incorrect. Courts may enforce oral or implied agreements between cohabitants.
 ===
 topic: Promissory restitution
 Liam, a stranger, cared for Megan's adult son, who had fallen ill far from home. The son died. Afterward, Megan wrote to Liam promising to pay his expenses, but she never did. Can Liam enforce the promise?
-A*) No, because Megan received no benefit herself, and a moral obligation alone doesn't make the promise enforceable.
+A*) No, because Megan received no benefit herself, and a moral obligation alone isn't enough to bind her.
 = Correct. In *Mills v. Wyman*, a father's after-the-fact promise to pay a stranger for caring for his adult son was unenforceable. Section 86 requires a benefit received by the promisor, which the father didn't have.
-B) Yes, because past services are consideration for a later promise.
+B) Yes, because Liam's past services were consideration for Megan's later promise to pay him.
 = Incorrect. Past consideration is not consideration.
-C) Yes, because § 86 enforces all promises made in recognition of past services.
+C) Yes, because § 86 enforces any promise made in recognition of services that were already performed.
 = Incorrect. Section 86 covers promises made in recognition of a benefit the promisor received.
-D) Yes, because Liam relied on the promise.
+D) Yes, because Liam relied on Megan's promise and would suffer injustice if it went unenforced.
 = Incorrect. Liam's services came before the promise, so they couldn't have been given in reliance on it.
 ===
 topic: UCC formation
 The owners of a food truck business orally agreed to sell the truck, equipment and inventory to buyers for $150,000. The buyers took possession, ran the business for the season, replaced equipment, paid employees and arranged financing. Several details, like the allocation of inventory, were left open. The buyers then returned the truck and argued there was never a contract. What result?
-A) No contract, because the parties never agreed on all the terms.
+A) No contract, because the parties never agreed on all the terms, such as the allocation of inventory.
 = Incorrect. Under the UCC, open terms don't defeat a contract if the parties intended to make one and there is a reasonably certain basis for a remedy.
-B) No contract, because the sale of a business is governed by the common law.
+B) No contract, because the sale of an entire business is governed by the common law, not the UCC.
 = Incorrect. The deal was predominantly a sale of goods: the truck, equipment and inventory.
-C) A contract exists, but only for the inventory.
+C) A contract exists, but only for the inventory, because the truck and equipment were never fully paid for.
 = Incorrect. The court treats the deal as one contract, classified by its predominant purpose.
-D*) A contract exists, because the parties' conduct showed agreement under UCC § 2-204 even though some terms were open.
+D*) A contract exists, because the parties' conduct showed agreement under § 2-204 despite open terms.
 = Correct. In *Jannusch v. Naffziger*, the oral sale of a food truck business was mainly a sale of goods, and the parties' conduct showed a contract under § 2-204.
 ===
 topic: Battle of the forms
 Nina, a consumer, ordered a sofa online from a furniture dealer. The dealer's e-mailed confirmation, which accepted the order, added a new term requiring arbitration of any disputes. Nina never agreed to arbitration. Is the arbitration clause part of the contract?
-A) Yes, because Nina didn't object to it.
+A) Yes, because Nina didn't object to the arbitration clause within a reasonable time after receiving it.
 = Incorrect. Between non-merchants, silence doesn't make an additional term part of the contract.
-B) Yes, because the dealer's confirmation was the last form.
+B) Yes, because the dealer's confirmation was the last form, and Nina accepted it by taking the sofa.
 = Incorrect. That is the common law "last shot" rule, which § 2-207 rejects.
-C*) No, because Nina isn't a merchant, so the additional term is only a proposal she never accepted.
+C*) No, because between non-merchants, an added term is only a proposal.
 = Correct. Under § 2-207(2), additional terms are proposals for addition to the contract. They become part of the contract automatically only between merchants.
-D) No, because arbitration clauses are void in consumer contracts.
+D) No, because arbitration clauses are void in consumer contracts for the sale of goods.
 = Incorrect. Arbitration clauses aren't automatically void. The issue is whether this one ever became part of the contract.
 ===
 topic: Battle of the forms
 A manufacturer sent a purchase order for 1,000 motors stating: "Acceptance is limited to the terms of this order." The seller, also a merchant, sent an acknowledgment accepting the order but adding a term charging 1.5% monthly interest on late payments. The goods were delivered and paid for late. Is the interest term part of the contract?
 A*) No, because the buyer's offer expressly limited acceptance to its own terms.
 = Correct. Under § 2-207(2)(a), an additional term in an acceptance between merchants doesn't become part of the contract if the offer expressly limits acceptance to its terms.
-B) Yes, because both parties are merchants.
+B) Yes, because both parties are merchants, so additional terms automatically become part of the contract.
 = Incorrect. Between merchants additional terms come in unless an exception applies. The offer's limitation is one of them.
-C) Yes, because the seller's form was an acceptance.
-= Incorrect. The form was an acceptance, so a contract was formed, but the added term didn't become part of it.
-D) No contract was formed, because the forms didn't match.
+C) Yes, because the seller's form was a definite acceptance and the interest term didn't alter the deal.
+= Incorrect. The form was an acceptance, so a contract was formed, but the added term didn't become part of it, because the offer limited acceptance to its own terms.
+D) No contract was formed, because the seller's form didn't match the purchase order.
 = Incorrect. Under § 2-207(1), a definite expression of acceptance works even if it adds terms.
 ===
 topic: Good faith: termination notice
 A manufacturer had an oral distributorship with a garage-door dealer for several years, with no fixed term. The manufacturer abruptly ended it with no notice and began selling directly to the dealer's customers. The dealer sued. What is the dealer's best argument?
-A) The manufacturer couldn't end the relationship without cause.
+A) The manufacturer couldn't end a long-standing distributorship without good cause.
 = Incorrect. An indefinite distributorship can be ended at will. The issue is notice.
-B) The distributorship was for a fixed term, so ending it was a breach.
+B) The distributorship had lasted for years, so it became a contract for a fixed term that was breached.
 = Incorrect. The facts say there was no fixed term.
-C) The relationship was a partnership.
+C) The relationship was a partnership, so the manufacturer owed the dealer fiduciary duties.
 = Incorrect. Nothing suggests a partnership.
-D*) Under UCC § 2-309(3), the manufacturer had to give reasonable notice before ending an indefinite distributorship for goods.
+D*) Under UCC § 2-309(3), ending an indefinite distributorship for goods required reasonable notice.
 = Correct. In *Leibel v. Raynor Manufacturing*, the UCC governed the distributorship, and the manufacturer had to give reasonable notice of termination.
 ===
 topic: Good faith: sophisticated parties
 Two insurance brokers sold their business to a bank in exchange for an earn-out based on future profits, and became the bank's employees. The bank then reorganized the business in ways that cut profits and ended their employment, allegedly to avoid paying the earn-out. The contracts didn't forbid any of this. The bank argued that the sellers' sophistication defeated any good-faith claim. What result?
-A) The bank wins, because sophisticated parties can't claim a breach of good faith.
+A) The bank wins, because sophisticated, counseled parties can't claim a breach of the implied covenant.
 = Incorrect. *Seidenberg* held that sophistication doesn't bar the claim, although it may be relevant.
-B*) The sellers may pursue a claim that the bank acted in bad faith to deprive them of the benefit of the earn-out.
+B*) The sellers may pursue a claim that the bank acted in bad faith to defeat their earn-out.
 = Correct. *Seidenberg v. Summit Bank* allowed a claim that the bank pretextually ended the employment and frustrated the earn-out. Sophistication doesn't defeat the implied covenant.
-C) The bank wins, because good faith can never be used where the contract is silent.
+C) The bank wins, because good faith can't impose duties on matters the contract doesn't address.
 = Incorrect. Filling silence is exactly where the implied covenant does its work.
-D) The sellers win automatically, because the earn-out decreased.
+D) The sellers win automatically, because their earn-out decreased after the bank took over.
 = Incorrect. A decrease alone isn't bad faith. The sellers must prove the bank acted to deprive them of their benefit.
 ===
 topic: Good faith and express terms
 A franchise agreement allowed the franchisor to terminate "for any reason on 90 days' written notice." The franchisor gave proper notice. The franchisee argued that terminating without good cause violated the implied covenant of good faith. What result?
-A) The franchisee wins, because every termination requires good cause.
+A) The franchisee wins, because the termination of a franchise always requires good cause.
 = Incorrect. The parties expressly agreed to termination without cause.
-B) The franchisee wins, because the covenant overrides any unfair term.
+B) The franchisee wins, because the implied covenant overrides any term that operates unfairly.
 = Incorrect. The covenant doesn't override express terms.
-C*) The franchisor wins, because the implied covenant of good faith doesn't override the contract's express terms.
+C*) The franchisor wins, because the implied covenant of good faith doesn't override express terms.
 = Correct. Good faith governs how parties perform the contract they made. It doesn't rewrite clear terms the parties agreed to.
-D) The franchisor wins, because franchise agreements aren't subject to good faith.
+D) The franchisor wins, because franchise agreements aren't subject to the implied covenant of good faith.
 = Incorrect. The implied covenant applies to every contract.
 ===
 topic: Statute of frauds
 A political party's chairman orally promised Ava a two-year job as executive director. In reliance, Ava gave up her job and moved across the country. The party never hired her. It argues the promise is barred by the one-year provision of the statute of frauds. What is Ava's best response?
-A) The contract is outside the statute, because she could have quit within a year.
+A) The contract is outside the statute, because she could have quit within a year, ending performance.
 = Incorrect. A party's power to breach doesn't count as full performance within a year.
-B) The contract is outside the statute, because it is an employment contract.
+B) The contract is outside the statute, because employment contracts are not one of the covered categories.
 = Incorrect. Employment contracts that can't be performed within a year are within the statute.
-C) The statute doesn't apply to oral promises by political parties.
+C) The statute doesn't apply to oral promises made by political parties or other nonprofit organizations.
 = Incorrect. There is no such exception.
-D*) The promise can be enforced through promissory estoppel under § 139, because she reasonably relied on it.
+D*) The promise can be enforced through § 139, because she reasonably relied on it.
 = Correct. In *Alaska Democratic Party v. Rice*, a two-year job promise barred by the one-year provision was enforceable through promissory estoppel under § 139 because the employee moved in reliance.
 ===
 topic: Statute of frauds: part performance
 An elderly man told his neighbors that if they moved in and cared for him, his house would be theirs at his death. They moved in and cared for him for years. He died without a will, and his heirs refused to transfer the house. Under the strict test from *Burns v. McCormick*, do the neighbors' acts take the oral promise out of the statute?
-A*) No, because their acts could be explained by reasons other than the promised conveyance, so they were not unequivocally referable to it.
+A*) No, because their acts could be explained by reasons other than the promised conveyance.
 = Correct. *Burns v. McCormick* is the source of the strict "unequivocally referable" test. Moving in and caring for someone could be explained by friendship or an expectation of pay, so the acts didn't point unmistakably to a land contract.
-B) Yes, because they gave up their own home in reliance.
+B) Yes, because they gave up their own business and home in reliance on the man's promise.
 = Incorrect. Reliance alone doesn't satisfy the strict part-performance test.
-C) Yes, because possession of land always satisfies the part-performance exception.
+C) Yes, because taking possession of the land always satisfies the part-performance exception.
 = Incorrect. Under the strict test, the acts must point unmistakably to the contract.
-D) No, because the part-performance exception doesn't exist.
+D) No, because the statute of frauds recognizes no part-performance exception for land.
 = Incorrect. The exception exists, as *Beaver v. Brumlow* shows, but these acts didn't satisfy it.
 ===
 topic: Statute of frauds: UCC exceptions
 A farmer orally agreed to sell five tobacco barns to a buyer for $20,000. The buyer gave the farmer a check, which the farmer held for several days without cashing. The farmer then returned it torn up and sold the barns to someone else. Can the buyer enforce the oral contract?
-A) No, because the farmer never cashed the check.
+A) No, because the farmer never cashed the check, so payment was never made or accepted.
 = Incorrect. Accepting a payment doesn't require cashing it.
-B) No, because a sale of goods over $500 requires a signed writing.
+B) No, because a sale of goods for $500 or more requires a writing signed by the party to be charged.
 = Incorrect. Section 2-201(3) creates exceptions to the writing requirement, including payment accepted.
 C*) Yes, because holding the check was acceptance of payment, which satisfies § 2-201(3)(c).
 = Correct. In *Buffaloe v. Hart*, the buyer's check, held by the seller and later returned torn, was "payment accepted," satisfying the UCC's statute of frauds.
-D) Yes, because barns are land, so the UCC doesn't apply.
+D) Yes, because barns are buildings, which are land, so the UCC's writing rule doesn't apply.
 = Incorrect. The barns were treated as goods, and the issue was the UCC exception.
 ===
 topic: Statute of frauds: UCC writing
 A buyer signed a memo stating: "We agree to buy widgets from Seller at $10 each." It didn't state a quantity. The seller claims the parties orally agreed on 5,000 widgets. Does the memo satisfy the statute of frauds?
-A) Yes, because it states the price and is signed by the buyer.
+A) Yes, because it is signed by the buyer, the party to be charged, and states the price per unit.
 = Incorrect. Under § 2-201(1), a contract isn't enforceable beyond the quantity stated in the writing.
-B*) No, because a UCC writing must state a quantity, and the contract is not enforceable beyond the quantity shown.
+B*) No, because a UCC writing must state a quantity, and the contract isn't enforceable beyond the quantity shown.
 = Correct. The UCC's writing requirement is lenient, but the quantity term is essential. With none stated, there is nothing to enforce.
-C) Yes, because the UCC doesn't require a quantity term.
-= Incorrect. Quantity is the one term the writing must contain.
-D) No, because the seller didn't sign it.
+C) Yes, because the UCC lets the court supply a missing quantity term using a reasonable-quantity gap-filler.
+= Incorrect. Quantity is the one term the writing must contain. The UCC supplies other missing terms, but not quantity.
+D) No, because the seller, who is the party seeking enforcement, didn't sign it.
 = Incorrect. The writing must be signed by the party to be charged, here the buyer.
 ===
 topic: Parol evidence
 A signed contract for the sale of a farm said nothing about the fence line. It had no merger clause and wasn't clearly a complete statement of the deal. The buyer offers evidence that the parties also orally agreed, at the same time, that the seller would move the fence. Is the evidence admissible?
-A) No, because all prior and contemporaneous agreements are merged into the writing.
+A) No, because all prior and contemporaneous agreements are merged into the signed contract.
 = Incorrect. Only an integrated writing bars contradiction, and only a fully integrated writing bars consistent additional terms.
-B) No, because the fence agreement contradicts the writing.
+B) No, because an agreement to move the fence contradicts the boundaries described in the writing.
 = Incorrect. The fence agreement doesn't contradict anything. The writing is silent on it.
-C) Yes, because parol evidence is always admissible to show what the parties agreed.
+C) Yes, because parol evidence is always admissible to show what the parties actually agreed.
 = Incorrect. Parol evidence can't contradict an integrated writing or supplement a fully integrated one.
-D*) Yes, because the writing appears only partially integrated and the oral term is consistent and might naturally be omitted from it.
+D*) Yes, because the writing is only partially integrated and the term is consistent with it.
 = Correct. A consistent additional term is admissible if the writing is only partially integrated, especially if it might naturally have been left out or was agreed for separate consideration.
 ===
 topic: Parol evidence: four corners
 A buyer and seller signed a short contract for the sale of logs, listing the quantity, price and delivery. It looked complete on its face. The buyer offers evidence that the seller orally warranted the logs' quality. Under *Thompson v. Libby*, is the evidence admissible?
-A*) No, because the writing looked complete on its face, so it was a full integration and the oral warranty was excluded.
+A*) No, because the writing looked complete on its face, so it was fully integrated.
 = Correct. *Thompson v. Libby* applies the "four corners" approach: if a writing appears complete on its face, it is fully integrated, and evidence of an oral warranty is inadmissible.
-B) Yes, because a warranty is a collateral agreement.
+B) Yes, because a warranty of quality is a collateral agreement that the parol evidence rule doesn't reach.
 = Incorrect. *Thompson* held that a warranty is part of the contract of sale, not a separate, collateral agreement, so the rule excludes it.
-C) Yes, because the court must look at all the circumstances.
+C) Yes, because the court must consider all the surrounding circumstances before deciding integration.
 = Incorrect. That is the Corbin approach, which *Thompson* didn't follow.
-D) No, because warranties must always be in writing.
+D) No, because a warranty of quality must always be in writing to be enforceable.
 = Incorrect. The evidence was excluded because the writing was fully integrated, not because warranties must be written.
 ===
 topic: Parol evidence: fraud
 A subcontractor signed a fixed-price earthwork contract for $97,500. It later claimed the general contractor fraudulently assured it that the quantity of earth would be much less than it turned out to be. Under *Sherrodd v. Morrison-Knudsen*, is the evidence of oral assurances admissible?
-A) Yes, because evidence of fraud is always admissible.
+A) Yes, because evidence of fraud is always admissible, whatever the writing says.
 = Incorrect. *Sherrodd* adopted a restrictive rule: fraud evidence is excluded where it directly contradicts the writing.
 B*) No, because the evidence directly contradicts the written terms of the contract.
 = Correct. In *Sherrodd v. Morrison-Knudsen*, evidence of oral assurances about quantity was excluded because it contradicted the fixed-price contract. This is the minority, restrictive approach.
-C) Yes, because it was only offered to interpret the contract.
+C) Yes, because it is offered only to interpret what the contract's quantity estimates meant.
 = Incorrect. The evidence was offered to vary the contract's terms, not interpret them.
-D) No, because the subcontractor didn't read the contract.
+D) No, because the subcontractor had a duty to read the contract before signing it.
 = Incorrect. The duty to read isn't the basis of *Sherrodd*.
 ===
 topic: Trade usage
 A contract between two lumber merchants called for "2x4s." The buyer argued the pieces must measure exactly 2 by 4 inches. The seller offered evidence that in the lumber trade, "2x4" means a board about 1.5 by 3.5 inches. The contract had a merger clause. Is the trade usage evidence admissible?
-A) No, because the merger clause makes the writing fully integrated.
+A) No, because the merger clause makes the writing fully integrated, which excludes all outside evidence.
 = Incorrect. Trade usage may explain or supplement even a fully integrated writing.
-B) No, because the term has a plain meaning.
+B) No, because "2x4" has a plain meaning that a court must apply without outside evidence.
 = Incorrect. Under the UCC, usage of trade always informs the meaning of terms.
-C*) Yes, because usage of trade may explain or supplement even a fully integrated writing under UCC § 1-303.
+C*) Yes, because usage of trade can explain even a fully integrated writing.
 = Correct. Course of performance, course of dealing and usage of trade are admissible to explain or supplement a writing, even a fully integrated one (§§ 1-303, 2-202).
-D) Yes, but only if the seller proves fraud.
+D) Yes, but only if the seller proves the buyer fraudulently induced it to sign.
 = Incorrect. Trade usage evidence doesn't require a fraud claim.
 ===
 topic: Capacity: minors
 At 17, Hank bought a used car on credit. After turning 18, he kept driving it and making monthly payments for a year. He then tried to disaffirm the contract. Can he?
-A*) Probably not, because by keeping the car and paying for a year after turning 18 he ratified the contract.
+A*) Probably not, because he ratified the contract by keeping and paying for the car after turning 18.
 = Correct. A minor must disaffirm within a reasonable time after reaching majority. Continuing to use and pay for the car long after turning 18 ratifies the contract.
-B) Yes, because a contract made by a minor is always voidable.
+B) Yes, because a contract made by a minor is voidable at any time until it is fully performed.
 = Incorrect. The power to disaffirm ends once the contract is ratified after majority.
-C) Yes, because he was a minor when he signed.
+C) Yes, because he was a minor when he signed, and that is the moment that controls capacity.
 = Incorrect. That gave him the power to disaffirm, but he must exercise it within a reasonable time after 18.
-D) No, because cars are necessaries.
+D) No, because a car is a necessary, so a minor is bound to pay the full contract price.
 = Incorrect. Even if the car were a necessary, the rule here is ratification.
 ===
 topic: Capacity: proof
 Iris agreed to a settlement at a mediation. She later refused to honor it, claiming she had a breakdown during the mediation and was mentally incapacitated. Her only evidence was her own and her family's testimony that she was upset and emotional. Can she avoid the settlement?
-A) Yes, because emotional distress during contracting creates incapacity.
+A) Yes, because a breakdown during contracting shows she couldn't understand the settlement terms.
 = Incorrect. Distress alone isn't legal incapacity.
-B) Yes, because the other side must prove she had capacity.
+B) Yes, because once she raises incapacity, the other side must prove she had capacity.
 = Incorrect. The party claiming incapacity bears the burden.
-C) Yes, if she was unhappy with the settlement terms.
+C) Yes, if she can show she was unhappy with the terms and wouldn't have agreed if calm.
 = Incorrect. Regret isn't a defense.
-D*) No, because she needs medical or expert evidence that her condition impaired her understanding or ability to act reasonably.
+D*) No, because she needs medical or expert evidence, not just lay testimony.
 = Correct. *Sparrow v. Demonico* held that lay testimony about an emotional breakdown wasn't enough. Medical or expert evidence was needed.
 ===
 topic: Duress and undue influence
 A seasonal farm worker was brought to an end-of-day orientation where he was given several documents, including arbitration agreements, and told to sign. It was the end of a long workday, the documents were in a language he didn't fully understand, and no one explained them. He later claimed duress and undue influence. Under *Martinez-Gonzalez v. Elkhorn Packing*, which statement is most accurate?
-A) The majority found duress because the employer had more bargaining power.
+A) The majority found duress, because the employer had far more bargaining power than the worker.
 = Incorrect. Unequal bargaining power alone isn't duress, and the majority found no duress.
-B) The court found undue influence because the worker was tired.
+B) The court found undue influence, because the worker was tired and was told to sign quickly.
 = Incorrect. The majority found no undue influence. Fatigue and an orientation setting weren't enough.
-C*) The majority found neither duress nor undue influence, though a dissent stressed the coercive atmosphere.
+C*) The majority found neither duress nor undue influence; a dissent stressed the coercive atmosphere.
 = Correct. A divided Ninth Circuit held the worker didn't prove economic duress or undue influence under California law. The dissent emphasized the employer's coercive atmosphere.
-D) The court held arbitration agreements are always unenforceable for farm workers.
+D) The court held that arbitration agreements signed by seasonal farm workers are unenforceable.
 = Incorrect. There is no such categorical rule.
 ===
 topic: Fraud
 An elderly widow was flattered by dance studio instructors into buying nearly $30,000 of lessons, far more than she could use. When she sued for fraud, the studio had an instructor she was fond of persuade her to drop the suit and sign a release, telling her she could be a professional dancer and didn't need a lawyer. She later sued to set aside the release. What result?
-A) The release bars the suit, because she signed it voluntarily.
+A) The release bars the suit, because she signed it voluntarily after she had already sued for fraud.
 = Incorrect. A release obtained by fraud is voidable.
 B*) The release can be set aside, and she may recover actual and punitive damages for fraud.
 = Correct. In *Syester v. Banta*, the widow could set aside her release and recover actual and punitive damages for the studio's fraud.
-C) She can recover only the cost of the lessons she didn't take.
+C) She can recover only the cost of the lessons she never took, because that is her actual loss.
 = Incorrect. Fraud is a tort, and punitive damages were available.
-D) The release bars the suit, because flattery isn't fraud.
+D) The release bars the suit, because flattery and praise are opinions, not fraud.
 = Incorrect. False statements of fact made to induce the release, combined with the studio's scheme, were fraud.
 ===
 topic: Fraud in the execution
 A landlord's agent handed two business owners a stack of documents, saying they were "the lease papers" and urging them to sign quickly. One document was actually a personal guaranty of the business's rent. They signed without reading. When the business failed, the landlord sued them on the guaranty. Are they bound?
-A*) No, because the agent actively misrepresented the character of the document, which overrides the duty to read.
+A*) No, because the agent misrepresented what the document was, which overrides the duty to read.
 = Correct. In *Park 100 Investors v. Kartes*, signers who were told a guaranty was "lease papers" under time pressure were not bound. Active misrepresentation of the document's nature defeats the duty-to-read defense.
-B) Yes, because a person is bound by what they sign.
+B) Yes, because a person who signs a document without reading it is bound by its terms.
 = Incorrect. The duty to read doesn't protect a party who misrepresented what the document was.
-C) Yes, because they were sophisticated business owners.
+C) Yes, because they were sophisticated business owners who should have read what they signed.
 = Incorrect. Sophistication didn't save the landlord in *Park 100*.
-D) No, because guaranties must be notarized.
+D) No, because a personal guaranty of a commercial lease must be notarized to be valid.
 = Incorrect. Notarization isn't the issue.
 ===
 topic: Nondisclosure
 A tobacco buyer learned, before the news was public, that a war had ended, which would make tobacco prices rise. He bought a large quantity from a seller who didn't know. The buyer said nothing about the news, and the seller asked no question that the buyer answered falsely. The seller sued to undo the sale. What result under the classical rule?
-A) The seller wins, because the buyer had superior knowledge.
+A) The seller wins, because the buyer had superior knowledge that would change the price.
 = Incorrect. Under the classical rule there is no general duty to share superior information.
-B) The seller wins, because silence is always fraud.
+B) The seller wins, because staying silent about a fact that affects price is a form of fraud.
 = Incorrect. Silence is fraud only where there is a duty to disclose.
-C) The buyer wins, because the seller should have checked the news.
+C) The buyer wins, because the seller should have checked the news before selling.
 = Incorrect. The point is the absence of a duty, not the seller's diligence.
-D*) The buyer wins, because under the classical rule he had no duty to disclose what he knew about market conditions.
+D*) The buyer wins, because the classical rule imposes no duty to disclose market information.
 = Correct. *Laidlaw v. Organ* is the classic statement of the classical no-duty rule: the buyer who knew the war had ended, before the seller did, didn't have to disclose it. Compare *Hill v. Jones* for the modern duty to disclose latent defects.
 ===
 topic: Unconscionability
 Orphaned siblings, some of them minors, agreed to appear on a home makeover TV show. The producers gave them a long participation agreement on a take-it-or-leave-it basis. An arbitration clause was buried deep in it, and no one explained it. When the siblings later sued, the producers moved to compel arbitration. What result?
-A) Arbitration is compelled, because the siblings signed the agreement.
+A) Arbitration is compelled, because the siblings signed the agreement and are bound by its terms.
 = Incorrect. Signing doesn't immunize an unconscionable clause.
-B) Arbitration is compelled, because arbitration clauses are favored.
+B) Arbitration is compelled, because federal law favors arbitration clauses in written agreements.
 = Incorrect. Courts still refuse to enforce unconscionable arbitration clauses.
-C*) The clause is unenforceable, because it was both procedurally and substantively unconscionable.
+C*) The clause is unenforceable, because it was procedurally and substantively unconscionable.
 = Correct. In *Higgins v. Superior Court*, an arbitration clause buried in a participant agreement signed by orphaned siblings without explanation was unconscionable.
 D) The clause is unenforceable, because minors can't agree to arbitration.
 = Incorrect. Minority wasn't the basis of the holding.
 ===
 topic: Unconscionability as a sword
 Bank customers sued their banks to recover excessive overdraft fees the banks had already collected, claiming the fee practices were unconscionable. The banks argued unconscionability can be used only as a defense to enforcement, not as a basis for recovering money. What result?
-A) The banks win, because unconscionability is only a shield.
+A) The banks win, because unconscionability may be raised only as a defense to enforcement.
 = Incorrect. The court rejected this argument.
-B*) The customers may proceed, because unconscionability can be used affirmatively to recover money already paid.
+B*) The customers may proceed, because unconscionability can be used to recover money already paid.
 = Correct. In *In re Checking Account Overdraft Litigation*, the court allowed customers to use unconscionability as a sword to recover fees already taken.
-C) The banks win, because the fees were disclosed.
+C) The banks win, because the overdraft fees were disclosed in the account agreements.
 = Incorrect. Disclosure isn't a complete defense to unconscionability.
-D) The customers win automatically, because overdraft fees are illegal.
+D) The customers win automatically, because excessive overdraft fees are illegal.
 = Incorrect. The fees weren't per se illegal. The court allowed the claim to proceed.
 ===
 topic: Mutual mistake
 A breeder sold a cow to a buyer for a low price, because both believed she was barren. Before delivery, the seller discovered she was pregnant and worth far more. The seller refused to deliver. Under *Sherwood v. Walker*, what result?
-A) The buyer wins, because a mistake about value is no defense.
+A) The buyer wins, because a mistake about the cow's value is not a ground for rescission.
 = Incorrect. *Sherwood* held that the mistake went beyond value.
-B) The buyer wins, because the seller bore the risk of his own mistake.
+B) The buyer wins, because the seller bore the risk of his own mistake about his own cow.
 = Incorrect. The *Sherwood* court didn't allocate the risk to the seller.
-C) The seller wins, because he would make a large profit by reselling.
+C) The seller wins, because he would make a large profit by reselling her to someone else.
 = Incorrect. The seller's profit wasn't the basis of the rule.
-D*) The seller can rescind, because the mistake went to the very nature of the thing sold, not merely its quality.
+D*) The seller can rescind, because the mistake went to the very nature of the thing sold.
 = Correct. *Sherwood v. Walker* allowed rescission because a barren cow and a breeding cow were "different" things. Later courts like *Lenawee* criticized this test.
 ===
 topic: Mutual mistake
 Fred bought a lot to build his house. Neither he nor the seller knew that a zoning restriction barred residential building on it. Fred discovered the restriction after closing and sued to rescind. What result under *Gartner v. Eikill*?
-A*) Fred may rescind, because both parties were mistaken about a basic assumption that made the land unusable for its intended purpose.
+A*) Fred may rescind, because the shared mistake about a basic assumption left the land unusable for its purpose.
 = Correct. *Gartner v. Eikill* allowed rescission for mutual mistake about a zoning restriction, a result that sits uneasily with *Lenawee*.
-B) Fred may not rescind, because buyers always bear the risk of zoning.
+B) Fred may not rescind, because buyers always bear the risk of zoning restrictions on land they buy.
 = Incorrect. *Gartner* didn't place the risk on the buyer.
-C) Fred may not rescind, because the mistake was only about value.
+C) Fred may not rescind, because the mistake affected only the land's value, not its nature.
 = Incorrect. The court treated the mistake as going to a basic assumption.
-D) Fred may rescind only if the seller knew of the restriction.
+D) Fred may rescind only if the seller knew about the restriction and failed to disclose it.
 = Incorrect. That would be misrepresentation or nondisclosure. Mutual mistake applies when neither knew.
 ===
 topic: Impossibility
 An owner agreed to let a promoter use his music hall for four concerts. Before the first concert, the hall burned down through no one's fault. The promoter sued for its wasted advertising costs. What result?
-A) The promoter wins, because the owner promised to provide the hall.
+A) The promoter wins, because the owner promised to provide the hall and failed to do so.
 = Incorrect. The owner's duty was discharged when the hall was destroyed.
-B) The promoter wins, because the owner should have insured the hall.
+B) The promoter wins, because the owner should have insured the hall against fire.
 = Incorrect. Insurance doesn't create liability.
-C*) The owner is excused, because the contract depended on the hall's continued existence.
+C*) The owner is excused, because the contract depended on the hall's existence.
 = Correct. In *Taylor v. Caldwell*, destruction of the music hall without fault excused both parties, because the contract rested on an implied condition that the hall would exist.
-D) The owner is excused only if he rebuilds.
+D) The owner is excused, but only if he offers to rebuild the hall within a reasonable time.
 = Incorrect. Rebuilding wasn't required.
 ===
 topic: Impracticability
 A road contractor agreed to take all the gravel it needed for a bridge from a landowner's property. After taking what was above water, it found that the rest lay below the water line and would cost about ten times as much to extract. It bought gravel elsewhere. The landowner sued. What result?
-A) The landowner wins, because cost increases are never an excuse.
+A) The landowner wins, because an increase in the cost of performance is never an excuse.
 = Incorrect. *Mineral Park* is the classic case where an extreme cost increase excused performance.
-B*) The contractor is excused, because extracting the gravel was so extremely costly it was impracticable.
+B*) The contractor is excused, because the tenfold extraction cost made performance impracticable.
 = Correct. *Mineral Park Land v. Howard* excused a contractor from taking gravel below the water line because extracting it would cost about ten times the normal cost. It is the origin of commercial impracticability.
-C) The contractor is excused, because any cost increase over 50% is impracticability.
+C) The contractor is excused, because any cost increase over 50% amounts to impracticability.
 = Incorrect. There is no percentage test.
-D) The landowner wins, because the contractor assumed the risk of the gravel's location.
+D) The landowner wins, because the contractor assumed the risk of where the gravel lay.
 = Incorrect. The court held the contractor was excused.
 ===
 topic: Express conditions
 A contract said: "The builder shall obtain all necessary permits before beginning work." The builder began work without one permit, which it obtained a week later. The owner argues this was a failed express condition that excused the owner from paying. How will a court most likely read the clause?
-A) As an express condition, so the owner's duty to pay is discharged.
+A) As an express condition, so the builder's failure discharged the owner's duty to pay.
 = Incorrect. Courts don't read doubtful language as a condition.
-B) As an express condition that was excused by waiver.
+B) As an express condition that the owner waived by letting the work go forward.
 = Incorrect. The clause probably isn't a condition at all.
-C) As unenforceable, because it is too vague.
+C) As unenforceable, because it doesn't say which permits are necessary.
 = Incorrect. The clause is clear enough.
-D*) As a promise, so the owner can recover damages for any breach but must still pay.
+D*) As a promise, because § 227 avoids reading doubtful terms as conditions that cause forfeiture.
 = Correct. Under Restatement § 227, a doubtful term isn't read as a condition if that would increase the risk of forfeiture. The clause reads as the builder's promise, so the delay is at most a breach.
 ===
 topic: Material and total breach
 Gus agreed to buy shares from Hal. Gus's check for the balance bounced. Over the next several weeks Gus repeatedly promised to pay and didn't. Hal declared the contract terminated, sold the shares to someone else at a lower price, and sued Gus. Was Hal entitled to terminate?
-A*) Yes, because Gus's repeated failure to pay was a total breach that let Hal terminate, resell and recover damages.
+A*) Yes, because the repeated failures to pay were a total breach.
 = Correct. In *Sackett v. Spindler*, a buyer's bounced check and broken promises to pay amounted to a total breach. The seller could terminate, resell and recover damages.
-B) No, because Gus hadn't repudiated.
+B) No, because Gus never said he wouldn't pay, so he hadn't repudiated the contract.
 = Incorrect. A total breach can come from failure to perform, not just repudiation.
-C) No, because a material breach only allows suspension.
+C) No, because a material breach allows the other party only to suspend its own performance.
 = Incorrect. A material breach becomes total if not cured within a reasonable time.
-D) Yes, but only if the contract had an express termination clause.
+D) Yes, but only if the contract had an express clause allowing termination for nonpayment.
 = Incorrect. Termination is allowed for total breach without an express clause.
 ===
 topic: Retraction of repudiation
 Ivy contracted to sell her land to Jake, closing on June 30. On May 1, she unequivocally told Jake she wouldn't sell. On May 10, before Jake did anything, Ivy told him she had changed her mind and would sell. Jake wants to sue for breach. Can he?
-A) Yes, because a repudiation can never be retracted.
+A) Yes, because a definite repudiation can never be retracted once it has been made.
 = Incorrect. A repudiation can be retracted until the other party relies, cancels or says it considers the repudiation final.
-B) Yes, because the repudiation was definite and unequivocal.
+B) Yes, because the May 1 repudiation was definite and unequivocal, so it was a total breach.
 = Incorrect. The repudiation was definite, but Ivy retracted it in time.
-C*) No, because Ivy retracted her repudiation before Jake relied, cancelled or declared the contract over.
+C*) No, because Ivy retracted before Jake relied, cancelled or treated the deal as over.
 = Correct. A retraction is effective until the other party has materially relied, cancelled or indicated that it considers the repudiation final (see *Truman L. Flatt & Sons v. Schupf*).
-D) No, because Jake must wait until June 30 to sue.
+D) No, because Jake must wait until the June 30 closing date to sue for breach.
 = Incorrect. If the repudiation hadn't been retracted, Jake could have sued right away.
 ===
 topic: Expectation damages: land
 Buyers agreed to buy a commercial building for $3 million. They breached. At the time of breach, the market value was $2.6 million. A year later, the highly motivated sellers resold for $2.5 million. What is the sellers' measure of damages?
-A) $500,000, the difference between the contract and resale prices.
+A) $500,000, the difference between the contract price and the later resale price.
 = Incorrect. The resale price may be evidence of value, but the measure is value at the time of breach.
-B*) The contract price minus the market value at the time of breach.
+B*) The contract price minus the building's market value at the time of the buyers' breach.
 = Correct. In *Crabbys v. Hamilton*, the seller recovered the contract price minus market value at breach. A later resale can be evidence of that value.
-C) Nothing, because the sellers still own the building.
+C) Nothing, because the sellers still own the building and can sell it to someone else.
 = Incorrect. The sellers lost the benefit of their bargain.
-D) The full contract price.
+D) The full contract price, because the buyers' breach deprived the sellers of the sale.
 = Incorrect. That ignores the value of the property the sellers kept.
 ===
 topic: Mitigation: employment
 An employer wrongfully fired an employee with two years left on his contract. Instead of looking for work, the employee spent the time building himself a house. The employer argued his damages should be reduced for failure to mitigate. What must the employer show?
-A*) That comparable employment was available and the employee could have found it with reasonable effort.
+A*) That comparable jobs were available and could have been found with reasonable effort.
 = Correct. In *Maness v. Collins*, the employee recovered full damages because the employer never proved comparable jobs were available. The employer bears the burden on mitigation.
-B) Only that the employee didn't look for work.
+B) Only that the employee made no effort to look for another job after he was fired.
 = Incorrect. The employer must also prove that comparable work existed.
-C) That the employee made money building the house.
+C) That the employee earned money or saved money by building his own house.
 = Incorrect. The issue is comparable employment, not personal projects.
-D) Nothing, because an employee who doesn't look for work loses all damages.
+D) Nothing, because an employee who doesn't look for work forfeits all damages.
 = Incorrect. Failure to mitigate reduces damages only by what could have been earned.
 ===
 topic: Attorney's fees
 A seller won a breach of contract suit. The buyer had acted in bad faith before the litigation, refusing to pay without justification. The contract said nothing about fees, and no statute applied. Can the seller recover its attorney's fees as part of its damages?
-A) Yes, because fees are a foreseeable loss from breach.
+A) Yes, because attorney's fees are a foreseeable loss from a breach that forces a lawsuit.
 = Incorrect. Under the American rule, attorney's fees aren't ordinary contract damages.
-B) Yes, because the buyer acted in bad faith before litigation.
+B) Yes, because the buyer acted in bad faith before the litigation by refusing to pay.
 = Incorrect. *Zapata* held that pre-litigation bad faith doesn't justify fees.
-C) Yes, because the seller won.
+C) Yes, because the seller won, and the winning party recovers its fees from the loser.
 = Incorrect. In the United States, the winner doesn't automatically recover fees.
-D*) No, because under the American rule, fees require a contract term, a statute or a court's sanction power.
+D*) No: under the American rule, fees need a contract term, statute or sanction.
 = Correct. *Zapata Hermanos v. Hearthside Baking* held that a winning seller couldn't recover attorney's fees as damages. Each side pays its own fees absent a contract term, statute or sanction.

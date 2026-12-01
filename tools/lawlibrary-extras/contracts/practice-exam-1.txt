@@ -3,42 +3,42 @@ intro: Covers the whole course in syllabus order: formation, consideration and i
 ===
 topic: Objective theory
 Dana and Eli spent twenty minutes at a bar haggling over Dana's vintage motorcycle. Dana finally wrote "I agree to sell my 1972 Norton to Eli for $6,000" on a napkin, signed it, and handed it to Eli, who said "Deal" and shook hands. The next morning Dana told Eli she had only been joking and never meant to sell. Eli sues. Which is the most likely result?
-A) Dana wins, because she subjectively did not intend to be bound.
+A) Dana wins, because a contract requires that both parties actually intend to be bound when they agree.
 = Incorrect. Assent is judged objectively. A secret intention not to be bound does not matter when the outward words and conduct show a serious deal (*Lucy v. Zehmer*).
 B) Dana wins, because an agreement made in a bar over drinks is presumed to be a joke.
 = Incorrect. There is no such presumption. The bar setting cuts toward jest, but the long negotiation, the written terms and the signature cut the other way.
-C*) Eli wins, because a reasonable person in Eli's position would have understood Dana to be serious.
+C*) Eli wins, because Dana's outward words and conduct showed a serious intent to sell.
 = Correct. Under the objective theory, the question is what a reasonable person in the other party's position would think. The negotiation, the writing and the signature would lead a reasonable buyer to take Dana at her word, as in *Lucy v. Zehmer*.
-D) Eli wins, but only because Dana signed a writing.
+D) Eli wins, but only because Dana's signature on the napkin satisfied the formal requirements for a sale.
 = Incorrect. The signature is strong evidence of serious intent, but it is not the rule. The test is the reasonable person's reading of all the words and conduct, signed or not.
 ===
 topic: Offers and advertisements
 A local electronics store ran a newspaper ad: "Brand X 65-inch television, $399. Sale ends Sunday." The ad mistakenly listed a price $600 below the store's intended price. On Saturday, Frank came in with $399 and said, "I accept your offer." The store refused to sell. Was a contract formed?
-A) Yes, because the ad stated a specific item and price.
+A) Yes, because the ad named a specific product, a specific price and a deadline, leaving nothing to negotiate.
 = Incorrect. A product and a price alone do not make an ad an offer. The ad has to show a clear commitment and leave nothing open for negotiation.
-B) Yes, because the store is bound by the objective meaning of its ad.
+B) Yes, because a reasonable reader would take the ad as the store's commitment to sell at that price.
 = Incorrect. The objective meaning of an ordinary price ad is an invitation to come in and make an offer. It is not a promise to sell to everyone who shows up.
-C) No, because the price in the ad was a mistake.
+C) No, because the $600 pricing error lets the store avoid any contract the ad created.
 = Incorrect. The mistake is not why there is no contract. Even a correctly priced ad like this one would be an invitation to deal, not an offer.
-D*) No, because the ad was most likely an invitation to deal, and Frank's statement was an offer the store could reject.
+D*) No, because the ad was an invitation to deal, so Frank made an offer the store could reject.
 = Correct. Ads are generally invitations to make offers, because a reasonable reader knows a store doesn't intend to be bound to unlimited buyers (*Lonergan v. Scolnick*; *Leonard v. Pepsico*). Frank's "acceptance" was really an offer, which the store rejected.
 ===
 topic: Counteroffer and rejection
 On June 1, Gina offered in writing to sell her lake lot to Hal for $300,000, the offer to remain open until June 15. On June 5, Hal replied, "I accept, provided you include the dock and the boat." Gina did not respond. On June 10, Hal wrote, "Forget the dock and boat. I accept your June 1 offer for $300,000." Gina refused to sell. Is there a contract?
-A*) No, because Hal's June 5 reply was a counteroffer that terminated his power to accept Gina's offer.
+A*) No, because Hal's conditional reply was a counteroffer, which ended his power to accept.
 = Correct. Under the mirror-image rule, a reply that adds conditions is a counteroffer, and a counteroffer is a rejection. Once Hal rejected, Gina's offer was dead and his June 10 "acceptance" was only a new offer.
-B) Yes, because Gina's offer was to stay open until June 15.
+B) Yes, because Gina promised in writing to hold the offer open until June 15, and Hal accepted before then.
 = Incorrect. The stated deadline doesn't keep an offer alive after the offeree rejects it. Gina gave no consideration-backed option, and Hal's counteroffer ended his power of acceptance.
 C) Yes, because Hal's June 5 reply was an acceptance with a mere suggestion about the dock.
 = Incorrect. "Provided you include" makes the acceptance conditional on new terms. A conditional acceptance is a counteroffer, not an acceptance.
-D) No, because Gina never signed anything after June 1.
-= Incorrect. Gina's signature isn't the issue. The issue is that Hal's power of acceptance ended when he made a counteroffer.
+D) No, because a land sale needed Gina's signature on the final deal, and she signed nothing after June 1.
+= Incorrect. A signature isn't the issue. Hal's counteroffer ended his power of acceptance, so there was never an acceptance for anyone to sign.
 ===
 topic: Revocation
 Irene offered to sell her farm to Jack for $500,000 and told him, "You have until Friday to decide." Jack paid nothing for this promise. On Wednesday, Jack learned from a reliable neighbor that Irene had signed a contract to sell the farm to someone else. On Thursday, Jack delivered a written acceptance to Irene. Is Irene bound to sell to Jack?
-A) Yes, because Irene promised to keep the offer open until Friday.
+A) Yes, because Irene expressly promised that Jack had until Friday, and Jack accepted on Thursday.
 = Incorrect. A promise to hold an offer open is not binding without consideration. Irene's "until Friday" made the offer revocable at any time.
-B*) No, because Jack's reliable knowledge that Irene had sold the farm to another revoked the offer.
+B*) No, because Jack reliably learned of the sale, which revoked the offer.
 = Correct. An offer is revoked indirectly when the offeree learns from a reliable source that the offeror has taken definite action inconsistent with the offer. As *Normile v. Miller* puts it, "you snooze, you lose."
 C) No, because an offer to sell land can be accepted only in a signed writing delivered in person.
 = Incorrect. There is no such rule for acceptance. Jack's written acceptance would have worked if the offer had still been open.
@@ -51,27 +51,27 @@ A) No, because an offer for a unilateral contract can be revoked or modified any
 = Incorrect. That was the classical rule, but modern law protects an offeree who has begun performing (Restatement § 45).
 B) No, because Kim did not promise to do anything, so there was no consideration.
 = Incorrect. In a unilateral contract the offeree accepts by performing, and the performance itself is the consideration.
-C*) Yes, because once Kim began performing, the brokerage could not change the terms of its offer.
+C*) Yes, because once Kim began performing, the brokerage could not change its terms.
 = Correct. Beginning performance of a unilateral offer creates an option contract (§ 45), so the offeror can't revoke or add new conditions. *Cook v. Coldwell Banker* held exactly this about a banquet condition added mid-year.
 D) Yes, but only if Kim can show she relied to her detriment under promissory estoppel.
 = Incorrect. Kim doesn't need promissory estoppel. Her part performance made the offer irrevocable under § 45 and she then completed performance, forming a contract.
 ===
 topic: Acceptance by mail
 On Monday, Leo mailed Mia an offer to sell his printing press. Mia received it Tuesday and mailed a proper acceptance Wednesday morning. Wednesday afternoon, Leo called Mia and said, "I revoke my offer." Mia's letter reached Leo on Friday. Is there a contract?
-A) No, because Leo revoked before he received Mia's acceptance.
+A) No, because Leo's revocation reached Mia before her acceptance reached Leo.
 = Incorrect. Under the mailbox rule, acceptance was effective when Mia mailed it, before Leo's revocation.
 B) No, because a revocation is effective when sent and an acceptance is effective when received.
 = Incorrect. This reverses the rules for acceptance. An acceptance is effective on dispatch. A revocation is effective when the offeree receives it.
 C) Yes, but only if Mia had relied on the contract before Leo called.
 = Incorrect. Reliance is not required. The contract formed when the acceptance was dispatched.
-D*) Yes, because Mia's acceptance was effective when she mailed it on Wednesday morning.
+D*) Yes, because under the mailbox rule Mia's acceptance took effect when she mailed it.
 = Correct. Under the mailbox rule, an acceptance is effective on dispatch. By the time Leo called to revoke, a contract already existed.
 ===
 topic: Definiteness
 A five-year commercial lease gave the tenant an option to renew for another five years "at a rental to be agreed upon, in line with comparable business properties." When the tenant tried to exercise the option, the parties could not agree on rent, and the tenant asked the court to set a reasonable rent. What will the court most likely do?
 A) Set a fair market rent, because courts supply reasonable terms when the parties intended to be bound.
 = Incorrect. Courts sometimes fill gaps, but here the parties expressly left price to their future agreement. *Walker v. Keith* refused to set the rent.
-B*) Refuse to enforce the renewal option, because an agreement to agree on rent is too indefinite.
+B*) Refuse to enforce the renewal option, because an agreement to agree on future rent is too indefinite to enforce.
 = Correct. In *Walker v. Keith*, a renewal option with rent "to be agreed upon" on a vague comparative basis was too indefinite to enforce, and the court would not make the agreement for the parties.
 C) Enforce the option at the original rent, because that is the only rent the parties ever agreed on.
 = Incorrect. Nothing in the clause adopts the old rent. The parties contemplated a new rent, which they never agreed on.
@@ -80,42 +80,42 @@ D) Enforce the option, because the reference to comparable properties provides a
 ===
 topic: Letters of intent
 Owner sent Builder a letter of intent: "We have awarded you the contract for the terminal renovation. A formal contract will follow. Owner reserves the right to cancel this letter if the parties cannot agree on a fully executed contract." Builder began lining up subcontractors. Owner then cancelled and awarded the job to someone else. Builder sues for breach. What is the best statement of the law?
-A) The letter is not binding, because a letter of intent is never an enforceable contract.
+A) The letter is not binding, because it expressly contemplated a formal contract that was never signed.
 = Incorrect. A letter of intent can be binding if the parties intended to be bound by it. There is no categorical rule.
 B) The letter is binding, because it said Builder was "awarded" the contract.
 = Incorrect. "Awarded" points toward a binding deal, but the cancellation clause and the promised formal contract point the other way. One phrase doesn't decide it.
-C*) Whether the letter is binding depends on the parties' intent, and an ambiguous letter like this one raises a question of fact.
+C*) It depends on the parties' intent, and this ambiguous letter raises a question of fact.
 = Correct. In *Quake Construction v. American Airlines*, a letter that awarded the job but also had a cancellation clause and contemplated a formal contract was ambiguous, so intent was a fact question for trial.
-D) The letter is binding, because Builder relied on it by lining up subcontractors.
+D) The letter is binding, because Builder relied on it by lining up subcontractors before Owner cancelled.
 = Incorrect. Reliance may support a promissory estoppel claim, but it doesn't answer whether the letter itself was a contract. That turns on intent.
 ===
 topic: Consideration
 Nora's grandmother promised her $10,000 if Nora stayed off social media until she graduated from college. Nora, who had used social media daily, deleted her accounts and stayed off them for four years. The grandmother died before graduation, and her estate refuses to pay. Is the promise enforceable?
-A*) Yes, because Nora gave up something she had a legal right to do, at the grandmother's request.
+A*) Yes, because Nora gave up a legal right, and that is what her grandmother bargained for.
 = Correct. Refraining from something you have a legal right to do is a legal detriment, and here it was bargained for. This is *Hamer v. Sidway*, where the nephew gave up drinking and smoking until 21.
-B) No, because staying off social media benefited Nora, not her grandmother.
+B) No, because staying off social media benefited only Nora, so her grandmother received nothing in return.
 = Incorrect. Consideration doesn't require a benefit to the promisor. A bargained-for detriment to the promisee is enough (*Hamer v. Sidway*).
 C) No, because a promise between family members is presumed to be a gift.
 = Incorrect. Family promises can be gifts, but this one was an exchange: money for a specific forbearance the grandmother asked for.
-D) Yes, but only under promissory estoppel.
+D) Yes, but only under promissory estoppel, because Nora relied on the promise for four years.
 = Incorrect. Promissory estoppel isn't needed. The forbearance was bargained-for consideration, so there is an ordinary contract.
 ===
 topic: Gift or bargain
 Oscar told his niece, who lived 80 miles away, "If you come visit me next weekend, I'll give you my late wife's piano." She drove to his house, but Oscar changed his mind and kept the piano. She sues. Which argument best supports Oscar?
-A) The niece's drive was a legal detriment, so it was consideration.
+A) The niece's 80-mile drive was a legal detriment she incurred at Oscar's request, so it was consideration.
 = Incorrect. This argument helps the niece, not Oscar. In any event, a detriment counts only if it was bargained for.
-B) A promise to give away personal property must be in writing.
+B) A promise to give away valuable personal property is unenforceable unless it is in a signed writing.
 = Incorrect. No statute of frauds category covers this gift promise.
 C*) The trip was only a condition of a gift, because Oscar did not want the visit in exchange for the piano.
 = Correct. The test is whether the promisor wanted the act for its own sake or was just setting a condition for receiving a gift. Traveling to get a gift is classically a gratuity (*Kirksey v. Kirksey*), unlike *Pennsy Supply*, where the promisor benefited from the "free" material being taken.
-D) The piano was worth far more than the trip, so the consideration was inadequate.
+D) The piano was worth far more than the trip, so the consideration was too inadequate to enforce.
 = Incorrect. Courts don't review the adequacy of consideration (*Batsakis v. Demotsis*). The issue is whether there was a bargain at all.
 ===
 topic: Implied promises and illusory deals
 Pat, a fashion designer, gave Quinn the exclusive right to place Pat's endorsements and license her designs for one year, in exchange for half of all profits. Quinn's agreement did not say Quinn had to do anything. Pat then licensed a design directly to a perfume company. When Quinn sued, Pat argued the contract was unenforceable for lack of mutuality. Who wins?
 A) Pat, because Quinn never promised to do anything, so Quinn's promise was illusory.
 = Incorrect. The court will imply a promise to use reasonable efforts, which makes Quinn's side real. This is *Wood v. Lucy, Lady Duff-Gordon*.
-B*) Quinn, because the exclusive arrangement implies a promise by Quinn to use reasonable efforts.
+B*) Quinn, because the exclusive deal implies Quinn's promise to use reasonable efforts.
 = Correct. In *Wood v. Lucy, Lady Duff-Gordon*, Cardozo read an implied promise of reasonable efforts into an exclusive agency. Without it, the deal would make no business sense, so the contract was not illusory.
 C) Pat, because an exclusive license must be in writing.
 = Incorrect. A one-year deal can be performed within a year, so it isn't within the statute of frauds, and the issue here is consideration.
@@ -124,13 +124,13 @@ D) Quinn, because Pat's promise of exclusivity was enough consideration for the 
 ===
 topic: Promissory estoppel
 Ray, a manager in Ohio, was told by Sun Co.'s CEO, "The Denver job is yours, starting March 1. Quit your job and come on out." Relying on this, Ray quit, sold his house at a loss and moved to Denver. Sun Co. then hired someone else. There was no contract because the job was at-will and the terms were never settled. What is Ray's best claim and likely remedy?
-A) Breach of contract, with damages equal to a year's salary.
+A) Breach of contract, with damages equal to a year's salary, because Ray accepted the CEO's offer by moving.
 = Incorrect. The facts say there was no enforceable contract. Ray's claim must rest on a substitute for consideration.
-B) Promissory estoppel, with damages equal to the full salary he expected to earn.
+B) Promissory estoppel, with damages equal to the full salary he expected to earn in Denver.
 = Incorrect. Promissory estoppel can support expectation damages, but the remedy is "limited as justice requires." For an at-will job, courts usually limit recovery to reliance losses.
-C) Restitution, because Sun Co. was unjustly enriched by Ray's move.
+C) Restitution, because Sun Co. was unjustly enriched when Ray relocated to Denver at its request.
 = Incorrect. Sun Co. received no benefit from Ray's move. Restitution requires a benefit conferred on the defendant.
-D*) Promissory estoppel, with damages likely limited to his reliance losses such as moving costs and the loss on his house.
+D*) Promissory estoppel, with damages likely limited to reliance losses like his moving costs.
 = Correct. A promise the promisor should expect to induce reliance, actual reliance and injustice without enforcement satisfy § 90. The remedy may be limited as justice requires, usually to reliance (compare *Walser v. Toyota Motor Sales*).
 ===
 topic: Subcontractor bids
@@ -139,108 +139,108 @@ A) No, because Sub's bid was an offer that Sub could revoke at any time before a
 = Incorrect. That is the result in *James Baird v. Gimbel Bros.*, which is now the minority view. Most courts follow *Drennan*.
 B*) Yes, because Sub should have expected GC to rely on its bid, which made the bid irrevocable.
 = Correct. Under *Drennan v. Star Paving* and Restatement § 87(2), an offer the offeror should reasonably expect to induce substantial reliance before acceptance is binding as an option to the extent needed to avoid injustice.
-C) Yes, because GC accepted Sub's bid by listing Sub in its own bid.
+C) Yes, because GC accepted Sub's bid when it listed Sub as its paving subcontractor in the winning bid.
 = Incorrect. Listing a sub's bid is reliance, not acceptance. GC never accepted, which is why GC needs § 87(2) to keep the bid open.
-D) No, because Sub's bid was the product of a mistake.
+D) No, because Sub's bid rested on a mistake, and a mistaken bid may be withdrawn before acceptance.
 = Incorrect. In *Drennan*, the sub's mistake did not excuse it. The GC had no reason to know of the error, and the sub bore the risk.
 ===
 topic: Options
 In a signed writing, Seller gave Buyer "an option to purchase Blackacre for $200,000 any time before December 31, in consideration of $10 and other valuable consideration." Buyer never paid the $10. In October, Buyer learned that Seller had sold Blackacre to someone else. In November, Buyer tried to exercise the option. What result?
-A) Buyer can exercise the option, because the writing recites consideration.
+A) Buyer can exercise the option, because the signed writing recites $10 and other valuable consideration.
 = Incorrect. In *Berryman v. Kmoch*, a recital of $10 that was never paid did not make the option binding.
 B) Buyer can exercise the option, because Seller's signed writing is enough without consideration.
 = Incorrect. That is the UCC firm offer rule (§ 2-205), which covers merchants' offers for goods, not land.
-C*) Buyer cannot exercise the option, because without consideration it was a revocable offer, revoked when Buyer learned of the sale.
+C*) Buyer cannot, because the unpaid option was a revocable offer, revoked when Buyer learned of the sale.
 = Correct. An option needs consideration. With no payment, it was just an offer, and Buyer's reliable knowledge of the sale revoked it (*Berryman v. Kmoch*; *Normile v. Miller*).
-D) Buyer cannot exercise the option, because options to buy land are not enforceable.
+D) Buyer cannot exercise the option, because options to buy land are unenforceable unless recorded.
 = Incorrect. Land options are common and enforceable when supported by consideration.
 ===
 topic: UCC firm offers
 On March 1, a lumber dealer sent a contractor a signed letter: "We will sell you 10,000 board feet of oak at $4 per foot. This price is guaranteed for six months." The contractor paid nothing. On July 15, before the contractor accepted, the dealer revoked. Is the revocation effective?
 A) No, because the dealer guaranteed the price for six months in a signed writing.
 = Incorrect. A merchant's firm offer is irrevocable only for the stated time up to three months, no matter what period the offer states.
-B*) Yes, because a merchant's signed firm offer is irrevocable for no more than three months.
+B*) Yes, because a merchant's firm offer is irrevocable for at most three months.
 = Correct. Under UCC § 2-205, a merchant's signed written offer to buy or sell goods that assures it will be held open is irrevocable without consideration for the stated time, but not longer than three months. July 15 is past that.
 C) Yes, because an offer without consideration can always be revoked.
 = Incorrect. The UCC firm offer rule is an exception. The offer was irrevocable until June 1.
-D) No, because the contractor reasonably relied on the guaranteed price.
+D) No, because the contractor reasonably relied on the six-month guarantee in planning its jobs.
 = Incorrect. The facts show no reliance, and the UCC rule sets a firm three-month cap.
 ===
 topic: Charitable subscriptions
 At a gala, a wealthy alumna signed a pledge card promising $1 million to State University "for general purposes." Nothing was named after her, and the university took no action in reliance before she died. Her estate refuses to pay. Under Restatement § 90(2), is the pledge enforceable?
-A) No, because the university gave no consideration.
+A) No, because the university gave nothing in exchange, so the pledge was an unenforceable gift promise.
 = Incorrect. Under § 90(2), a charitable subscription is binding without consideration.
-B) No, because the university did not rely on the pledge.
+B) No, because the university took no action in reliance before the donor died.
 = Incorrect. Section 90(2) removes the reliance requirement for charitable subscriptions.
-C) Yes, but only if the university can show it would suffer injustice.
+C) Yes, but only if the university can show injustice would result if the pledge went unenforced.
 = Incorrect. That is the ordinary § 90(1) test. Section 90(2) relaxes it for charitable pledges.
-D*) Yes, because a charitable subscription is binding under § 90(2) without proof of reliance.
+D*) Yes, because § 90(2) makes a charitable subscription binding without any proof of reliance.
 = Correct. Section 90(2) makes charitable subscriptions binding without proof that the promise induced action or forbearance (compare *King v. Trustees of Boston University*).
 ===
 topic: Restitution
 Vic collapsed unconscious on a sidewalk. Paramedics took him to a hospital, where he received $40,000 of emergency treatment. Vic never agreed to pay and later refused, saying he never asked for care. Can the hospital recover?
-A) No, because there was no offer or acceptance.
+A) No, because Vic never agreed to pay, so there was no offer or acceptance.
 = Incorrect. That defeats a contract claim, but restitution (a contract implied in law) doesn't need assent.
-B*) Yes, the reasonable value of the services, in restitution.
+B*) Yes, the reasonable value of the necessary emergency services, in restitution.
 = Correct. A provider who gives necessary emergency services, intending to charge, may recover their reasonable value to prevent unjust enrichment (*Credit Bureau Enterprises v. Pelo*).
-C) Yes, whatever amount the hospital's standard rate sheet lists.
+C) Yes, whatever amount the hospital's standard rate sheet lists for that treatment.
 = Incorrect. Restitution measures the reasonable value of the benefit, not the provider's posted prices.
-D) No, because the hospital was a volunteer.
+D) No, because a provider who acts without being asked is a volunteer and can't recover.
 = Incorrect. The rule against volunteers doesn't apply to emergency services by a professional who expected payment.
 ===
 topic: Promissory restitution
 Wes, a mill worker, saw a heavy block about to fall on his supervisor, Yolanda. He diverted it, saving her life but suffering permanent injuries. Grateful, Yolanda promised to pay Wes $50 a week for life. She paid for years, then her estate stopped. Under Restatement § 86, is the promise enforceable?
-A) No, because past consideration is no consideration.
+A) No, because Wes's act came before the promise, and past consideration is no consideration.
 = Incorrect. That is the classical rule, but § 86 and *Webb v. McGowin* make an exception for a promise made in recognition of a material benefit.
-B) No, because Yolanda's promise was only a moral obligation.
+B) No, because a promise based only on gratitude and moral obligation is not enforceable.
 = Incorrect. In *Mills v. Wyman* a moral obligation alone failed, but there the father received no benefit himself. Yolanda personally received a great benefit.
-C*) Yes, because Yolanda made the promise in recognition of a material benefit she had received.
+C*) Yes, because she promised in recognition of a material benefit she received.
 = Correct. Under § 86 and *Webb v. McGowin*, a promise made in recognition of a benefit previously received by the promisor is binding to the extent necessary to prevent injustice, unless it was a gift or is disproportionate to the benefit.
-D) Yes, because Wes relied on the promise.
+D) Yes, because Wes relied on Yolanda's promise during the years she paid him.
 = Incorrect. The facts don't show reliance on the promise, which came after the rescue. The theory is promissory restitution, not estoppel.
 ===
 topic: UCC scope
 Zeta Co. agreed to buy a custom ventilation system for $500,000. The price covered the fans, ducts and controls (about $420,000) and installation ($80,000). The parties dispute whether the UCC applies. What is the best answer?
-A*) The UCC applies, because the predominant purpose of the contract is the sale of goods.
+A*) The UCC applies to the whole contract, because its predominant purpose is the sale of goods.
 = Correct. For mixed contracts, courts ask whether the predominant purpose is goods or services. Here most of the value and the thrust of the deal is the equipment (compare *Jannusch v. Naffziger*).
-B) The UCC does not apply, because the contract includes services.
+B) The UCC does not apply, because the contract includes $80,000 of installation services.
 = Incorrect. Including services doesn't remove a contract from Article 2. The test is the predominant purpose.
 C) The UCC applies only to the equipment, and the common law applies to installation.
 = Incorrect. Most courts classify the whole contract by its predominant purpose rather than splitting it.
-D) The common law applies, because the equipment is custom-made.
+D) The common law applies, because equipment custom-built to the buyer's specifications isn't a good.
 = Incorrect. Specially made goods are still goods.
 ===
 topic: Battle of the forms
 Buyer sent a purchase order for 500 widgets. Seller replied with an acknowledgment form containing an extra clause, and its form stated: "Our acceptance is expressly conditional on your assent to all terms on this form." Buyer never responded to that statement, but Seller shipped and Buyer paid. A dispute arises over Seller's extra clause. What governs?
-A) Seller's form, because it was the last form sent before performance.
+A) Seller's form, because it was the last form sent and Buyer accepted it by paying for the goods.
 = Incorrect. That is the common law "last shot" approach, which § 2-207 rejects.
-B) Buyer's form, because Seller's form was an acceptance.
+B) Buyer's form, because Seller's form was an acceptance and its extra clause materially altered the deal.
 = Incorrect. Seller's form was not an acceptance, because it was expressly conditional on Buyer's assent to Seller's terms.
-C*) A contract formed by conduct under § 2-207(3), consisting of the terms on which the writings agree plus UCC gap-fillers.
+C*) A contract formed by conduct under § 2-207(3), consisting of the terms the writings agree on plus UCC gap-fillers.
 = Correct. An expressly conditional response is not an acceptance under § 2-207(1). When the parties perform anyway, § 2-207(3) creates a contract consisting of the agreed terms plus UCC gap-fillers.
-D) No contract exists, because the forms do not match.
+D) No contract exists, because the forms do not match and neither party assented to the other's terms.
 = Incorrect. The parties' conduct recognized a contract, so § 2-207(3) supplies one.
 ===
 topic: Good faith
 A film studio agreed to pay a director $1 million and to "consider" her film proposals, with the right to accept or reject them in its sole discretion. The studio rejected every proposal. Evidence showed it had never intended to consider any of them. The director sues. What is the likely result?
-A) The studio wins, because its express discretion permitted it to reject every proposal.
+A) The studio wins, because its express "sole discretion" clause let it reject every proposal for any reason.
 = Incorrect. Express discretion is still subject to the implied covenant of good faith (*Locke v. Warner Bros.*).
-B) The studio wins, because it paid the $1 million.
+B) The studio wins, because it paid the $1 million fee, which fully performed its side of the deal.
 = Incorrect. Paying the fee doesn't satisfy the separate promise to consider proposals in good faith.
-C) The director wins, because the studio was required to produce at least one film.
+C) The director wins, because the promise to consider proposals required the studio to make at least one film.
 = Incorrect. The studio had no duty to produce any film. It had a duty to exercise its discretion honestly.
-D*) The director can proceed, because the studio must exercise its discretion in good faith, and evidence that it never intended to consider her proposals raises a triable issue.
+D*) The director can proceed, because evidence that the studio never meant to consider her proposals shows bad faith.
 = Correct. In *Locke v. Warner Bros.*, the implied covenant of good faith limited Warner's "sole discretion," and evidence that it never meant to consider Locke's proposals defeated summary judgment.
 ===
 topic: Statute of frauds: one-year provision
 Ana was hired orally as project manager "for as long as the Henderson project lasts," which both parties expected to take about 18 months. She was fired after three months. The employer argues the contract is unenforceable under the statute of frauds. Is it?
-A) Yes, because the parties expected performance to take more than a year.
+A) Yes, because both parties expected the project, and so the contract, to last about 18 months.
 = Incorrect. The one-year provision applies only if the contract cannot possibly be performed within a year, not if it probably won't be.
-B*) No, because the project could possibly have ended within a year, so the contract is outside the one-year provision.
+B*) No, because the project could possibly have been finished within one year.
 = Correct. Courts read the one-year provision narrowly. If it is possible to fully perform within a year, the contract is outside the statute, even if everyone expects it to take longer.
-C) Yes, because employment contracts must always be in writing.
+C) Yes, because a contract to employ a manager for a project must always be in writing.
 = Incorrect. There is no general writing requirement for employment contracts. Only those that can't be performed within a year are covered.
-D) No, because Ana relied on the promise.
+D) No, because Ana relied on the promise by taking the job, which takes it out of the statute.
 = Incorrect. Reliance can support enforcement under § 139, but here the statute doesn't apply in the first place.
 ===
 topic: Statute of frauds: the writing
@@ -249,32 +249,32 @@ A) The contract is unenforceable, because the memo with the two-year term was un
 = Incorrect. Signed and unsigned documents may be read together if they clearly refer to the same transaction (*Crabtree v. Elizabeth Arden*).
 B) The contract is unenforceable, because a single writing must contain all the essential terms.
 = Incorrect. The writing may consist of several documents pieced together.
-C*) The contract is enforceable if the signed and unsigned documents refer to the same transaction, and parol evidence may show that connection.
+C*) Enforceable, if the signed and unsigned documents clearly refer to the same transaction.
 = Correct. In *Crabtree v. Elizabeth Arden*, signed payroll cards and an unsigned memo were read together to satisfy the statute, and parol evidence could show they related to the same deal.
 D) The contract is enforceable, because two-year employment contracts are outside the statute.
 = Incorrect. A two-year contract cannot be performed within one year, so it is within the statute.
 ===
 topic: Statute of frauds: part performance
 Sam orally agreed to sell Tara a one-acre home site. With Sam's knowledge, Tara moved onto the land, put in a septic system and built a house, spending $85,000. Sam then refused to deed the land, citing the statute of frauds. Tara sues for specific performance. What result?
-A) Sam wins, because an oral contract to sell land is unenforceable.
+A) Sam wins, because an oral contract to sell land is unenforceable under the statute of frauds.
 = Incorrect. The part-performance exception can take an oral land contract out of the statute.
-B*) Tara wins, because her possession and substantial improvements are part performance that takes the contract out of the statute.
+B*) Tara wins, because her possession and substantial improvements are part performance.
 = Correct. Taking possession and making substantial improvements in reliance on an oral land sale can satisfy the part-performance exception, supporting specific performance (*Beaver v. Brumlow*).
-C) Tara can recover only the value of the improvements in restitution.
+C) Tara can recover only the value of the improvements in restitution, not the land itself.
 = Incorrect. Restitution is an alternative, but *Beaver v. Brumlow* granted specific performance on facts like these.
-D) Sam wins, because Tara never paid the purchase price.
+D) Sam wins, because Tara never paid the purchase price, which part performance requires.
 = Incorrect. Payment isn't required. Possession plus improvements can be enough.
 ===
 topic: Statute of frauds: UCC
 A grain dealer and a mill operator, both merchants, orally agreed on a sale of corn for $40,000. The next day the dealer sent the mill a signed confirmation stating the quantity and price. The mill received it and never responded. When prices fell, the mill refused to take the corn, citing the statute of frauds. What result?
-A) The mill wins, because it never signed anything.
+A) The mill wins, because it never signed anything, and the statute requires the charged party's signature.
 = Incorrect. Between merchants, a confirmation that the recipient doesn't object to within 10 days satisfies the statute against the recipient.
 B) The mill wins, because a $40,000 sale of goods requires a writing signed by both parties.
 = Incorrect. The statute requires a writing signed by the party to be charged, and the merchant's confirmation rule substitutes for the mill's signature.
-C*) The dealer wins on the statute of frauds, because the mill failed to object to the merchant's confirmation within 10 days.
+C*) The dealer, because the mill didn't object to the confirmation within 10 days.
 = Correct. Under § 2-201(2), between merchants, a written confirmation sufficient against the sender binds the recipient if it has reason to know its contents and doesn't object in writing within 10 days. The dealer still must prove the oral contract.
-D) The dealer wins, because goods over $500 are outside the statute.
-= Incorrect. Sales of goods for $500 or more are within the statute.
+D) The dealer wins, because the statute of frauds doesn't apply to sales between merchants.
+= Incorrect. Sales of goods for $500 or more are within the statute, merchants included. The merchant rule changes what writing will do, not whether one is needed.
 ===
 topic: Parol evidence
 A signed equipment lease, fully integrated with a merger clause, set the rent at $5,000 per month. The tenant offers evidence that before signing, the landlord orally agreed to accept $4,000 per month for the first year. Is the evidence admissible?
@@ -289,9 +289,9 @@ D) Yes, because the evidence shows what the parties intended.
 ===
 topic: Interpretation
 A settlement agreement released "the defendant and all other persons." The plaintiff later sued a different party, who argued the release covered it. The plaintiff offers evidence that the parties meant to release only the defendant. Under the approach in *Taylor v. State Farm* and *Shay v. Aldrich*, how should the court proceed?
-A) Exclude the evidence, because the release is unambiguous on its face.
+A) Exclude the evidence, because the words "all other persons" are unambiguous on the face of the release.
 = Incorrect. That is the "four corners" approach (*Thompson v. Libby*), which these courts rejected.
-B*) Consider the evidence preliminarily to decide whether the language is reasonably susceptible to the plaintiff's interpretation.
+B*) Consider it first, to decide whether the language is reasonably susceptible to that meaning.
 = Correct. Under the Corbin approach adopted in *Taylor v. State Farm* and applied in *Shay v. Aldrich*, the judge looks at extrinsic evidence first to see if the language could reasonably mean what the party claims.
 C) Admit the evidence only if the plaintiff proves fraud.
 = Incorrect. Extrinsic evidence of meaning doesn't require a fraud claim.
@@ -300,79 +300,79 @@ D) Always admit the evidence and let the jury decide, because interpretation is 
 ===
 topic: Parol evidence: exceptions
 A written contract to sell a business looks complete on its face. The buyer offers evidence that, before signing, the parties agreed orally that the contract would not take effect unless the buyer got bank financing. Is the evidence admissible?
-A) No, because it adds a term to an integrated writing.
+A) No, because it adds a financing term to a writing that appears complete on its face.
 = Incorrect. Evidence that a writing never took effect because a condition failed is a recognized exception.
-B) No, because any oral agreement is merged into the writing.
+B) No, because all prior oral agreements are merged into a final written contract.
 = Incorrect. The rule doesn't apply where the claim is that there was no operative contract at all.
-C) Yes, because financing contingencies are always implied.
+C) Yes, because a financing contingency is implied in every contract to sell a business.
 = Incorrect. Financing contingencies are not implied. The evidence comes in under the condition precedent exception.
-D*) Yes, because evidence of a condition precedent to the contract taking effect is not barred.
+D*) Yes, because evidence of a condition precedent to the writing taking effect isn't barred.
 = Correct. Parol evidence is admissible to show that the writing was not to take effect until a condition occurred. It doesn't vary the writing's terms.
 ===
 topic: Capacity: minors
 Uma, age 16, bought a used truck for $5,000. The seller didn't take advantage of her. After driving it for months, its value fell to $2,000. Uma disaffirmed and returned the truck. How much can she recover?
-A) $5,000, because a minor can always recover the full price.
+A) $5,000, because a minor who disaffirms always recovers the full price paid.
 = Incorrect. Under the modern approach in *Dodson v. Shrader*, the seller may offset depreciation and use.
-B*) $5,000 minus the truck's depreciation and use, because the seller did not overreach.
+B*) $5,000, minus the truck's depreciation and his use, since the seller didn't overreach.
 = Correct. *Dodson v. Shrader* lets a minor disaffirm, but where the seller dealt fairly, the refund is reduced for use and depreciation.
-C) Nothing, because she used the truck.
+C) Nothing, because she used the truck for months before disaffirming.
 = Incorrect. A minor may disaffirm a contract even after using the goods.
-D) Nothing, because a truck is a necessary.
+D) Nothing, because a truck she needed for transportation is a necessary.
 = Incorrect. Nothing shows the truck was a necessary, and even for necessaries, the minor is liable only for reasonable value.
 ===
 topic: Capacity: mental illness
 Vera, a public school teacher, was on medical leave for a severe mental illness, which her pension board knew about from her leave papers. While ill, she switched her retirement election to the option paying her the most during her life and nothing to her husband at her death. She understood the options, but her illness left her unable to make a reasonable choice. She died two months later. Her husband sues to set aside the election. What is his best argument?
-A*) Her illness prevented her from acting reasonably in relation to the transaction, and the board knew or should have known of her condition.
+A*) Her illness kept her from acting reasonably in the transaction, and the board knew or should have known of it.
 = Correct. This is the volitional test from *Ortelere v. Teachers Retirement Board*: a contract is voidable if mental illness prevents a party from acting reasonably and the other party knew or had reason to know of the condition. The board's knowledge of her leave satisfies the second part.
-B) She did not understand the nature and consequences of the transaction.
+B) She did not understand the nature and consequences of the transaction when she made the election.
 = Incorrect. That is the cognitive test, and the facts say she understood the options. The husband needs the volitional test, which *Ortelere* adopted for exactly this situation.
-C) The election was unwise, because it left her husband with nothing.
+C) The election was so unwise that it shows she lacked capacity, since it left her husband nothing.
 = Incorrect. A foolish choice alone doesn't show incapacity. The question is whether illness impaired her ability to act reasonably.
 D) Lay testimony from family members that she seemed emotionally overwhelmed is enough to prove incapacity.
 = Incorrect. In *Sparrow v. Demonico*, lay testimony about an emotional breakdown was not enough. A party claiming incapacity generally needs medical or expert evidence.
 ===
 topic: Duress
 Coastline, a small marine shipping company, finished a job for BigCo and was owed about $280,000. BigCo refused to pay, knowing Coastline had large debts coming due and would go bankrupt without the money. BigCo then offered $95,000 "take it or leave it, today." Coastline's lawyer warned that suing would take years. Coastline signed a release for $95,000 and now sues to set it aside. Which statement best describes Coastline's claim?
-A) It fails, because a release settling a disputed debt is always final.
+A) It fails, because a release settling a disputed debt is final once the creditor accepts payment.
 = Incorrect. A release obtained by duress is voidable like any other contract.
 B) It fails, because BigCo only threatened to do what it had a legal right to do, which was not pay.
 = Incorrect. BigCo had no right to withhold money it owed. A bad-faith refusal to pay an undisputed debt can be a wrongful act.
-C) It succeeds, because $95,000 was far less than the amount owed.
+C) It succeeds, because $95,000 was far less than the $280,000 BigCo actually owed.
 = Incorrect. A bad bargain alone isn't duress, and courts don't review adequacy. The wrongful pressure and lack of alternatives are what matter.
-D*) It states a claim for economic duress: a wrongful act or threat, no reasonable alternative, and a resulting agreement.
+D*) It states a claim: wrongful withholding plus no reasonable alternative is economic duress.
 = Correct. In *Totem Marine v. Alyeska Pipeline*, a debtor's deliberate withholding of payment to exploit the creditor's financial distress, leaving it no reasonable alternative, stated a claim for economic duress.
 ===
 topic: Undue influence
 Two hours after Mr. Tan was released on bail, worn out and without sleep, his school's principal and superintendent came to his apartment. They told him he had to resign that night, that there was no time to call a lawyer, and that if he didn't sign, the school would fire him and the news would be everywhere. He signed. Later, he sought to rescind his resignation. Which theory is strongest?
-A*) Undue influence, because the officials used excessive pressure on a person whose condition made him unusually susceptible.
+A*) Undue influence: excessive pressure on an unusually susceptible person.
 = Correct. Undue influence is unfair persuasion of a person in a weakened state. *Odorizzi v. Bloomfield School District* lists warning signs like these: an unusual time and place, insistence on finishing at once, emphasis on the consequences of delay, multiple persuaders and no chance to consult an advisor.
-B) Duress, because the threat to fire him was wrongful.
+B) Duress, because the threat to fire him and publicize the arrest was wrongful pressure.
 = Incorrect. The school had a legal right to fire him or start proceedings, so the threat was not wrongful. *Odorizzi* rejected duress for this reason.
-C) Fraud, because the officials pressured him.
-= Incorrect. Fraud requires a misrepresentation. Nothing the officials said is described as false.
-D) Lack of capacity, because he was tired and upset.
+C) Fraud, because the officials falsely told him he had no time to consult a lawyer.
+= Incorrect. Insisting there was no time to consult a lawyer is pressure, not a false statement of fact that induced him to resign. It is one of the *Odorizzi* signs of undue influence.
+D) Lack of capacity, because exhaustion and distress left him unable to understand what he signed.
 = Incorrect. Exhaustion and distress don't amount to legal incapacity. *Odorizzi* rejected incapacity as well.
 ===
 topic: Nondisclosure
 Before selling their house, the Kents had a contractor patch over termite damage in the basement. The repair hid the damage completely. The buyers did not ask about termites and hired no inspector. Six months after closing, the buyers discovered extensive termite damage that reduced the home's value by $30,000. Can they avoid the contract or recover damages?
-A) No, because the Kents made no false statements.
-= Incorrect. Silence can be actionable where the law imposes a duty to disclose. Concealing a defect can also count as an assertion.
-B) No, because the buyers didn't ask or get an inspection.
+A) No, because the Kents made no false statements, and silence is never a misrepresentation.
+= Incorrect. Silence can be actionable where the law imposes a duty to disclose, and concealing a defect is treated as an assertion.
+B) No, because the buyers didn't ask about termites or hire an inspector before closing.
 = Incorrect. Buyers aren't required to discover what a seller has hidden. A duty to disclose doesn't depend on the buyer asking.
-C*) Yes, because the Kents knew of a material defect that was not readily observable, and they concealed it.
+C*) Yes, because the Kents knew of a material, latent defect and actively concealed it.
 = Correct. *Hill v. Jones* recognized a seller's duty to disclose known facts that materially affect value and aren't readily observable by the buyer. Here the Kents also actively hid the damage.
 D) Yes, because a seller must disclose every fact that could affect the buyer's decision.
 = Incorrect. That overstates the rule. *Laidlaw v. Organ* still allows parties to keep some information to themselves, like market information. The duty covers known, material, latent facts.
 ===
 topic: Unconscionability
 QuickLoan made an unsecured $5,000 loan to a borrower with poor credit at a 120% annual interest rate, using a standard form with no room to negotiate. State law sets no interest cap on loans of this size. The borrower defaulted and argues the interest rate is unconscionable. What is the best statement of the law?
-A*) The rate can be found unconscionable even though no statute caps it, if the borrower shows both procedural and substantive unconscionability at the time the loan was made.
+A*) It can be unconscionable despite no cap, if procedural and substantive unconscionability existed at formation.
 = Correct. *De La Torre v. CashCall* held that a rate on a loan with no statutory cap can still be unconscionable. Under *Williams v. Walker-Thomas Furniture*, the test asks about procedural and substantive unfairness measured at formation, on a sliding scale.
-B) The rate cannot be unconscionable, because the legislature chose not to cap it.
+B) It cannot be unconscionable, because the legislature deliberately chose not to cap rates on loans this size.
 = Incorrect. *De La Torre* rejected this argument. The absence of a cap doesn't immunize a rate from the unconscionability doctrine.
-C) The rate is unconscionable, because 120% is far above market rates.
+C) The rate is unconscionable, because 120% is far above market rates for unsecured consumer loans.
 = Incorrect. A high price alone usually isn't enough. Courts also look for procedural problems, like an adhesion form and lack of meaningful choice.
-D) The rate can be challenged only if the borrower was a minor or lacked capacity.
+D) The rate can be challenged only if the borrower was a minor or otherwise lacked capacity to contract.
 = Incorrect. Unconscionability is a separate defense that doesn't depend on incapacity.
 ===
 topic: Mutual mistake
@@ -388,57 +388,57 @@ D*) No rescission, because the "present condition" clause allocated the risk of 
 ===
 topic: Unilateral mistake
 Finco, a lender, won a $114,000 judgment against a borrower. Because of an internal error, Finco sent the account to a collection agency, which settled with the borrower for $14,000. Finco discovered its mistake and tried to rescind the settlement. Should the court allow rescission?
-A) Yes, because Finco made a significant mistake in good faith.
+A) Yes, because Finco made a significant clerical mistake in good faith and acted promptly to fix it.
 = Incorrect. Good faith isn't enough. Unilateral mistake also requires that the mistaken party not bear the risk and that enforcement be unconscionable or that the other side knew or caused the mistake.
-B*) No, because Finco bore the risk of its own error, and enforcing the settlement is not unconscionable.
+B*) No, because Finco bore the risk of its own careless error, and the settlement isn't unconscionable.
 = Correct. *BMW Financial Services v. Deloach* denied rescission on similar facts. The creditor bore the risk of its own careless mistake, and the borrower's better deal wasn't unconscionable.
-C) Yes, because the settlement amount was far below the judgment.
+C) Yes, because the $14,000 settlement was far below the $114,000 judgment.
 = Incorrect. A big difference in value goes to materiality, but it doesn't remove the other requirements.
-D) No, because unilateral mistake is never a defense.
-= Incorrect. It can be a defense. *Donovan v. RRL Corp.* allowed it where enforcement would have been unconscionable.
+D) No, because unilateral mistake is never a defense; only a mutual mistake is.
+= Incorrect. Unilateral mistake can be a defense. *Donovan v. RRL Corp.* allowed it where enforcement would have been unconscionable.
 ===
 topic: Impracticability
 Sunpower agreed to buy polysilicon from a supplier for ten years at a fixed price, on a take-or-pay basis. Five years in, foreign government subsidies caused world prices to collapse to a fraction of the contract price. Sunpower stopped buying and claimed impracticability. What result?
-A*) Sunpower is not excused, because a market price shift is a risk a long-term fixed-price contract allocates, and price stability wasn't a basic assumption.
+A*) Not excused, because the fixed-price, take-or-pay deal allocated market risk to Sunpower.
 = Correct. *Hemlock Semiconductor v. Solarworld* rejected this defense. Increased cost or a market collapse alone doesn't make performance impracticable, especially when a fixed-price, take-or-pay deal is designed to allocate that risk.
-B) Sunpower is excused, because the price collapse was unforeseeable.
+B) Excused, because the subsidy-driven price collapse was unforeseeable when the contract was signed.
 = Incorrect. Even an unforeseen market change doesn't excuse a party that assumed price risk. The fixed-price structure points to that allocation.
-C) Sunpower is excused, because performance would cost much more than expected.
+C) Excused, because performing at the contract price would cost Sunpower far more than expected.
 = Incorrect. Impracticability requires more than increased cost. *Mineral Park*'s tenfold extraction cost involved a physical change, not market fluctuation.
 D) Sunpower is not excused, because impracticability applies only when the subject matter is destroyed.
 = Incorrect. Destruction is the classic case (*Taylor v. Caldwell*), but impracticability is broader, as *Mineral Park* shows.
 ===
 topic: Frustration of purpose
 A chemical distributor leased a warehouse for five years to store hazardous chemicals. Two years in, a new county ordinance banned storing hazardous chemicals there. The warehouse could still be used for ordinary storage or offices. The distributor stopped paying rent, citing frustration of purpose. What result?
-A) The distributor is excused, because its principal purpose was defeated.
+A) Excused, because storing chemicals was its principal purpose and the landlord knew it.
 = Incorrect. Frustration requires that the purpose be substantially frustrated, leaving the contract virtually worthless. Other serviceable uses remained.
 B) The distributor is excused, because a government regulation is a supervening event.
 = Incorrect. A regulation can trigger the doctrine, but the effect must still be severe enough.
 C) The distributor is not excused, because frustration applies only to leases for one-time events.
 = Incorrect. Frustration isn't limited to event rentals like *Krell v. Henry*.
-D*) The distributor is not excused, because the lease still had serviceable uses and was not rendered virtually worthless.
+D*) Not excused, because the lease still had serviceable uses.
 = Correct. In *Mel Frank Tool v. Di-Chem*, a nearly identical ordinance did not excuse the tenant, because the premises still had other uses. Compare *Lloyd v. Murphy*.
 ===
 topic: Express conditions
 A contract to buy a house allowed the buyers to cancel "by written notice delivered to the seller no later than 5:00 p.m. on May 1." On April 30, the buyers phoned the seller to say they were cancelling. Their written notice arrived May 4. The seller sued for breach. Did the buyers effectively cancel?
-A) Yes, because the seller had actual notice before the deadline.
+A) Yes, because the seller had actual notice of the cancellation by phone before the deadline.
 = Incorrect. *Maxton Builders v. Lo Galbo* rejected this argument: actual knowledge doesn't substitute for the required written notice.
-B) Yes, because their written notice substantially complied with the condition.
+B) Yes, because the written notice arrived only three days late, which is substantial compliance.
 = Incorrect. Substantial performance doesn't satisfy an express condition. Strict compliance is required.
-C*) No, because an express condition requires strict compliance, and written notice was not timely delivered.
+C*) No, because the express condition required timely written notice.
 = Correct. *Maxton Builders v. Lo Galbo* held that late written notice of cancellation didn't satisfy the condition, even though the seller already knew. *Oppenheimer* applies the same strict-compliance rule.
 D) No, because a right to cancel a land contract must be exercised in person.
 = Incorrect. The contract required written notice, not delivery in person.
 ===
 topic: Excuse of conditions
 A restaurant tenant's ten-year lease gave it an option to renew if it gave notice six months before expiration. The tenant, which had spent $150,000 on improvements and built a loyal customer base, overlooked the deadline and gave notice two months late. The landlord, who had not relied on non-renewal, refused to renew. Can the tenant get relief?
-A*) Yes, if the delay was venial inattention, the landlord wasn't prejudiced, and the tenant would otherwise suffer a forfeiture.
+A*) Yes, if the delay was venial inattention that caused no prejudice and the tenant faces forfeiture.
 = Correct. In *J.N.A. Realty v. Cross Bay Chelsea*, equity could excuse a late renewal notice to avoid forfeiting the tenant's improvements and goodwill where the delay was mere inattention and caused the landlord no prejudice.
-B) No, because the notice deadline was an express condition.
+B) No, because the notice deadline was an express condition, and express conditions require strict compliance.
 = Incorrect. Express conditions normally require strict compliance, but courts may excuse them to avoid disproportionate forfeiture.
-C) No, because the tenant was careless.
+C) No, because the tenant's own carelessness caused the delay, which bars equitable relief.
 = Incorrect. Ordinary carelessness ("venial inattention") doesn't bar relief. Gross negligence or bad faith might.
-D) Yes, because courts will always excuse late notice in a lease.
+D) Yes, because courts always excuse late renewal notices in commercial leases.
 = Incorrect. Relief is equitable and depends on forfeiture and lack of prejudice.
 ===
 topic: Substantial performance
@@ -454,24 +454,24 @@ D*) The builder wins the balance minus the difference in value, which is nominal
 ===
 topic: Anticipatory repudiation
 Buyer contracted to buy land for $200,000, closing contingent on a rezoning. Facing opposition, Buyer withdrew its rezoning application and wrote Seller: "We are still interested, but only at $160,000. Please consider it." Seller didn't respond. A month later, Buyer said it would close at $200,000. Seller refused, claiming Buyer had repudiated. Who is right?
-A) Seller, because Buyer's letter showed it would not perform as agreed.
+A) Seller, because Buyer's letter refusing to pay more than $160,000 showed it would not perform.
 = Incorrect. A request to change terms doesn't show a definite refusal to perform.
-B*) Buyer, because its letter was a request to renegotiate, not a definite and unequivocal repudiation, and it acted before Seller relied.
+B*) Buyer, because asking for a lower price is not a definite and unequivocal repudiation.
 = Correct. In *Truman L. Flatt & Sons v. Schupf*, a letter like this wasn't a repudiation, and even if it had been, it was retracted before the sellers relied or said they considered the deal ended.
-C) Seller, because withdrawing the rezoning application was a breach.
+C) Seller, because withdrawing the rezoning application was itself a breach that ended the deal.
 = Incorrect. Buyer's withdrawal affected Buyer's own contingency, which it could waive.
-D) Buyer, because a repudiation can always be retracted.
+D) Buyer, because a party may always retract a repudiation any time before closing.
 = Incorrect. Retraction isn't possible once the other party has relied, cancelled or indicated it considers the repudiation final.
 ===
 topic: Adequate assurance
 Bevco, a drink maker, sold to a distributor on credit. The distributor fell behind, bounced a large check, and then ordered $390,000 more. Bevco learned the distributor had no staff or warehouse of its own. Bevco sent a written demand for a letter of credit or a personal guaranty before shipping more. The distributor never responded. Can Bevco end the relationship?
-A*) Yes, because Bevco had reasonable grounds for insecurity, made a written demand, and the distributor's failure to give adequate assurance within a reasonable time is a repudiation.
+A*) Yes: reasonable insecurity, a written demand, and no response add up to a repudiation.
 = Correct. This is UCC § 2-609 as applied in *Hornell Brewing v. Spry*. Failure to respond within a reasonable time, not more than 30 days, is a repudiation.
-B) No, because the distributor hadn't yet missed a payment on the new order.
+B) No, because the distributor hadn't yet missed a payment on the new $390,000 order.
 = Incorrect. Section 2-609 lets a party act on reasonable insecurity before a breach.
-C) No, because a demand for assurance must be approved by a court.
+C) No, because a demand for assurance must be approved by a court before it has any effect.
 = Incorrect. The demand is a private, written request. No court is involved.
-D) Yes, but only after the distributor fails to pay the new order.
+D) Yes, but only after the distributor actually fails to pay for the new order when due.
 = Incorrect. The distributor's failure to give assurance is itself a repudiation.
 ===
 topic: Expectation damages
@@ -491,62 +491,62 @@ A) Yes, because a breaching party is liable for all losses its breach causes.
 = Incorrect. Damages are limited to losses that were foreseeable when the contract was made.
 B) Yes, because a carrier should always expect a business to lose profits from delay.
 = Incorrect. In *Hadley v. Baxendale*, the court said a carrier wouldn't ordinarily assume a mill would stop entirely. Many mills had spares.
-C) No, because lost profits are never recoverable.
+C) No, because lost profits are never recoverable against a carrier for delay.
 = Incorrect. Lost profits are recoverable if foreseeable and proved with reasonable certainty (*Florafax v. GTE Market Resources*).
-D*) No, because the special circumstances were not communicated to the carrier when the contract was made.
+D*) No, because the mill never told the carrier about the special circumstances.
 = Correct. *Hadley v. Baxendale*: consequential damages are recoverable only if they arise naturally from the breach or were within the parties' contemplation because special circumstances were communicated.
 ===
 topic: Mitigation
 A county hired a builder to construct a bridge for $20,000. After the builder had spent $1,900, the county repudiated and told it to stop. The builder kept going and finished the bridge, spending a further $16,000, and sued for the full contract price. What can it recover?
-A*) Its costs up to the repudiation plus the profit it would have made, but not the costs it spent after repudiation.
+A*) Its costs up to repudiation plus its expected profit.
 = Correct. *Rockingham County v. Luten Bridge*: after repudiation, a builder can't pile up damages by continuing work. It recovers costs incurred before repudiation plus expected profit.
-B) The full contract price, because it fully performed.
+B) The full contract price, because it fully performed and the county got a finished bridge.
 = Incorrect. Performance after the county told it to stop increased the loss, which the builder should have avoided.
-C) Nothing, because it ignored the county's order.
+C) Nothing, because it ignored the county's order to stop and so forfeited its claim.
 = Incorrect. The builder can still recover what it would have received had it stopped.
-D) Only its costs up to repudiation.
+D) Only its costs up to repudiation, since profit on an unbuilt bridge is speculative.
 = Incorrect. That is reliance, not expectation. The builder is entitled to its lost profit too.
 ===
 topic: Reliance damages
 Promoters planned a record-setting flagpole-sitting event and hired lawyers to structure the financing. The lawyers failed to advise them about securities laws, and the venture collapsed before it began. The promoters sue the lawyers for breach. What damages are most likely?
 A) Lost profits from the event, because the lawyers' breach caused them.
 = Incorrect. A new, untested venture's profits are too speculative to prove with reasonable certainty.
-B*) Reliance damages: the money the promoters spent in reliance on the contract.
+B*) Reliance damages, because lost profits are too speculative to prove.
 = Correct. In *Wartzman v. Hightower Productions*, the promoters recovered their investment because lost profits were too uncertain.
-C) Nominal damages only.
+C) Nominal damages only, because the lawyers' breach caused no provable loss.
 = Incorrect. Reliance damages are available when expectation is too uncertain.
-D) Emotional distress damages.
+D) Emotional distress damages, because the collapse of the venture was humiliating.
 = Incorrect. Emotional distress damages are generally not recoverable for breach of contract unless distress is the essence of the bargain (*Erlich v. Menezes*).
 ===
 topic: Restitution for breach
 A steel subcontractor on a construction project quit after the prime contractor refused to pay for crane rental as the contract required, a material breach. The subcontractor had done work reasonably worth $37,000 but would have lost money if it had finished. What may it recover?
-A) Nothing, because it chose to quit.
+A) Nothing, because it chose to stop work before finishing the job.
 = Incorrect. A party may stop performing after the other side's material breach.
 B) Expectation damages only, which would be zero because the contract was a losing one.
 = Incorrect. The non-breaching party may elect restitution instead of expectation.
-C) The contract price, because the prime contractor breached.
+C) The full contract price, because the prime contractor's breach excused completion.
 = Incorrect. The subcontractor didn't finish the job, so it can't claim the full price.
-D*) The reasonable value of its work in quantum meruit, even though it would have lost money on the contract.
+D*) The reasonable value of its work, even though the contract was a losing one.
 = Correct. *United States ex rel. Coastal Steel v. Algernon Blair* allowed restitution for the reasonable value of the work, regardless of whether the contract was a losing one.
 ===
 topic: Specific performance
 A sports radio station had an exclusive contract with a college football coach to appear on its broadcasts through 2004. The college then gave its broadcast rights to a rival, and the coach began appearing on the rival's shows. The station sought an injunction barring the coach from appearing on the rival's broadcasts. What result?
-A) The injunction will issue, because the exclusivity clause is valid.
+A) The injunction will issue, because the exclusivity clause is valid and the coach knowingly breached it.
 = Incorrect. Even if the clause is valid, equitable relief depends on additional factors, like whether damages are adequate.
-B) The injunction will issue, because only a negative injunction is sought.
+B) The injunction will issue, because only a negative injunction is sought, not an order to perform.
 = Incorrect. Negative injunctions are sometimes allowed, but in *Reier Broadcasting v. Kramer* the court refused one.
-C*) No injunction, because courts won't specifically enforce personal service contracts, even indirectly, here, and damages are adequate.
+C*) No injunction, because equity won't compel personal services, even negatively, and damages are adequate.
 = Correct. *Reier Broadcasting v. Kramer* denied the injunction. Equity won't compel personal services, and the station could be compensated with money.
-D) No injunction, because exclusivity clauses are unenforceable.
+D) No injunction, because exclusivity clauses in employment contracts are unenforceable restraints.
 = Incorrect. The clause was enforceable. The question was the remedy.
 ===
 topic: Liquidated damages
 Parents signed an enrollment contract with a private school obliging them to pay the full year's tuition if they withdrew their child after August 1. They withdrew on August 15. The school, which had prepared its budget and staffing based on enrollment, filled the spot. Must the parents pay?
-A*) Yes, if the clause was a reasonable forecast of harm that was hard to estimate, and the school had no duty to mitigate.
+A*) Yes, if the clause reasonably forecast hard-to-estimate harm; the school needn't mitigate.
 = Correct. *Barrie School v. Patch* enforced a clause like this one. The harm was hard to measure when the contract was made, the forecast was reasonable, and a party protected by a valid liquidated damages clause has no duty to mitigate.
-B) No, because the school filled the spot and suffered no loss.
+B) No, because the school filled the spot, so it suffered no loss and the clause can't apply.
 = Incorrect. Under the majority single-look approach, the clause is judged when the contract was made, and a valid clause needs no mitigation.
-C) No, because any clause fixing damages in advance is an unenforceable penalty.
+C) No, because any clause fixing damages in advance is an unenforceable penalty in a consumer contract.
 = Incorrect. Only clauses that are unreasonable are penalties.
-D) Yes, because parties are free to agree on any damage amount.
+D) Yes, because parties are free to agree on any damage amount, however large.
 = Incorrect. A clause that isn't a reasonable forecast is an unenforceable penalty.
