@@ -1,0 +1,552 @@
+title: Practice Exam 6
+intro: The hardest of the rule-application sets, written like the course midterm questions. Many ask which fact most strongly supports or undercuts a position, which argument is best, or what follows when two doctrines meet. No case names and no "which approach" questions.
+===
+topic: Offer
+A landscaper and a homeowner discussed redoing the homeowner's backyard. Which statement by the landscaper most strongly supports finding that he made an offer?
+A) "I'd guess a job like yours runs somewhere around $15,000 to $20,000, depending on the materials you pick."
+= Incorrect. A rough estimate with a range invites further discussion. It doesn't invite assent that would close a deal.
+B) "We're booking jobs for the spring right now, so give me a call once you've decided what you want done."
+= Incorrect. Asking the homeowner to call once she has decided shows the terms aren't settled.
+C*) "I'll do the patio and plantings in the plan we drew up for $17,500. Say yes by Friday and we'll start May 1."
+= Correct. An offer is a manifestation of willingness to enter a bargain that justifies the other party in understanding its assent is invited and will conclude it. Definite work, a fixed price, a deadline to say yes and a start date do that.
+D) "I can probably fit you in sometime this spring, and you'd be very happy with the work, I promise you that."
+= Incorrect. "Probably" and a general promise of satisfaction don't commit the landscaper to any definite bargain.
+===
+topic: Promissory estoppel: reasonable reliance
+A software company told a job applicant, "We'd love to have you; we're working on the offer," and the applicant quit her job the next day. The company never made an offer. In her promissory estoppel claim, which fact most strongly undercuts her case?
+A) She quit her job the day after the conversation, before any written offer arrived.
+= Incorrect. This shows reliance. The question is whether her reliance was reasonable on a promise definite enough to rely on.
+B*) The statement said only that an offer was being prepared, with no terms.
+= Correct. Promissory estoppel requires a promise that the promisor should reasonably expect to induce reliance. "We're working on the offer" isn't a promise of a job on any terms, so quitting in reliance on it was unreasonable.
+C) She had been looking for a new job for several months before she spoke with the company.
+= Incorrect. Her prior job search doesn't make reliance on a real promise unreasonable.
+D) The company had made offers to several other applicants for similar positions that same month.
+= Incorrect. Offers to others don't say much about whether the company promised her anything.
+===
+topic: Counteroffer and acceptance by conduct
+A contractor sent a homeowner a signed proposal to build a deck for $12,000. The homeowner signed it but crossed out "payment due on completion" and wrote "payment due 30 days after completion." She mailed it back. Without responding, the contractor built the deck. Which term governs payment?
+A) Payment on completion, because the contractor's proposal was the original offer.
+= Incorrect. The homeowner's response changed a term, so under the common law it was a counteroffer, not an acceptance.
+B) Neither term, because the parties never agreed on when payment was due.
+= Incorrect. The contractor's conduct after receiving the counteroffer supplies the agreement.
+C) Payment on completion, because the change was too minor to count as a counteroffer.
+= Incorrect. Under the mirror image rule, a reply that changes any term is a counteroffer, not an acceptance.
+D*) Thirty days after completion, because building the deck accepted the counteroffer.
+= Correct. At common law, a reply that varies the offer's terms is a counteroffer. By building the deck after receiving it, without objecting, the contractor accepted the counteroffer by performance.
+===
+topic: Mailbox rule: rejection then acceptance
+On June 1, an offeree mailed a rejection of an offer. On June 2, she changed her mind and phoned the offeror to accept, before the rejection arrived. The offeror, who had not yet seen the rejection, said nothing. When the rejection arrived on June 4, the offeror argued there was no contract. Which is correct?
+A*) A contract formed on June 2, because the acceptance arrived before the rejection.
+= Correct. A rejection is effective only on receipt. When an offeree sends a rejection and then an acceptance, the acceptance is effective only if it arrives first, which it did.
+B) No contract formed, because the rejection was effective when the offeree mailed it.
+= Incorrect. The mailbox rule applies to acceptances, not rejections. A rejection takes effect when it is received.
+C) No contract formed, because the offeror had no chance to rely on the rejection.
+= Incorrect. If anything, that cuts the other way. Without reliance, there's no reason to treat the rejection as effective first.
+D) A contract formed on June 4, when the offeror received the rejection and acceptance together.
+= Incorrect. The acceptance was effective when the offeror received the phone call on June 2.
+===
+topic: Option exercise
+A tenant had a paid option to buy the building "by written notice received by Owner no later than December 31." The tenant mailed its notice on December 29. It arrived January 3. The owner refuses to sell. Is the option exercised?
+A) Yes, because the notice was mailed before the deadline, and acceptances are effective on dispatch.
+= Incorrect. The mailbox rule doesn't apply to option contracts, and this option also required receipt.
+B*) No, because this option required receipt by December 31, and it came late.
+= Correct. The acceptance of an option is effective only on receipt, and the parties can set terms on how it is exercised. The notice wasn't received in time.
+C) Yes, because three days is a minor delay that caused the owner no harm.
+= Incorrect. The deadline for exercising an option is part of the deal. Late exercise generally fails.
+D) No, because options for land must be exercised in person, not by mail.
+= Incorrect. Nothing requires exercise in person. The problem is the late receipt.
+===
+topic: Firm offers: the signature requirement
+A lumber yard's sales manager told a builder over the phone, "I'll hold this price for 60 days, guaranteed." Two weeks later the yard raised its price. The builder argues that the yard made a firm offer. What is the yard's best response?
+A) The builder gave no consideration for the promise to hold the price.
+= Incorrect. A merchant's firm offer doesn't need consideration. The yard's better response is about the form of the offer.
+B) The yard's sales manager had no authority to make firm offers.
+= Incorrect. Nothing in the facts suggests the sales manager lacked authority.
+C*) A firm offer must be in a signed writing, and this one was oral.
+= Correct. The firm-offer rule requires a signed writing by a merchant that gives assurance the offer will be held open. An oral promise to hold a price is revocable unless supported by consideration.
+D) Sixty days is longer than a firm offer may last, so the promise was void.
+= Incorrect. A firm offer longer than three months is irrevocable for three months, not void. And 60 days is within the limit anyway.
+===
+topic: Consideration: the key fact
+A father told his daughter, "If you get your nursing license by next June, I'll pay off your $20,000 car loan." The daughter had already planned to take the licensing exam that spring. She passed, and the father refused to pay. Which fact is most important in deciding whether the promise had consideration?
+A) The daughter had already planned to take the exam before the father made his promise.
+= Incorrect. Consideration doesn't depend on the promisee's other motives. Her own plans don't defeat a bargain.
+B) Paying off the car loan would have been a large financial sacrifice for the father.
+= Incorrect. The size of the promisor's sacrifice doesn't determine whether there was a bargain.
+C) The father and daughter had a close relationship before he made the promise.
+= Incorrect. A close relationship can coexist with a bargain. It doesn't answer whether this promise was one.
+D*) The father made payment depend on her getting the license, which she did.
+= Correct. Consideration is a performance sought by the promisor in exchange for the promise. The father asked for the license as the price of his promise, and she performed. That she planned to do it anyway doesn't matter.
+===
+topic: Illusory promises: termination clauses
+A distribution agreement let either party "terminate this agreement at any time on 60 days' written notice." The manufacturer argues the distributor's promises were illusory because it could walk away at will. Which is correct?
+A) The promises are illusory, because a party who can terminate at will hasn't bound itself to anything.
+= Incorrect. The notice requirement means each party is bound for at least 60 days, which is a real commitment.
+B*) The promises aren't illusory, because the notice period binds each party for at least 60 days.
+= Correct. A power to terminate only after giving notice limits a party's freedom; it must perform during the notice period. That is enough to make the promise real and supply consideration.
+C) The promises aren't illusory, because the parties signed a written agreement.
+= Incorrect. A signature doesn't supply consideration. The notice requirement does.
+D) The promises are illusory only if neither party ever performed under the agreement.
+= Incorrect. The question is whether each party promised anything at the outset, not whether it later performed.
+===
+topic: Requirements contracts
+A bakery agreed to buy "all the sugar we require for our operations" from a refiner for a year at $0.40 per pound. The bakery normally used 10,000 pounds a month. When the market price rose to $0.70, the bakery ordered 45,000 pounds a month, planning to resell some. Must the refiner fill the orders?
+A) Yes, because a requirements contract obligates the seller to supply whatever the buyer orders.
+= Incorrect. A requirements contract covers good-faith requirements. It isn't an unlimited option to buy.
+B) Yes, but only if the bakery's orders were placed in writing and signed.
+= Incorrect. The form of the orders isn't the issue. Their size and purpose are.
+C) No, because requirements contracts are illusory and therefore unenforceable.
+= Incorrect. Requirements contracts are enforceable. The buyer's good-faith duty provides consideration.
+D*) No, because the orders were unreasonably out of line with normal needs and made for resale.
+= Correct. Quantity under a requirements contract means actual good-faith requirements, and no quantity unreasonably disproportionate to normal prior requirements may be demanded. Buying to resell at a profit isn't a good-faith requirement.
+===
+topic: Modification: duress or fair adjustment
+A builder agreed to build a home for $300,000. Midway, the builder demanded $40,000 more, saying lumber prices had gone up. Which additional fact most strongly suggests the owner's agreement to pay more was obtained by duress?
+A*) He threatened to quit, knowing she had sold her home and had nowhere to live.
+= Correct. Duress requires an improper threat that leaves no reasonable alternative. A bad-faith threat to breach, made to exploit the owner's vulnerability, is improper.
+B) Lumber prices had in fact risen by about 30% since the contract was signed.
+= Incorrect. A real cost increase suggests the builder had a legitimate reason to ask, which cuts against duress.
+C) The owner agreed to the increase after a short meeting with the builder at the site.
+= Incorrect. A short meeting doesn't suggest the owner was threatened or lacked alternatives.
+D) The owner later found another builder who would have finished the house for less.
+= Incorrect. That suggests a reasonable alternative existed, which weakens a duress argument.
+===
+topic: Promissory estoppel
+A bank that held a farmer's mortgage told him, "Don't bother buying fire insurance this year. We'll take care of it for you." Relying on this, the farmer bought no insurance. The bank forgot, and the farmer's barn burned. Assume the bank's promise had no consideration. What is the farmer's best claim?
+A*) Promissory estoppel, because the bank should have expected him not to insure.
+= Correct. A promise the promisor should reasonably expect to induce action or forbearance, which does induce it, is binding if injustice can be avoided only by enforcement. Telling him not to buy insurance invited exactly the forbearance that followed.
+B) Breach of contract, because the bank's promise was made in a business relationship.
+= Incorrect. A business setting doesn't supply consideration. Without a bargain, a contract claim fails.
+C) Nothing, because a gratuitous promise to do someone a favor is never enforceable.
+= Incorrect. Promissory estoppel can enforce gratuitous promises that induce reasonable reliance.
+D) Restitution, because the bank was unjustly enriched by the farmer's reliance on it.
+= Incorrect. The bank received no benefit from the farmer. Restitution addresses benefits conferred.
+===
+topic: Promissory restitution: limits
+A neighbor broke into a burning house and rescued a $500 painting. The grateful owner promised to pay him $50,000 for his trouble. The neighbor wasn't injured and spent nothing. Promissory restitution applies. What is the strongest argument against enforcing the full promise?
+A) The neighbor rescued the painting without being asked, so the benefit was officious.
+= Incorrect. Acting in an emergency to save property is not officious.
+B) The owner's promise was made after the rescue, so it lacks consideration.
+= Incorrect. That's true but doesn't help, since promissory restitution enforces promises without consideration.
+C) The owner's promise wasn't in writing, so it can't be enforced under the statute of frauds.
+= Incorrect. Nothing about this promise puts it within the statute of frauds.
+D*) A promise is not enforceable to the extent its value is disproportionate to the benefit.
+= Correct. Promissory restitution binds a promise only to the extent necessary to prevent injustice, and not to the extent its value is disproportionate to the benefit. $50,000 for a $500 painting is badly out of proportion.
+===
+topic: Quantum meruit
+A web designer built a website for a nonprofit under an oral agreement that never settled the price; the nonprofit simply asked her to "do it and send a bill." The market rate for the work was $6,000. She billed $10,000. The nonprofit refused to pay anything. What can she recover?
+A*) $6,000, the reasonable value of her services.
+= Correct. When services are requested and accepted without a set price, the provider recovers their reasonable value, measured by market rates.
+B) $10,000, the amount she billed, because the nonprofit agreed to pay her bill.
+= Incorrect. "Send a bill" means a reasonable price, not whatever she chooses to charge.
+C) Nothing, because the parties never agreed on a price, so there was no contract.
+= Incorrect. A missing price doesn't defeat recovery when the parties clearly intended payment.
+D) The value the website brought the nonprofit in donations, whatever that turns out to be.
+= Incorrect. Recovery for requested services is generally measured by their reasonable value, not by the recipient's later profits.
+===
+topic: UCC scope: mixed contracts
+A hospital contracted to buy a $1.2 million MRI machine; the price included installation and one year of maintenance, worth about $100,000. The machine was defective. Which is most likely?
+A) The common law governs, because installation and maintenance are services.
+= Incorrect. A mixed contract is governed by its predominant purpose, which here is the sale of goods.
+B*) Article 2 governs, because the sale of the machine predominates.
+= Correct. In mixed goods and services contracts, courts ask whether the predominant purpose is goods or services. The machine is over 90% of the price, so Article 2 applies.
+C) Article 2 governs only the machine; the common law governs installation and maintenance.
+= Incorrect. Courts generally apply one body of law to the whole contract based on its predominant purpose.
+D) Neither applies, because medical equipment is regulated by federal law.
+= Incorrect. Regulation of medical devices doesn't remove a sale from Article 2.
+===
+topic: Expressly conditional acceptance
+A seller's acknowledgment of a buyer's purchase order said: "Acceptance is expressly conditional on Buyer's assent to the additional terms on the reverse." The buyer never responded, and neither party performed. A week later, the seller decided not to ship. Is there a contract?
+A) Yes, because the acknowledgment was a definite acceptance of the buyer's order.
+= Incorrect. An acceptance expressly made conditional on assent to additional terms doesn't form a contract.
+B) Yes, but on the buyer's terms, because the seller's terms were never agreed to.
+= Incorrect. Neither the writings nor any conduct formed a contract, so no terms govern.
+C*) No, because the conditional reply was a counteroffer the buyer never accepted.
+= Correct. A response expressly conditional on assent to additional or different terms is a counteroffer. The buyer didn't accept it, and with no performance there is no contract by conduct either.
+D) No, because the purchase order and acknowledgment weren't signed by the same person.
+= Incorrect. The issue isn't signatures. The conditional response didn't accept the offer.
+===
+topic: Additional terms: non-merchants
+A homeowner ordered a refrigerator from an appliance store by mail. The store's signed confirmation accepted the order and added: "Buyer waives all claims for food spoilage." The homeowner never responded. Is the waiver part of the contract?
+A) Yes, because the homeowner didn't object to the added term within 10 days.
+= Incorrect. The 10-day objection rule is for written confirmations between merchants under the statute of frauds.
+B*) No, because unless both are merchants, added terms are just proposals.
+= Correct. Additional terms in an acceptance become part of the contract automatically only between merchants. Otherwise they are proposals that the offeror must expressly accept.
+C) Yes, because the store's confirmation was signed and the order wasn't.
+= Incorrect. A signature doesn't make a proposed term part of the deal.
+D) No, because the confirmation was a counteroffer, so no contract formed.
+= Incorrect. The confirmation was a definite acceptance, so a contract formed without the added term.
+===
+topic: Statute of frauds: lifetime promises
+An employer orally promised an employee "a job for as long as you live." Three years later, the employer fired her without cause. The employer argues the oral promise falls within the one-year provision of the statute of frauds. Which is the employee's best response?
+A) The statute doesn't apply because she had already worked for the employer for three years.
+= Incorrect. Part performance of a service contract doesn't take it out of the one-year provision.
+B) The statute applies only to contracts for the sale of goods priced at $500 or more.
+= Incorrect. The one-year provision applies to all kinds of contracts.
+C) The employer waived the statute by continuing to employ her for three full years.
+= Incorrect. Waiver isn't the issue. The promise isn't within the statute at all.
+D*) A lifetime job could end by her death within a year, so it's outside the statute.
+= Correct. The one-year provision covers only agreements that by their terms can't be performed within a year. A promise for life could be completed by death within the year.
+===
+topic: Statute of frauds: several writings
+A buyer and seller orally agreed on the sale of a lot. The seller later signed a note to the buyer: "Re: our deal for the Elm Street lot, I'll have the deed ready by May 1." The buyer had a separate unsigned memo, written by the seller's agent, listing the price and the lot's legal description. Is there a sufficient writing?
+A*) Possibly, because related writings can be read together if one is signed.
+= Correct. The writing requirement can be met by several documents read together, if the signed one refers to the same transaction and they plainly belong together.
+B) No, because the signed note doesn't state the price of the lot.
+= Incorrect. The price can come from another document that clearly relates to the signed one.
+C) No, because each writing must be signed by the party to be charged.
+= Incorrect. Only one writing must be signed if the others clearly relate to it.
+D) Yes, because the seller's agent prepared the memo with the price and description.
+= Incorrect. The agent's unsigned memo alone isn't enough. It works only when read together with the seller's signed note.
+===
+topic: Statute of frauds: reliance
+An uncle orally promised to give his niece his vacation cabin if she moved her family across the country to care for him. She did, caring for him for four years, and the uncle told neighbors the cabin was hers. He died without a will, and his estate refuses to convey the cabin, citing the statute of frauds. What is her strongest argument?
+A) The statute of frauds doesn't apply to promises between family members.
+= Incorrect. There's no family exception to the statute of frauds.
+B*) Her foreseeable, substantial reliance makes the promise enforceable.
+= Correct. A promise the promisor should reasonably expect to induce action, which does induce it, is enforceable despite the statute of frauds if injustice can be avoided only by enforcement. Moving and four years of care is strong reliance.
+C) The neighbors' testimony about the uncle's statements is a writing.
+= Incorrect. Oral statements to neighbors aren't a signed writing.
+D) The estate is barred because only the uncle could have raised the statute.
+= Incorrect. A decedent's estate can raise the statute of frauds.
+===
+topic: Parol evidence: naturally omitted terms
+A seller sold a business under a 20-page contract with a merger clause. The buyer offers evidence that the seller also orally promised not to open a competing business in the same town. The contract covers price, assets, liabilities and employees, but says nothing about competition. Which argument most strongly supports excluding the evidence?
+A) The buyer's evidence is oral, and only written terms can be enforced.
+= Incorrect. Oral terms can be part of a contract. The issue is whether this writing excludes them.
+B) A promise not to compete is illegal, so courts won't hear evidence of it.
+= Incorrect. Reasonable noncompetes in the sale of a business are generally enforceable.
+C) The contract doesn't mention competition, so the parties couldn't have discussed it.
+= Incorrect. The point is that if they had agreed on it, they'd likely have put it in.
+D*) A term this important would naturally be included in a detailed, merged contract.
+= Correct. A complete integration excludes consistent additional terms. Courts ask whether the term is one the parties would naturally have included; a noncompete in a detailed business sale with a merger clause likely would have been.
+===
+topic: Later modifications
+A written contract required delivery on the first of each month. It included a merger clause. After signing, the parties agreed orally to change delivery to the fifth. The buyer later rejected a delivery on the fifth, citing the merger clause. What is the seller's best argument?
+A*) The parol evidence rule doesn't reach agreements made after the writing.
+= Correct. The parol evidence rule applies only to prior and contemporaneous agreements. A later oral modification isn't affected by a merger clause, though other rules (such as a no-oral-modification clause) might matter.
+B) The merger clause is invalid because the parties didn't negotiate it.
+= Incorrect. Nothing suggests the merger clause is unenforceable. It just doesn't reach later agreements.
+C) The buyer waived the merger clause by signing the contract.
+= Incorrect. Signing the contract adopts the merger clause; it doesn't waive it.
+D) Delivery on the fifth was substantial performance of a first-of-the-month term.
+= Incorrect. The seller's stronger argument is that the term was changed.
+===
+topic: Misunderstanding
+A buyer agreed to buy "1,000 chickens" from a seller. The buyer meant broilers (young chickens for roasting). The seller meant stewing chickens (older, cheaper birds). In the trade, "chicken" is used for both. The buyer knew the seller dealt mainly in stewing chickens; the seller didn't know what the buyer meant. Is there a contract, and on whose meaning?
+A) No contract, because the parties attached different meanings to "chicken."
+= Incorrect. Different meanings defeat assent only if neither party knew or had reason to know the other's meaning.
+B) A contract on the buyer's meaning, because the buyer placed the order.
+= Incorrect. The party placing an order doesn't get its meaning simply by ordering.
+C*) A contract on the seller's meaning, because the buyer had reason to know it.
+= Correct. Where the parties attach different meanings to a term, it is interpreted in accordance with the meaning of one party if the other party knew or had reason to know that meaning and the first didn't know the other's. The buyer had reason to know the seller meant stewing chickens.
+D) A contract on the cheaper meaning, because ambiguity is resolved against the buyer.
+= Incorrect. The result follows from who had reason to know the other's meaning, not from price.
+===
+topic: Trade usage
+A buyer from outside the industry ordered "1,000 feet of 2x4 lumber" from a lumber yard. The boards delivered measured 1.5 by 3.5 inches. The buyer claims a breach because they weren't actually 2 inches by 4 inches. What is the yard's best argument?
+A) The buyer's order was ambiguous, so the contract should be read against him.
+= Incorrect. Reading against the drafter is a tiebreaker. Trade usage gives a stronger answer.
+B) The buyer didn't inspect the boards before accepting the delivery.
+= Incorrect. Inspection doesn't decide what the contract required.
+C) The buyer, as a non-merchant, can't sue a merchant over trade terms.
+= Incorrect. Non-merchants can sue. The question is what the term meant.
+D*) "2x4" has a settled trade meaning that a buyer of lumber should know.
+= Correct. A usage of trade binds a party who knows or has reason to know of it. "2x4" is a well-established usage, widely known even outside the trade, for a board of these dimensions.
+===
+topic: Good faith: recapturing opportunities
+A landlord leased a store to a tenant for 10% of the tenant's gross sales as rent. The lease let the tenant "operate other stores at its discretion." The tenant opened a second store two blocks away and steered customers there, cutting the first store's sales in half. Which is the landlord's best claim?
+A) The tenant breached an express term by opening another store.
+= Incorrect. The lease expressly allowed the tenant to operate other stores.
+B*) The tenant used its discretion in bad faith to take away the landlord's rent.
+= Correct. The implied duty of good faith limits how a party exercises discretion. Using it to divert sales the landlord bargained for violates the reasonable expectations of a percentage lease.
+C) The lease was illusory because the tenant had discretion to open other stores.
+= Incorrect. Discretion limited by good faith doesn't make a lease illusory.
+D) The tenant fraudulently induced the lease by not disclosing its plans.
+= Incorrect. Nothing shows the tenant had these plans, or lied, when signing.
+===
+topic: Mental capacity: the volitional test
+A man in a manic phase of bipolar disorder bought a $90,000 boat he had no use for. He understood what he was buying and the price, but couldn't control his impulse to buy. The dealer had seen him behaving erratically. Which fact is most important to avoiding the contract under the volitional test of incapacity?
+A) He understood what the boat was and how much it cost when he bought it.
+= Incorrect. That cuts against incapacity under the cognitive test. The volitional test asks about something else.
+B) The boat cost far more than he could afford, given his income.
+= Incorrect. An imprudent purchase alone doesn't show incapacity.
+C*) The dealer had reason to know of his condition.
+= Correct. A person lacks capacity if he is unable to act reasonably in relation to the transaction because of mental illness, and the other party has reason to know of his condition. The dealer's knowledge is essential.
+D) He had a diagnosis of bipolar disorder before the date of the purchase.
+= Incorrect. A diagnosis alone doesn't prove incapacity. The person's condition at the time and the other party's knowledge matter.
+===
+topic: Minors: timely disaffirmance
+A 17-year-old signed a one-year gym membership. She turned 18 two weeks later and stopped going, but didn't notify the gym. Six weeks after turning 18, she emailed the gym that she was disaffirming. The gym says she owes the rest of the year. Is the disaffirmance effective?
+A*) Likely yes, because she acted within a reasonable time and didn't ratify.
+= Correct. A minor may disaffirm during minority or within a reasonable time after reaching majority. She stopped using the gym and disaffirmed six weeks after turning 18; nothing suggests ratification.
+B) No, because she lost the power to disaffirm the day she turned 18.
+= Incorrect. The power to disaffirm continues for a reasonable time after reaching majority.
+C) No, because she had to disaffirm in person at the gym.
+= Incorrect. Disaffirmance can be made by any words or conduct showing an intent not to be bound.
+D) Yes, because a minor's contract is void and needs no disaffirmance at all.
+= Incorrect. A minor's contract is voidable, not void, so she must disaffirm.
+===
+topic: Duress: no reasonable alternative
+A tenant's landlord threatened to change the locks unless she signed a lease amendment raising the rent. Which additional fact most weakens her duress claim?
+A) The landlord made the threat in person, in front of the tenant's children.
+= Incorrect. That might make the threat more coercive, not less.
+B) The tenant was a single parent with no family nearby to help her.
+= Incorrect. That suggests vulnerability, strengthening her claim.
+C) The tenant cried while signing the amendment in the landlord's office.
+= Incorrect. Distress shows the threat affected her, which supports inducement.
+D*) A quick court order against the lockout was readily available to her.
+= Correct. Duress requires that the threat leave the victim no reasonable alternative. A quick, available legal remedy against an illegal lockout is a reasonable alternative.
+===
+topic: Undue influence: the strongest fact
+A 90-year-old woman left her house to her caretaker in exchange for "care for the rest of my life." Her family seeks to avoid the deal for undue influence. Which fact most strongly supports their claim?
+A) The house was worth much more than the market value of the caretaker's services.
+= Incorrect. An unequal exchange is relevant, but by itself it doesn't show unfair persuasion.
+B) The woman had trouble walking and needed help with her daily activities.
+= Incorrect. Physical frailty shows some vulnerability but not mental susceptibility or overpersuasion.
+C*) The caretaker controlled her mail and phone and kept family away.
+= Correct. Undue influence is unfair persuasion of a person under the domination of the persuader or in a relationship of trust. Isolating her from family and controlling her contacts are strong signs of domination.
+D) The caretaker had worked for the woman's family for more than ten years.
+= Incorrect. A long relationship can create trust, but it doesn't show that trust was abused.
+===
+topic: Misrepresentation: justifiable reliance
+A seller of a small business gave the buyer financial statements showing $400,000 in annual revenue. The buyer could have reviewed the business's tax returns but didn't. Actual revenue was $250,000; the seller knew the statements were false. The seller argues the buyer didn't justifiably rely. Who is likely right?
+A) The seller, because the buyer had easy access to tax returns and failed to check them.
+= Incorrect. Failing to investigate doesn't make reliance on a factual assertion unjustified, unless it amounts to a failure to act in good faith.
+B*) The buyer, because a party may rely on a factual statement without checking it.
+= Correct. A recipient's failure to discover the falsity of a statement doesn't bar relief unless it amounts to a failure to act in good faith. A knowing liar can't blame the victim for trusting him.
+C) The seller, because financial statements are opinions, not statements of fact.
+= Incorrect. Financial statements are factual assertions, not opinions.
+D) The buyer, but only if the buyer is not an experienced businessperson.
+= Incorrect. Experience doesn't defeat justifiable reliance on knowingly false figures.
+===
+topic: Unconscionability: procedural alone
+A small business signed a standard-form equipment lease without negotiating; the lessor refused all changes. The terms were in line with industry standards and the price was fair. The business later claims the lease is unconscionable because it had no bargaining power. Will it succeed?
+A) Yes, because a contract of adhesion is unconscionable by definition.
+= Incorrect. Most form contracts are enforceable. Adhesion is only one procedural factor.
+B) Yes, because the lessor's refusal to negotiate shows a lack of good faith.
+= Incorrect. A refusal to negotiate isn't bad faith, and it doesn't make fair terms unconscionable.
+C*) No, because procedural problems alone, without unfair terms, usually fail.
+= Correct. Unconscionability generally requires both procedural and substantive unfairness. Fair, standard terms defeat the claim even if the business couldn't bargain.
+D) No, because businesses can't raise unconscionability as a defense.
+= Incorrect. Businesses can raise it, though courts are less receptive in commercial settings.
+===
+topic: Mutual mistake: remedy
+A buyer bought a cow for $800, both parties believing she was barren. In fact she was pregnant and worth $8,000. The court finds a mutual mistake allowing the seller to avoid the sale. The buyer had spent $300 feeding her. What is the result?
+A) The buyer keeps the cow but must pay the seller the $7,200 difference in value.
+= Incorrect. Avoidance undoes the contract. It doesn't reform the price.
+B) The seller gets the cow back without repaying anything, because the buyer got a windfall.
+= Incorrect. Avoidance requires restitution on both sides.
+C) The seller gets the cow back and must repay the $800, but not the feed costs.
+= Incorrect. The buyer can claim restitution for reasonable expenses that benefited the cow and the seller.
+D*) The seller repays $800 and takes the cow; the buyer may recover feed costs.
+= Correct. When a contract is avoided for mistake, each party must restore the benefits received. That includes the reasonable value of the buyer's expenses that benefited the property.
+===
+topic: Unilateral mistake: unconscionable enforcement
+A contractor submitted a bid of $1.2 million for a bridge, omitting a $400,000 line item by clerical error. The county had no reason to know of the error. The contractor discovered it the next day and notified the county before the county relied on the bid in any way. Can the contractor avoid the contract?
+A) No, because the county didn't know or have reason to know of the mistake.
+= Incorrect. That's one route to relief, but not the only one.
+B*) Possibly, since enforcement would be unconscionable and no one relied.
+= Correct. A unilateral mistake about a basic assumption with a material effect permits avoidance if enforcement would be unconscionable. A large clerical error, promptly reported before the other party relied, can meet that test.
+C) No, because a bidder bears the risk of every error in its own bid.
+= Incorrect. A clerical error isn't a risk a bidder necessarily assumes.
+D) Yes, because any mistake in a bid can be corrected before work begins.
+= Incorrect. There's no general right to correct bids. Relief depends on the elements of unilateral mistake.
+===
+topic: Prevention
+A contract to sell a house was conditioned on the buyer obtaining a mortgage. The buyer, who had found a cheaper house, never submitted a loan application and then claimed the condition failed. What is the seller's best argument?
+A) The mortgage condition was a promise, so the buyer breached by not getting a loan.
+= Incorrect. A financing clause is usually a condition, not a promise to obtain a loan.
+B) The buyer must buy the house because mortgages are easily available.
+= Incorrect. Availability doesn't matter if the buyer was excused. The question is the buyer's own conduct.
+C*) The buyer's failure to try to get a mortgage excuses the condition.
+= Correct. A party who wrongfully prevents or fails to cooperate in the occurrence of a condition can't rely on its failure. The implied duty of good faith required the buyer to make a reasonable effort to get a loan.
+D) The condition was ambiguous, so it should be read against the buyer.
+= Incorrect. Nothing about the condition was ambiguous.
+===
+topic: Disproportionate forfeiture
+A construction contract required the contractor to submit lien waivers from subcontractors "as a condition of final payment." The contractor completed the work but couldn't get one waiver because a subcontractor had gone out of business; all the subcontractors had been paid. Which fact most strongly supports excusing the condition?
+A) The contractor had worked with the owner on several earlier projects.
+= Incorrect. Past dealings don't bear on whether the condition should be excused.
+B) The contractor completed the work ahead of schedule and under budget.
+= Incorrect. Good performance doesn't excuse a separate condition.
+C) The contract didn't explain why lien waivers were required.
+= Incorrect. A condition needn't state its purpose to be enforceable.
+D*) All the subcontractors were paid, so liens were no risk to the owner.
+= Correct. A court may excuse a condition to avoid disproportionate forfeiture if the condition wasn't a material part of the exchange. The waivers protect against liens; with all subs paid, that purpose is met, and the contractor would forfeit final payment.
+===
+topic: Material breach: the strongest fact
+A software developer was hired to deliver a customized billing system by March 1. It delivered on March 20. The client wants to terminate the contract. Which fact most strongly supports treating the delay as a material breach?
+A) The developer's lead programmer quit in February, causing the delay.
+= Incorrect. That explains the delay, which cuts toward good faith, not materiality.
+B*) Time was of the essence, and the client lost its biggest customer.
+= Correct. Materiality turns on how much of the expected benefit the injured party lost and whether damages can make it whole. An express time-is-of-the-essence term and a serious, hard-to-measure loss both point to materiality.
+C) The client had already paid the developer 80% of the contract price.
+= Incorrect. Prepayment doesn't show how serious the breach was.
+D) The developer offered a 5% discount to make up for the delay.
+= Incorrect. An offer to compensate suggests damages could cure the breach, cutting against materiality.
+===
+topic: Wrongful termination
+A homeowner terminated a contractor's renovation contract because tiles in one bathroom were laid slightly unevenly, a defect costing $800 to fix on a $90,000 project. The contractor sues. Which is most likely?
+A) The homeowner was entitled to terminate because the contractor breached the contract.
+= Incorrect. Only a material breach justifies termination. Uneven tiles costing $800 to fix on a $90,000 job aren't material.
+B) Neither party breached, because the tile issue was too small to matter.
+= Incorrect. The uneven tiles were a breach, just not a material one.
+C*) The homeowner's termination was itself a breach, so the contractor can recover.
+= Correct. Terminating a contract for an immaterial breach is itself a breach. The contractor may recover its damages, minus the $800 the homeowner is owed for the tiles.
+D) The contractor can recover only for the work completed before termination.
+= Incorrect. The contractor can recover expectation damages, including lost profit on the remaining work.
+===
+topic: Cure
+A buyer ordered a blue sedan for delivery by June 10. On June 1, the dealer delivered a gray one. The buyer rejected it. The dealer promptly said it would deliver the blue sedan by June 8. The buyer, who had found a cheaper car, said the deal was off. Which is correct?
+A) The buyer may cancel because the dealer's first tender didn't conform.
+= Incorrect. The dealer still had time to perform, so it had the right to cure.
+B*) The dealer has the right to cure by delivering the blue sedan by June 10.
+= Correct. Where a tender is rejected as nonconforming and the time for performance hasn't expired, the seller may seasonably notify the buyer of its intention to cure and then make a conforming delivery within the contract time.
+C) The buyer may cancel because it found a cheaper car before the June 10 deadline.
+= Incorrect. Finding a cheaper car isn't a ground for cancellation.
+D) The dealer must pay the difference between the two cars' prices.
+= Incorrect. The dealer has a right to cure. Nothing calls for a price adjustment.
+===
+topic: Repudiation: ambiguous statements
+A manufacturer had a contract to deliver parts on August 1. In June, it told the buyer, "Our costs have gone way up. We may need to renegotiate, or we might not be able to deliver at this price." What may the buyer do?
+A*) Demand adequate assurance and suspend its own performance meanwhile.
+= Correct. A statement that raises doubts but isn't a clear refusal is not a repudiation, but it can give reasonable grounds for insecurity. The buyer may demand adequate assurance and, if commercially reasonable, suspend performance.
+B) Nothing at all, because the manufacturer hasn't missed any delivery yet.
+= Incorrect. The buyer has reasonable grounds for insecurity and can act on them.
+C) Sue immediately for damages based on the manufacturer's statement.
+= Incorrect. There is no repudiation yet, so no breach to sue on.
+D) Treat the contract as repudiated and immediately buy substitute parts.
+= Incorrect. A request to renegotiate and expressions of doubt aren't a clear refusal to perform.
+===
+topic: Adequate assurance
+A buyer had reasonable grounds to doubt a supplier's solvency and demanded adequate assurance. Which response by the supplier most likely counts as adequate assurance?
+A) "We've always delivered to you on time, so there is really nothing to worry about."
+= Incorrect. A bare reminder of past performance doesn't address the specific grounds for insecurity.
+B) "We promise you that we will deliver exactly as the contract requires us to."
+= Incorrect. A bare promise to perform may not be enough when the concern is financial.
+C*) "Our bank has issued a letter of credit guaranteeing delivery or a refund."
+= Correct. Adequate assurance must address the grounds for insecurity. A bank's letter of credit gives concrete security against the risk of insolvency.
+D) "We're offended by your demand and won't dignify it with any response."
+= Incorrect. Refusing to give assurance within a reasonable time is a repudiation.
+===
+topic: Force majeure
+A supply contract excused performance for "fire, flood, war, government action, or other causes beyond the parties' reasonable control." A recession cut the buyer's demand in half, and it stopped ordering. The buyer claims force majeure. Is it excused?
+A) Yes, because a recession is a cause beyond the buyer's reasonable control.
+= Incorrect. General catch-all language is usually read in light of the specific events listed, which are physical disasters and government acts.
+B) Yes, because the clause's catch-all phrase covers any unexpected event.
+= Incorrect. A catch-all is limited by the kind of events listed before it.
+C) No, because force majeure clauses apply only to the seller's duties.
+= Incorrect. Nothing limits the clause to one party.
+D*) No, because a drop in demand is a market risk, unlike the listed events.
+= Correct. Catch-all language is read to cover events similar to those listed. A market downturn is the kind of risk a buyer assumes; it isn't like fire, flood or war.
+===
+topic: Frustration: foreseeability
+A company leased a storefront for five years to run a vape shop. Two years later, the state banned the sale of vape products. When the lease was signed, the ban had been widely debated in the legislature for a year. Which fact most weakens the tenant's frustration-of-purpose defense?
+A*) The ban was debated before signing, so the tenant could have provided for it.
+= Correct. Frustration requires an event whose non-occurrence was a basic assumption of the contract. If the event was foreseeable and the tenant didn't protect itself, a court may find it assumed the risk.
+B) The tenant could have sold other products in the space after the ban took effect.
+= Incorrect. That may matter, but the foreseeability of the ban is the stronger point against the defense.
+C) The landlord didn't know what kind of business the tenant planned to run.
+= Incorrect. The facts say the lease was "to run a vape shop," so the landlord likely knew.
+D) The ban came two years into the lease rather than before it began.
+= Incorrect. Frustration can arise mid-performance. Timing isn't the problem.
+===
+topic: Seller's damages: resale
+A buyer wrongfully rejected 1,000 jackets priced at $50 each. The seller resold them in a commercially reasonable way for $38 each and spent $1,000 on the resale. It saved $500 in shipping costs it would have paid under the contract. What are the seller's damages?
+A) $12,000, the difference between the contract price and the resale price.
+= Incorrect. That omits incidental costs and the expenses saved.
+B) $13,000, the price difference plus the seller's costs of reselling.
+= Incorrect. Expenses saved because of the breach must be subtracted.
+C*) $12,500: the $12,000 difference plus $1,000 resale costs, minus $500 saved.
+= Correct. A seller who resells in good faith and in a commercially reasonable way recovers the difference between the resale price and the contract price, plus incidental damages, minus expenses saved because of the buyer's breach.
+D) $50,000, the full contract price, because the buyer rejected the goods.
+= Incorrect. The seller can recover the price only in limited cases, such as goods accepted or that can't be resold.
+===
+topic: Buyer's damages: cover
+A buyer contracted to buy a printing press for $100,000. The seller repudiated. The buyer promptly bought a comparable press for $115,000 and paid $2,000 for shipping it, which the original contract would have covered anyway. The market price at the time was $110,000. What are the buyer's damages?
+A) $10,000, the market price minus the contract price.
+= Incorrect. A buyer who covers in good faith may measure damages by the cover price, not the market price.
+B*) $17,000: the $15,000 cover difference plus $2,000 incidental costs.
+= Correct. A buyer who covers reasonably may recover the difference between the cost of cover and the contract price, plus incidental and consequential damages, minus expenses saved. Shipping it would not otherwise have paid is incidental.
+C) $15,000, the cover price minus the contract price, and nothing else.
+= Incorrect. The buyer can also recover reasonable incidental expenses of cover.
+D) $115,000, the full price the buyer paid for the substitute press.
+= Incorrect. The buyer would have paid $100,000 anyway, so that must be subtracted.
+===
+topic: Foreseeability: what the breaching party knew
+A wedding planner hired a bakery to deliver a cake by 2 p.m. At the time of contracting, she told the bakery only that it was for "an event." The day before, she mentioned it was a wedding with a $40,000 reception. The cake didn't arrive, and the couple refused to pay the planner her $10,000 fee. Can she recover that loss from the bakery?
+A) Yes, because the bakery knew before delivery that it was for a large wedding.
+= Incorrect. Foreseeability is judged at the time the contract was made, not later.
+B) Yes, because any loss caused by a failed delivery is recoverable.
+= Incorrect. Consequential losses must have been foreseeable when the contract was made.
+C*) Probably not, because that loss wasn't foreseeable when they contracted.
+= Correct. Damages aren't recoverable for loss the breaching party didn't have reason to foresee as a probable result of breach when the contract was made. Learning more later doesn't expand its liability.
+D) No, because a bakery's liability is limited to the price of the cake.
+= Incorrect. There's no general rule limiting liability to the price. Foreseeability is the limit.
+===
+topic: Mitigation: substitute employment
+A hospital wrongfully fired a nurse midway through a one-year contract at $90,000. She was offered (1) a nursing job at another hospital across town for $85,000, and (2) a job managing a clothing store for $95,000. She took neither and sued for her remaining salary. How should her damages be measured?
+A) Her remaining salary, minus what she would have earned at the clothing store.
+= Incorrect. She needn't accept a job of a different kind to mitigate.
+B) Her remaining salary in full, because the hospital's breach was wrongful.
+= Incorrect. She must make reasonable efforts to mitigate by taking comparable work.
+C) Nothing, because she failed to take either job she was offered.
+= Incorrect. Failure to mitigate reduces damages; it doesn't erase them.
+D*) Her remaining salary minus what the other hospital would have paid.
+= Correct. Damages are reduced by what an employee earned or could have earned in substantially similar employment. The other nursing job is comparable; the store job isn't.
+===
+topic: Reliance as an alternative
+A promoter contracted with a stadium to hold a new music festival there. The stadium canceled a month before, in breach. The promoter had spent $200,000 on advertising and deposits. Because the festival had never been held, its profits are speculative. What should the promoter seek?
+A*) Reliance damages of $200,000, since its profits are too uncertain.
+= Correct. When lost profits are too uncertain, the injured party may recover reliance damages, including expenditures in preparation and performance, minus any loss the breaching party proves it would have suffered on full performance.
+B) Expectation damages based on the projected profits of other festivals.
+= Incorrect. Other festivals' results are likely too speculative for a new event.
+C) Specific performance requiring the stadium to host the festival.
+= Incorrect. A month before the event, a damages remedy is far more realistic.
+D) Nothing, because it can't prove its lost profits with reasonable certainty.
+= Incorrect. Inability to prove profits doesn't bar reliance damages.
+===
+topic: Restitution: measuring the benefit
+A painter, under an oral contract that was unenforceable because it failed the statute of frauds, painted half of a building. The owner refused to let him finish. The reasonable value of his work was $8,000; it increased the building's value by $3,000. The contract price for the full job was $20,000. What should he seek?
+A) $10,000, half the contract price, because he finished half the work.
+= Incorrect. The contract is unenforceable, so recovery can't be based on its price.
+B) $3,000, because restitution is always measured by the increase in value.
+= Incorrect. When the owner requested the work, restitution is usually measured by the reasonable value of the services.
+C) Nothing, because he can't enforce a contract that fails the statute of frauds.
+= Incorrect. A party who performed under an unenforceable contract can still recover in restitution.
+D*) $8,000, the reasonable value of the work the owner requested and received.
+= Correct. A party who has performed under a contract unenforceable because of the statute of frauds may recover restitution. For requested services, the usual measure is their reasonable value.
+===
+topic: Specific performance of goods
+A collector agreed to buy a vintage guitar once owned by a famous musician for $250,000. The seller then refused to sell. No comparable guitar exists. What remedy is the collector most likely to obtain?
+A*) Specific performance, because the guitar is unique and damages wouldn't be adequate.
+= Correct. A buyer of goods may get specific performance where the goods are unique or in other proper circumstances. A one-of-a-kind guitar can't be replaced with money.
+B) Only damages, because specific performance is never available in sales of goods.
+= Incorrect. Specific performance of goods is available when the goods are unique.
+C) Only damages measured by the guitar's market value minus the $250,000 price.
+= Incorrect. Damages are available, but for a unique item the buyer can get the guitar itself.
+D) Restitution of any deposit, because the seller hasn't delivered the guitar yet.
+= Incorrect. Restitution is an option, but the collector wants and can likely get the guitar.
+===
+topic: Liquidated damages
+A software license said that if the licensee leaked the source code, it would pay "$100,000 as liquidated damages." When the license was signed, that was a reasonable estimate, because the harm from a leak would be hard to measure. The licensee leaked the code. The licensor proved actual losses of about $85,000. What will the licensor likely recover?
+A*) $100,000, because it was a reasonable forecast of a loss that was hard to measure.
+= Correct. A liquidated damages clause is enforceable if the amount is reasonable in light of the anticipated or actual loss and the difficulty of proof. $100,000 was a reasonable forecast, and it is close to the actual loss.
+B) $85,000, because a party can never recover more than its proven actual losses.
+= Incorrect. An enforceable clause fixes the amount; the injured party doesn't have to prove its loss exactly.
+C) Nothing, because the clause is a penalty whenever actual losses turn out lower.
+= Incorrect. A modest difference between the agreed sum and the actual loss doesn't make a reasonable clause a penalty.
+D) $185,000, the liquidated amount plus the actual losses it proved at trial.
+= Incorrect. Liquidated damages replace actual damages for the breach. Awarding both would be a double recovery.
+===
+topic: Attorney's fees
+A contractor won a breach of contract suit against a homeowner and recovered $30,000. It spent $15,000 on lawyers. The contract said nothing about fees. Can the contractor recover its legal fees?
+A*) No, because each side pays its own fees absent a contract term or statute.
+= Correct. Under the American rule, each party bears its own attorney's fees unless a contract term or statute provides for shifting them.
+B) Yes, because legal fees are a foreseeable result of any breach.
+= Incorrect. Foreseeability doesn't override the general rule on fees.
+C) Yes, but only if the homeowner's breach was willful.
+= Incorrect. Willfulness doesn't change the general rule for contract claims.
+D) Yes, because a prevailing party always recovers its reasonable attorney's fees.
+= Incorrect. That isn't the general rule in American courts.

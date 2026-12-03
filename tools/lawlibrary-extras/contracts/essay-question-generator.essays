@@ -1,0 +1,746 @@
+title: Essay Question Generator
+intro: Practice essays in the style of the course practice essays: a realistic dispute, one or two questions at the end, and a list of every issue a strong answer should hit, with the arguments on both sides. Case names are never needed.
+===
+name: The Food Truck Commissary
+time: 45 minutes
+areas: Formation; Agreements to agree; Statute of frauds; Promissory estoppel; Reliance damages
+Dana runs a successful food truck and wanted a commercial kitchen. In March she toured a vacant restaurant owned by Gil. Gil said, "I'd lease it to you for $3,000 a month for five years. My lawyer will draw up the lease, but you can count on it. Go ahead and get your permits." Dana asked about the broken walk-in cooler. Gil said, "We'll figure that out in the lease."
+
+Gil's lawyer sent a draft lease in April. Dana signed it and returned it with a note: "Signed. Still need to settle who pays for the cooler." Gil never signed. Over the next six weeks, with Gil's knowledge, Dana spent $9,000 on health-department permits and plans for the space, paid a $4,000 nonrefundable deposit for a new hood system, and turned down a two-year lease on a different kitchen at $2,600 a month.
+
+In June, Gil told Dana he had leased the building to a brewery for $4,200 a month. "We never had a deal," he said. "I never signed anything, and we never agreed about the cooler."
+? Dana asks whether she can hold Gil to the lease, and if not, what she can recover. Advise her.
+---
+# Was a lease formed? Offer, acceptance and intent to be bound
+- Objective test: would a reasonable person in Dana's position read "I'd lease it to you... you can count on it" as an offer, or as a step in negotiations?
+- Dana's side: price, term and premises were settled; "you can count on it" and "get your permits" show commitment.
+- Gil's side: "my lawyer will draw up the lease" signals the parties meant to be bound only by a signed writing; Dana's own note shows a term was still open.
+- Likely conclusion: no lease yet. Both sides expected a signed lease, and Gil never signed.
+# Definiteness and the open cooler term
+- Essential terms must be definite enough to find a breach and fashion a remedy.
+- The cooler is a significant cost item both parties flagged as unsettled ("we'll figure that out"); this looks like an agreement to agree.
+- Counter: a court could fill a reasonable term or treat the cooler as minor, since rent, term and premises were agreed.
+# Statute of frauds
+- A five-year lease is an interest in land and can't be performed within a year, so it must be in a writing signed by the party to be charged.
+- Gil, the party to be charged, never signed. Dana's signature binds only Dana.
+- Part performance: Dana never took possession, paid no rent and made no improvements to the building, so the land exception is weak.
+- Reliance on the promise may make it enforceable to prevent injustice, which leads to promissory estoppel.
+# Promissory estoppel
+- Promise: "you can count on it. Go ahead and get your permits" is a clear assurance, not just negotiation talk.
+- Gil should reasonably have expected reliance; he told her to get permits and knew she was spending money.
+- Actual and reasonable reliance: permits and plans ($9,000), hood deposit ($4,000), passing on the other kitchen.
+- Gil's side: reliance before a signed lease, with a known open term, was unreasonable; sophisticated parties know a lease isn't final until signed.
+- Injustice can be avoided only by enforcement: Gil encouraged the spending and then leased to someone paying more.
+# Remedy
+- Promissory estoppel remedy may be limited as justice requires; reliance is the likely measure.
+- Reliance damages: $9,000 + $4,000 = $13,000, less anything salvageable (are the permits or hood usable elsewhere?).
+- Lost opportunity: Dana could argue for the value of the forgone lease (she must now pay more elsewhere), but that looks like expectation and is harder to prove.
+- Expectation under a lease (rent savings) is unlikely without an enforceable lease.
+! Probably no enforceable lease: the parties expected a signed writing, the cooler term was open, and Gil never signed. Dana's strongest claim is promissory estoppel, likely for her $13,000 in reliance costs.
+===
+name: The Wedding Photographer
+time: 45 minutes
+areas: Express conditions; Interpretation; Material breach; Substantial performance; Expectation damages; Liquidated damages
+Priya hired Lens & Light Studio to photograph her wedding. The signed contract said:
+
+> 1. Studio will provide two photographers for eight hours and deliver at least 400 edited images in an online gallery within 60 days.
+> 2. Client will pay $1,000 at signing and the $3,000 balance on delivery of the gallery, provided that Client is satisfied with the quality of the images.
+> 3. If Client cancels within 90 days of the wedding, Studio keeps all payments made and Client shall pay the full balance as liquidated damages.
+
+Priya paid $1,000. On the wedding day the second photographer called in sick, and one photographer covered the full eight hours. The gallery arrived on day 75 with 380 images. They were well composed and sharp, but the family group photos, which Priya had listed as her top priority, were missing because the lone photographer was shooting the ceremony recessional at the time.
+
+Priya refuses to pay the $3,000 balance. She says she is "not satisfied," that the Studio broke the contract three ways, and that she wants her $1,000 back. The Studio says it substantially performed and demands the $3,000.
+? What are each party's rights and obligations? Who is likely to recover, and how much?
+---
+# What the contract required
+- Read clause 1 precisely: two photographers, eight hours, at least 400 images, 60 days.
+- Measure performance against each term: one photographer, eight hours, 380 images, day 75.
+- Each shortfall is a breach; the question is how serious.
+# The satisfaction clause (clause 2)
+- "Provided that Client is satisfied" makes Priya's satisfaction an express condition of her duty to pay the balance.
+- Standard: for matters of taste and personal judgment (photography), honest satisfaction usually governs; for commercial or mechanical matters, a reasonable-person standard.
+- Priya's side: photos are personal and aesthetic, so her honest dissatisfaction defeats the condition.
+- Studio's side: the images are objectively good; dissatisfaction must be in good faith, not a pretext to avoid paying.
+- Good faith: her dissatisfaction focuses on missing group photos, a genuine complaint, which supports honesty.
+- Possible excuse: disproportionate forfeiture, since the Studio would lose $3,000 for fully completed work.
+# Material breach or substantial performance
+- Factors: extent of benefit lost, adequacy of damages, forfeiture to the Studio, likelihood of cure, good faith.
+- For Priya: the missing family photos were her top priority and can never be retaken; that goes to the heart of the bargain.
+- For the Studio: eight hours covered, 380 of 400 images, high quality; the illness was not bad faith.
+- 15 days late and 20 images short are likely minor alone; the missing family photos and the absent second photographer are the strongest materiality facts.
+- Conclusion either way, with reasons; note that if the breach is not material Priya still owes the balance minus damages.
+# Remedies
+- If material breach: Priya may withhold the balance and recover damages; restitution of the $1,000 is possible if she rescinds, but she kept and used the images, so the Studio may recover their value.
+- If substantial performance: the Studio recovers $3,000 minus Priya's damages (value of a second photographer, the shortfall in images, and the loss of the family photos).
+- Emotional distress: a wedding contract is one where serious distress is a particularly likely result of breach, so this is a rare case where it may be argued.
+# Liquidated damages clause (clause 3)
+- Only applies to cancellation by the Client; Priya didn't cancel, so it doesn't apply directly.
+- If the Studio relies on it: full price regardless of how much work remains is not a reasonable forecast of loss and looks like a penalty.
+! The satisfaction clause is Priya's strongest argument because the work is a matter of personal taste, but the Studio will press good faith and forfeiture. On breach, the missing family photos make a material breach arguable. The likeliest outcome is that the Studio recovers the balance minus meaningful damages, unless Priya's honest dissatisfaction is accepted.
+===
+name: The Coffee Roaster's Forms
+time: 45 minutes
+areas: UCC Article 2; Battle of the forms; Merchant rules; Statute of frauds; Interpretation
+Bean Bros., a café chain, emailed Highland Roasters: "Please quote 2,000 lbs of house blend, delivered monthly at 500 lbs per month." Highland replied with a signed quotation: "$9.00 per lb, FOB our dock. Quote good for 30 days."
+
+Ten days later, Bean Bros. sent its signed purchase order: "We accept your quote of $9.00 per lb for 2,000 lbs, 500 lbs monthly. Seller warrants the coffee will be roasted within 7 days of delivery. Any dispute shall be resolved in the courts of Bean Bros.' home state." Highland shipped the first 500 lbs with its standard invoice, which said on the back: "Seller makes no warranties as to freshness. All disputes shall be arbitrated in Seller's home city. Buyer's acceptance of goods constitutes assent to these terms." Bean Bros. accepted and paid.
+
+The second shipment was roasted 20 days before delivery and Bean Bros. called it stale. When Highland insisted on arbitration, Bean Bros. sued in its home state. Highland also says that the price of green coffee has doubled and it will not ship the last two installments unless Bean Bros. agrees to $12.00 per lb.
+? Was a contract formed, and on what terms? What are the parties' rights regarding the stale shipment and the last two installments?
+---
+# Governing law and merchants
+- Coffee is goods, so Article 2 applies; both parties are merchants dealing in goods of the kind.
+- Merchant status matters for firm offers, additional terms between merchants, and good-faith modifications.
+# Offer and acceptance
+- Bean Bros.' email asked for a quote, an invitation, not an offer.
+- Highland's signed quote with a fixed price and "good for 30 days" is a likely offer (and arguably a merchant's firm offer).
+- Bean Bros.' purchase order is a definite expression of acceptance within 30 days, even though it adds terms; a contract forms on the purchase order.
+- Counter: if the quote was only a price list, the purchase order is the offer and Highland accepted by shipping.
+# Additional terms in the purchase order (2-207)
+- Between merchants, additional terms become part of the contract unless the offer limits acceptance to its terms, they materially alter it, or objection is given.
+- The freshness warranty (7 days) and forum clause likely materially alter the deal (risk and forum shift), so they likely drop out.
+- Counter: freshness may be consistent with trade usage for roasted coffee, and implied warranties of merchantability may give a similar result anyway.
+# Highland's invoice terms
+- Sent after the contract formed, so they are proposals for additions; Bean Bros.' acceptance of goods is not assent to them.
+- Disclaimer and arbitration are material alterations; they don't become part of the contract.
+- Result: the contract is the agreed terms plus Code gap fillers (implied warranty of merchantability, court litigation).
+# The stale shipment
+- Was the coffee merchantable? Use trade usage on freshness for roasted coffee.
+- Installment contract: Bean Bros. may reject an installment only if the nonconformity substantially impairs its value and can't be cured.
+- Damages for accepted nonconforming goods: difference in value plus incidental costs.
+# The demand for $12.00 per lb
+- A demand to pay more or no delivery, before delivery is due, is likely anticipatory repudiation.
+- Modification: under the Code a modification needs no consideration but must be in good faith; a doubled input cost is a legitimate commercial reason, but Bean Bros. need not agree.
+- Excuse: increased cost alone rarely amounts to impracticability; the price risk is the kind a fixed-price seller assumes.
+- Bean Bros.' options: demand adequate assurance, treat it as repudiation, cover and recover cover price minus $9.00 per lb.
+! A contract was formed on Highland's quote and Bean Bros.' purchase order; neither side's added terms likely made it in, leaving the Code's implied warranty and court litigation. Bean Bros. has a merchantability claim for the stale shipment, and Highland's $12 demand is likely a repudiation not excused by higher costs.
+===
+name: The Inherited Painting
+time: 45 minutes
+areas: Mutual mistake; Unilateral mistake; Misrepresentation; Nondisclosure; Restitution
+At an estate sale, Tom sold an unsigned landscape painting from his late aunt's attic to Rosa for $400. Both thought it was a decorative print. Rosa, a part-time art dealer, noticed brushstrokes and canvas texture that suggested an original, but said nothing. When Tom asked, "Do you think it's worth more than that?" Rosa answered, "It's a nice piece, but prints like this go for a few hundred." Tom's price tag said "AS IS. All sales final."
+
+Rosa had the painting authenticated as an original by a recognized regional artist. It is worth $60,000. Rosa listed it for auction. Tom learned of the listing and demands the painting back, offering to return the $400.
+? Can Tom undo the sale? Discuss every argument available to each party and the likely result.
+---
+# Mutual mistake
+- Elements: a mistake by both parties at the time of contracting, about a basic assumption, with a material effect on the exchange, where the party seeking relief didn't bear the risk.
+- Tom: both treated it as a print; the difference ($400 against $60,000) is drastic and goes to what the thing is, not just its value.
+- Rosa: she suspected it was an original, so the mistake may not be mutual.
+- Risk allocation: Tom sold an item from his own family's attic without having it looked at; a party who knowingly acts on limited knowledge may bear the risk of the mistake.
+# Unilateral mistake
+- If only Tom was mistaken, relief requires more: the other party knew or had reason to know of the mistake, or caused it, or enforcement would be unconscionable.
+- Rosa noticed signs of an original, so she arguably had reason to know of Tom's mistake.
+# Misrepresentation
+- Rosa's statement "prints like this go for a few hundred" implies it is a print and states value.
+- Opinion vs. fact: value statements are usually opinion, but from someone with expert knowledge to a layperson, an opinion can carry implied facts.
+- Was it fraudulent (she knew it was misleading) or at least material? Did Tom justifiably rely on it?
+# Nondisclosure
+- Generally no duty to disclose in an arm's-length deal, but there may be a duty where disclosure would correct a mistake about a basic assumption and nondisclosure is contrary to good faith.
+- Half-truths: once Rosa answered Tom's question, she had to tell the whole truth.
+- Rosa's side: buyers aren't obliged to share their expertise; "AS IS" put Tom on notice.
+# "AS IS" clause
+- "AS IS" and "all sales final" protect the seller against the buyer's complaints about quality; Rosa will argue they also show Tom accepted the risk of a bad bargain.
+- Tom's answer: the clause was his, written to protect him, and it can't shield the buyer's own misrepresentation.
+# Remedy
+- If avoided: rescission and restitution: Tom returns $400, Rosa returns the painting (and auction listing must be withdrawn).
+- Any authentication costs Rosa spent: possible offset.
+! Tom's strongest arguments are misrepresentation (Rosa's answer to his direct question) and unilateral mistake known to Rosa; mutual mistake is weaker because Rosa suspected the truth and "AS IS" may put the value risk on Tom. Rescission is likely available if Rosa's statement is treated as a misleading half-truth.
+===
+name: The Teenage Gamer
+time: 45 minutes
+areas: Capacity; Minors; Ratification; Restitution; Misrepresentation of age
+Jordan, age 17, bought a $2,800 gaming computer from TechMart on a payment plan: $400 down and $200 a month. Jordan told the salesperson he was 18, and the store did not check. Jordan used the computer heavily for streaming, earning about $1,500 in sponsorships over eight months, and dropped it once, cracking the case.
+
+Jordan turned 18 in month six of the plan. He kept making payments for months seven and eight, then stopped. In month ten, he brought the computer back to TechMart, now worth $700, and demanded a refund of the $2,000 he had paid. TechMart refuses and sues for the $800 balance.
+? Can Jordan disaffirm the contract? What does each party recover?
+---
+# Capacity of a minor
+- A contract with a minor is voidable at the minor's option; the minor can disaffirm during minority and for a reasonable time after reaching majority.
+- Jordan was 17 when he contracted, so he had the power to disaffirm.
+# Ratification after majority
+- Ratification by words or conduct after turning 18 ends the power to disaffirm.
+- TechMart: Jordan kept using the computer and made two more payments after 18, which is conduct affirming the contract.
+- Jordan: two months is a short period; payments alone may not show an intent to be bound, and he returned it within a reasonable time.
+- Key fact: keeping and using the goods and paying after majority are the strongest ratification facts. Reach a conclusion.
+# Misrepresentation of age
+- Jordan lied about his age. Argue whether the lie should cost him the power to disaffirm, or at least reduce what he gets back.
+- TechMart's failure to check undercuts its reliance argument.
+# Restitution on disaffirmance
+- A disaffirming minor must return what remains of the consideration.
+- Whether the seller can offset use and depreciation: Jordan used it heavily, earned money with it, and damaged it.
+- Argue for TechMart: a $2,800 machine came back worth $700; Jordan should account for the $2,100 loss in value, and the lie strengthens that.
+- Argue for Jordan: the protective purpose of the rule; the computer is not a necessary.
+# Necessaries
+- A minor is liable for the reasonable value of necessaries; a gaming computer is not likely a necessary, even if used to earn money.
+# Outcome and consequences
+- If ratified: the contract stands and Jordan owes the $800 balance.
+- If disaffirmed: Jordan returns the computer; his refund of $2,000 may be reduced by depreciation and damage, possibly to little or nothing.
+! Ratification is TechMart's strongest argument: Jordan kept using the computer and paid twice after turning 18. If disaffirmance is allowed, the lie about his age and the heavy use make it likely his refund is reduced for the computer's lost value.
+===
+name: The Contractor and the Rock
+time: 45 minutes
+areas: Impracticability; Mutual mistake; Modification; Preexisting duty; Material breach; Damages
+Sunrise Builders agreed to build a basement and foundation for a new home for the Okafors for a fixed price of $120,000, to be finished by June 1. The contract stated: "Contractor has inspected the site and assumes all risk of subsurface conditions." The soil report the Okafors provided showed clay to 15 feet.
+
+At six feet, Sunrise hit solid bedrock that required blasting, adding $45,000 in costs. Sunrise stopped work and told the Okafors, "We can't finish unless you pay an extra $40,000." The Okafors, whose apartment lease was ending, signed a one-paragraph addendum agreeing to pay $160,000 total. Sunrise finished on July 15. The Okafors paid $120,000 and refuse to pay the extra $40,000. They also want $6,000 for six weeks of hotel costs caused by the late finish.
+? Must the Okafors pay the additional $40,000? What claims does each party have?
+---
+# Was Sunrise's original duty excused?
+- Impracticability: an unexpected event, non-occurrence a basic assumption, extreme and unreasonable cost, not the party's fault, risk not allocated to the party.
+- Sunrise: bedrock contradicted the soil report; $45,000 is a 37% cost overrun.
+- Okafors: the contract expressly put subsurface risk on the contractor, which defeats excuse.
+- Mutual mistake about the soil: same problem, the risk was allocated to Sunrise.
+# Is the modification enforceable?
+- Preexisting duty rule: Sunrise was already bound to build for $120,000, so its promise to do the same work gives no new consideration.
+- Exception: a modification is enforceable if fair and equitable in view of circumstances not anticipated when the contract was made.
+- Sunrise: bedrock was unanticipated (soil report showed clay), so the modification fits the exception.
+- Okafors: the contract anticipated subsurface surprises and assigned the risk; the modification had no fresh consideration.
+- This is not a sale of goods, so the Code's good-faith modification rule does not apply.
+# Economic duress
+- Sunrise stopped work and demanded more; the Okafors' lease was ending, and finding a new builder mid-project was not a realistic option.
+- Improper threat: a threat to breach a contract can be improper, especially if made in bad faith; Sunrise faced real costs.
+- No reasonable alternative and inducement: weigh the time pressure against whether they could have sued or hired another builder.
+# Delay damages
+- Sunrise finished six weeks late. If its duty wasn't excused, the delay is a breach.
+- $6,000 hotel cost is foreseeable to a builder of a home for a family; it's a natural consequence of delay.
+- Was the delay caused by the bedrock (excuse for delay?) or by the stoppage? Count the stoppage period.
+# Remedies summary
+- If modification unenforceable: Okafors owe nothing extra and may recover $6,000 delay damages.
+- If enforceable: Okafors owe $40,000; delay damages depend on whether the June 1 date was also modified.
+! Because the contract expressly allocated subsurface risk to Sunrise, its excuse argument and the "unanticipated circumstances" exception are both weak; the $40,000 addendum likely fails for lack of consideration and may also be voidable for duress. The Okafors likely owe nothing more and may recover their $6,000 hotel costs.
+===
+name: The Departing Sales Manager
+time: 45 minutes
+areas: Wrongful termination; Mitigation; Expectation damages; Specific performance; Injunction; Liquidated damages
+Avery signed a three-year employment contract as regional sales manager for Crestline Medical at $150,000 a year. The contract said: "Employee shall not work for a competitor within 100 miles for one year after leaving Crestline." It also said: "If Crestline terminates Employee without cause, Crestline shall pay Employee $50,000 as liquidated damages."
+
+After 10 months, Crestline fired Avery without cause during a reorganization. Avery could have taken a sales director job at a competitor 20 miles away for $160,000, but declined because of the noncompete. Instead Avery took a job as a high school teacher for $60,000 a year. Avery sues Crestline for the $325,000 in salary for the remaining 26 months.
+
+Separately, Crestline's top engineer, Lee, quit two years into a five-year contract to work for a startup across town. Crestline wants a court to order Lee back to work.
+? What can Avery recover from Crestline? What relief, if any, can Crestline get against Lee?
+---
+# Avery: breach and the measure of damages
+- Firing without cause during a fixed three-year term is a breach.
+- Expectation: remaining salary (26 months at $12,500 = $325,000) minus what Avery earned, or could have earned with reasonable effort, in that period.
+- Show the arithmetic: 26 months of teaching at $5,000 a month is $130,000, leaving about $195,000 before any other adjustment.
+# Mitigation
+- An employee need only accept substantially similar employment in the same locality, not a different or inferior job.
+- The competitor job is similar and pays more; declining it would normally bar recovery of what it would have paid.
+- But the noncompete barred it, so Avery reasonably declined (or the clause, if Crestline breached first, may not bind Avery).
+- The teaching job is different and inferior; Avery wasn't required to take it, but having taken it, the $60,000 a year likely reduces damages (earnings from a substitute job count).
+# The liquidated damages clause
+- Enforceable if $50,000 was a reasonable forecast of harm at contracting and actual harm was hard to estimate.
+- Avery's side: if it's an exclusive remedy, it's far below the actual loss; is it a cap or an alternative remedy?
+- Crestline's side: the parties agreed to $50,000; courts respect a reasonable estimate.
+- Interpretation: whether the clause is the only remedy or a minimum.
+# Lee: specific performance of personal services
+- Courts won't order a person to work: involuntary servitude concerns and difficulty of supervision.
+- Negative injunction: possible to stop Lee from working for a competitor if the services are unique and there's a covenant or the employer is otherwise without adequate remedy.
+- Is the startup a competitor? Is Lee's work unique?
+- Damages against Lee: cost of hiring a replacement above Lee's salary, if provable.
+! Avery likely recovers the remaining salary minus the $60,000-a-year teaching earnings, and the noncompete justifies declining the competitor's offer; the $50,000 clause is enforceable only if it was a reasonable forecast and turns on whether it's exclusive. Crestline can't get Lee ordered back to work and at most may get a narrow negative injunction or replacement-cost damages.
+===
+name: The Late Sweater Shipment
+time: 45 minutes
+areas: Perfect tender; Cure; Anticipatory repudiation; Adequate assurance; Cover; Consequential damages
+Northwind, a clothing retailer, ordered 5,000 wool sweaters from Loomcraft at $30 each for delivery by September 15, to sell during the fall season. The signed contract said: "Time is of the essence." Northwind told Loomcraft that it had booked advertising for an October 1 sale.
+
+On August 20, Loomcraft emailed: "A dye supplier failed us. We may not make September 15. We'll do our best." Northwind wrote back asking for written confirmation that the sweaters would arrive on time, and got no reply. On September 10, Northwind bought 5,000 comparable sweaters from another supplier at $38 each.
+
+On September 14, Loomcraft delivered 5,000 sweaters. 400 were the wrong color. Northwind rejected the whole shipment. Loomcraft offered to replace the 400 by September 20 and sued for the full price.
+? Did either party breach? What remedies are available?
+---
+# Was the August 20 email a repudiation?
+- Repudiation must be clear and unequivocal; "we may not make it, we'll do our best" is doubt, not a refusal.
+- But it gave Northwind reasonable grounds for insecurity.
+# Demand for adequate assurance
+- With reasonable grounds for insecurity, a party may demand adequate assurance in writing and suspend performance.
+- Failure to give adequate assurance within a reasonable time (no more than 30 days) is a repudiation.
+- Northwind demanded; Loomcraft did not reply. Had a reasonable time passed by September 10? Only 21 days, and the delivery date wasn't here yet.
+- If not yet a repudiation, Northwind's purchase on September 10 was premature, and covering may itself be treated as Northwind's repudiation.
+# The September 14 tender
+- Perfect tender: a buyer may reject goods that fail to conform in any respect.
+- 400 wrong-colored sweaters are nonconforming, so rejection of the whole lot is allowed in principle (or accept the conforming units).
+- Cure: when time for performance has not yet expired, the seller may cure by a conforming delivery within the contract time; September 20 is after September 15 and time is of the essence, so cure is limited.
+- Seller's reasonable grounds to believe the tender would be acceptable can give it a further reasonable time; weigh "time is of the essence."
+# Northwind's remedies
+- Cover: reasonable substitute purchase; damages = $38 − $30 = $8 × 5,000 = $40,000, plus incidental costs, minus expenses saved.
+- Consequential damages: advertising for an October 1 sale was communicated, so lost profits or wasted ad costs are foreseeable, but cover may have avoided them (mitigation).
+- If Northwind's early cover was wrongful, it may owe Loomcraft damages instead; present both outcomes.
+# Loomcraft's claim for the price
+- Seller recovers the price only for accepted goods; Northwind rejected, so Loomcraft is limited to resale or market damages if Northwind breached.
+! The August email was not itself a repudiation, but Loomcraft's silence after the written demand for assurance arguably became one; if a reasonable time had run by September 10, Northwind's cover was proper and it recovers $40,000 plus incidental costs. Rejection on September 14 was justified under perfect tender, since cure after the essential date is unlikely.
+===
+name: The Neighbor's Driveway Promise
+time: 45 minutes
+areas: Consideration; Past consideration; Promissory restitution; Promissory estoppel; Statute of frauds
+During a blizzard, Marcus, a retired contractor, saw that his elderly neighbor Helen's garage roof was sagging under the snow. Helen was away. Marcus spent two days shoring up the roof and clearing it, using $1,200 of his own lumber. Without his work, the roof would likely have collapsed, causing about $25,000 in damage.
+
+When Helen returned, she was very grateful. She wrote and signed a note: "In return for saving my garage, I promise to let Marcus use my driveway to park his boat for as long as I own the house, and I will pay him $500 a year for life." Relying on this, Marcus sold his boat storage space for $3,000 and stopped paying for storage. Helen paid $500 for two years, then sold the house to her nephew, who refused to let Marcus park there. Helen has now stopped the payments.
+? What claims does Marcus have against Helen, and what is he likely to recover?
+---
+# Consideration
+- Helen's promise was made after Marcus's work was done; past consideration can't be bargained for.
+- "In return for saving my garage" uses bargain words, but the recital doesn't make a past act a bargain.
+- Conclusion: no consideration for the promise.
+# Promissory restitution
+- A promise made in recognition of a benefit previously received is binding to the extent necessary to prevent injustice.
+- Benefit: saved a $25,000 loss; Marcus spent $1,200 and two days.
+- Not a gift or officious: emergency, Helen absent, a neighbor protecting property; Marcus didn't intend a gift? Argue both.
+- Limits: not enforceable to the extent the value of the promise is disproportionate to the benefit; $500 a year for life plus parking may exceed the benefit.
+# Restitution without the promise
+- Emergency services to protect property: possibly recoverable even without a promise, measured by the value of the benefit or cost of materials.
+- Officiousness: intervening without request may bar recovery, but emergencies are a classic exception.
+# Promissory estoppel
+- Helen should reasonably expect Marcus to rely on a promise of indefinite parking; he sold his storage space.
+- Reliance was reasonable and definite; injustice can be avoided only by enforcement.
+- Remedy may be limited to reliance: the lost storage (value or replacement cost).
+# The driveway promise and the sale of the house
+- "For as long as I own the house": the parking promise ended when she sold; no breach of that part.
+- Any interest in land (an easement) would require a writing; the signed note may satisfy the statute, but the promise was limited in duration anyway.
+# The payments
+- "$500 a year for life": a promise that could end within a year (at death), so outside the one-year provision; and it is in a signed writing.
+- Recovery depends on whether promissory restitution enforces it; the payments for two years ($1,000) may already roughly match the $1,200 cost.
+! The note lacks consideration because Marcus's work was past, but promissory restitution likely makes Helen's promise enforceable to the extent needed to prevent injustice, measured against the benefit. The parking promise ended by its terms on sale; the strongest claims are continued payments (subject to proportionality) or reliance damages for the lost storage.
+===
+name: The Bakery Equipment Lease
+time: 45 minutes
+areas: Unconscionability; Duty to read; Misrepresentation; Interpretation; Liquidated damages
+Rosa opened a small bakery. A salesman from Prime Equipment Finance visited her shop and offered to lease her a commercial oven. He said, "It's a simple monthly rental, $350 a month. You can return it any time if business is slow." Rosa, whose first language is Spanish, has limited English reading ability. The salesman had a 6-page contract in small print. He pointed to the signature line and said, "Just standard paperwork." Rosa signed without reading it.
+
+The contract was a non-cancelable 60-month lease at $350 a month ($21,000 total) for an oven with a retail price of $7,500. It said: "Lessee may not cancel for any reason. On any default, all remaining payments become due immediately, plus a 25% collection fee. This written agreement is the entire agreement of the parties."
+
+Eight months later, business slowed and Rosa tried to return the oven. Prime refused and sued for $18,200 in remaining payments plus a $4,550 collection fee.
+? What defenses does Rosa have, and how strong is each? What will Prime likely recover?
+---
+# Duty to read
+- A party who signs is generally bound whether or not she read the contract.
+- Rosa's language barrier doesn't excuse reading by itself, but combined with the salesman's statements it matters for misrepresentation and procedural unconscionability.
+# Misrepresentation and fraud in the inducement
+- "You can return it any time" and "just standard paperwork" are statements of fact about the deal's terms, not opinion.
+- Rosa relied on them; reliance is justifiable when the other side misstates the contents and the signer has limited ability to read.
+- Fraud in the execution (misled about the nature of the document) vs. fraud in the inducement (misled about its terms); the latter makes the contract voidable.
+# Parol evidence rule
+- The merger clause suggests complete integration, which would bar prior oral terms like "return any time."
+- But evidence of fraud is always admissible to show the contract is voidable.
+# Unconscionability
+- Procedural: small print, a salesman at her shop, no explanation, a non-native English reader, a misleading description.
+- Substantive: $21,000 for a $7,500 oven, no cancellation, acceleration plus a 25% fee.
+- Sliding scale: strong procedural facts mean less substantive unfairness is needed. Judged at the time of contracting.
+- Remedy: the court may refuse to enforce the contract, strike the clause, or limit it.
+# Acceleration and the 25% fee
+- Liquidated damages: is 25% a reasonable forecast of collection costs? Likely a penalty, unenforceable.
+- Accelerated payments must be reduced to present value and offset by the value of the returned oven (Prime can re-lease or sell it).
+# Prime's likely recovery
+- If voidable for fraud: Rosa returns the oven; restitution for her eight months of use.
+- If enforced: remaining payments less the oven's value and present-value discount; no 25% penalty.
+! Rosa's strongest defenses are misrepresentation (the salesman's "return it any time") and unconscionability; the merger clause doesn't bar fraud evidence. The 25% fee is likely an unenforceable penalty, so even if the lease is enforced, Prime recovers far less than it claims.
+===
+name: The Missing Merger Clause
+time: 45 minutes
+areas: Parol evidence rule; Partial integration; Condition precedent; Interpretation; Express conditions
+Benita agreed in a signed one-page writing to buy Carlo's lakeside cabin for $280,000, closing June 30. The writing listed the price, closing date, and a legal description. It had no merger clause.
+
+Before signing, the parties agreed orally that (1) Carlo would remove an old boathouse before closing, and (2) the deal was "off" unless Benita's lender approved a mortgage by June 1. Benita's lender approved the mortgage on June 10. Carlo, who had received a higher offer, refused to close, saying the mortgage condition failed. Benita insists on closing and wants the boathouse removed.
+
+Carlo also says "lakeside cabin" in the writing means only the cabin and its lot, not the dock that extends from the lot into the lake, which Benita assumed was included.
+? Can Benita enforce the sale, and on what terms?
+---
+# Integration
+- Is the one-page writing a final expression of the agreement, and complete or partial?
+- No merger clause; a short writing that omits terms the parties discussed looks partial.
+- Partial integration: consistent additional terms may be proved; contradictory terms may not.
+# The boathouse removal term
+- Consistent with the writing (adds a duty, doesn't contradict price or closing).
+- Would parties naturally put it in the writing? A significant seller duty in a land sale might be expected in the writing, which cuts against Benita.
+- Conclude and explain.
+# The mortgage condition
+- Evidence that a writing was not to become effective until a condition occurs is admissible: a condition precedent to the whole agreement is outside the parol evidence rule.
+- If proved, the condition failed (approval came June 10, not by June 1), so Carlo's duty never arose.
+- Benita's arguments: strict compliance vs. excuse. Who does the condition protect? A financing condition usually protects the buyer, so the buyer can waive it; Carlo may not be able to use it.
+- Forfeiture: a nine-day delay with closing still possible by June 30.
+# Interpretation of "lakeside cabin"
+- Ambiguity can be shown with extrinsic evidence; the parol evidence rule doesn't bar evidence to interpret.
+- Context: a dock attached to the lot, legal description, what was shown, price.
+- Each party's reasonable meaning; fixtures and attached structures usually pass with land.
+# Remedy
+- Specific performance is the usual remedy for the buyer of land (unique), if Benita can enforce.
+- If the boathouse term is excluded, she takes the property as described.
+! The mortgage condition is admissible as a condition precedent, but because it protects Benita she can waive it, so Carlo likely can't escape on that ground. The boathouse term is a closer call under partial integration, and the dock question is interpretation, where extrinsic evidence comes in. Benita likely gets specific performance.
+===
+name: The Concert Venue and the Storm
+time: 45 minutes
+areas: Frustration of purpose; Impracticability; Force majeure; Restitution; Reliance
+Echo Hall rented its outdoor amphitheater to Brightwave Promotions for a concert on August 12 for $60,000, paid $20,000 at signing and the rest a week before the show. The contract said: "Neither party is liable for failure to perform caused by acts of God, fire, flood, or government order." Brightwave spent $35,000 on advertising and paid the headlining band a $50,000 nonrefundable deposit.
+
+On August 1, a hurricane damaged the region. The amphitheater itself was undamaged, but the county issued an order closing all gatherings of over 500 people through August 15. Brightwave also learned that the band's lead singer had broken her wrist and the band was considering canceling.
+
+Echo Hall demands the $40,000 balance. Brightwave demands its $20,000 back and says Echo Hall should share its losses.
+? What are the parties' rights and obligations?
+---
+# Read the force majeure clause first
+- "Government order" expressly covers the county's closure order; "acts of God" covers a hurricane.
+- The clause excuses "failure to perform caused by" the event; whose performance failed? Echo Hall can still provide the venue; Brightwave's performance is paying.
+- Interpretation: does the clause excuse payment, or only performance prevented by the event? Argue both.
+# Impracticability / impossibility
+- The government order makes holding the concert illegal; supervening illegality is a classic basis for excuse.
+- Basic assumption that gatherings would be allowed; not either party's fault; risk not allocated (or allocated by the clause).
+# Frustration of purpose
+- Brightwave's principal purpose, known to Echo Hall, was holding the concert on August 12; the order frustrates it completely.
+- Echo Hall: the event wasn't destroyed, just this date; could the concert be rescheduled?
+# The singer's injury
+- A separate and independent problem; it wasn't yet a cancellation and isn't caused by the storm.
+- If the band cancels, that's between Brightwave and the band; it doesn't excuse Brightwave's duty to Echo Hall.
+# Consequences of discharge
+- Both parties' remaining duties are discharged: Echo Hall can't collect the $40,000.
+- Restitution: Brightwave can recover the $20,000 deposit to the extent Echo Hall was not harmed; Echo Hall may offset its own reliance costs (preparation).
+- Advertising and band deposit: losses lie where they fall, unless a court allocates reliance losses to avoid injustice.
+! The county order discharges both parties under the force majeure clause and the doctrines of impracticability and frustration. Echo Hall can't collect the balance, and Brightwave likely recovers its $20,000 deposit less any reliance costs Echo Hall proves. Brightwave's own advertising and band deposit are probably its own loss.
+===
+name: The Software Developer's Bid
+time: 45 minutes
+areas: Option contracts; Reliance on bids; Revocation; Mistake in bids; Promissory estoppel; Damages
+Atlas Systems was preparing a bid to build a hospital records system. Atlas asked subcontractors for bids on the data-migration portion. Kodex Software submitted a bid of $250,000, the lowest by far; the next-lowest was $410,000. Kodex's bid said nothing about whether it could be withdrawn.
+
+Atlas used Kodex's number in its own $2.1 million bid to the hospital, which it submitted on May 1. Atlas won the contract on May 10. On May 11, before Atlas formally accepted, Kodex called: "We made an error. We left out the testing phase. Our real price is $420,000. We withdraw our bid."
+
+Atlas insisted on $250,000. Kodex refused. Atlas hired the next-lowest bidder at $410,000 and sued Kodex for $160,000.
+? Can Atlas hold Kodex to its bid? What will Atlas recover, if anything?
+---
+# Was Kodex's bid an offer, and was it accepted?
+- A subcontractor's bid is an offer; Atlas never accepted it before the withdrawal on May 11.
+- Ordinarily an offer is revocable until accepted, so Kodex could withdraw.
+# Reliance making the offer irrevocable
+- An offer the offeror should reasonably expect to induce substantial reliance before acceptance, and which does induce such reliance, is binding as an option contract to the extent necessary to avoid injustice.
+- Kodex should expect Atlas to use its bid in a prime bid; Atlas did so and was bound by its own bid.
+- Atlas's side: classic reliance; it couldn't change its price after winning.
+- Kodex's side: Atlas should have been suspicious of a bid so far below the others.
+# Mistake
+- Kodex's error (omitting testing) is a unilateral mistake.
+- Relief requires that the mistake be material and that enforcement be unconscionable, or that the other party knew or had reason to know of it.
+- A bid $160,000 below the next-lowest is a red flag; did Atlas have reason to know? Atlas may argue a lower bid alone doesn't show an error.
+- Was Atlas's reliance reasonable given the gap?
+# Atlas's conduct
+- Atlas didn't accept promptly after winning; reliance-based irrevocability usually requires acceptance within a reasonable time after the prime contract is awarded, and no bid shopping.
+- One day passed; Atlas's acceptance would likely have been timely.
+# Damages
+- Difference between Kodex's bid and the cost of substitute performance: $410,000 − $250,000 = $160,000.
+- Recovery may be limited to what justice requires.
+- Mitigation: Atlas hired the next-lowest bidder, a reasonable step.
+! Atlas's reliance likely made Kodex's bid irrevocable, giving Atlas a claim for $160,000. Kodex's best defense is unilateral mistake, which turns on whether a bid that far below the others gave Atlas reason to know of the error.
+===
+name: The Startup's Handshake Shares
+time: 45 minutes
+areas: Mutual assent; Definiteness; Statute of frauds; Promissory estoppel; Restitution; Quantum meruit
+Lina, a software engineer, left a $140,000 job to join two founders at a startup, Orbital. At a dinner, a founder said: "Come build the app with us. You'll get 10% of the company, and we'll pay you once we raise money." Nobody wrote anything down. Lina worked full time for 14 months without salary, building the product.
+
+Orbital raised $3 million. The founders then offered Lina a $90,000 salary and 1% of the company, saying the 10% was "just an idea we tossed around" and that a vesting schedule was never agreed. They also said that any equity deal "had to be over a year" because shares usually vest over four years.
+
+Lina refuses the offer and claims her 10%.
+? Can Lina enforce the promise of 10%? If not, what can she recover?
+---
+# Mutual assent and intent
+- Objective theory: would a reasonable person hear "You'll get 10%" as a promise or as a hope?
+- Lina's side: specific percentage, she quit her job and worked 14 months on it; the founders accepted her work.
+- Founders' side: dinner-table talk; no vesting, no class of shares, no documents.
+# Definiteness
+- Missing terms: vesting, class of shares, salary amount, what happens if she leaves.
+- Courts may fill gaps where parties meant to contract; but missing important terms suggest an agreement to agree.
+- The 10% is definite enough to measure; vesting may be supplied or treated as immediate.
+# Statute of frauds
+- One-year provision: does the promise by its terms require more than a year to perform? Nothing in the conversation mentioned vesting; the founders' argument relies on custom.
+- A promise that could be performed within a year is outside the statute; the grant of 10% could be immediate.
+- Sale of securities and interests: note but don't overstate.
+# Promissory estoppel
+- The founders should have expected Lina to quit her job and work unpaid; she did, for 14 months.
+- Injustice: they now have a product and $3 million.
+- Remedy may be limited: reliance (lost salary, about $163,000) rather than 10%.
+# Restitution / quantum meruit
+- Even with no contract, Lina conferred a benefit that the founders accepted knowing she expected pay.
+- Measure: reasonable value of her services (market salary for 14 months), not the value of 10%.
+# Choosing among remedies
+- Expectation (10% of the company) if there's a contract; reliance or restitution otherwise.
+- No double recovery: she can't get both 10% and back salary.
+! A contract for 10% is possible but vulnerable to indefiniteness; the statute of frauds argument is weak because the promise could be performed within a year. Lina's surest recovery is promissory estoppel or quantum meruit, likely about 14 months of market salary rather than 10%.
+===
+name: The Golf Course Builder
+time: 45 minutes
+areas: Substantial performance; Cost of completion vs. diminution in value; Material breach; Willful breach; Restitution
+GreenView Resort hired Pacheco Landscaping to build a nine-hole golf course for $900,000. The contract specified "Tifway 419 Bermuda grass on all greens." Pacheco installed a different Bermuda variety that experts say plays the same and costs the same. The course was finished on time.
+
+GreenView discovered the substitution and refused to pay the final $200,000. Ripping out and replacing the grass on all greens would cost $350,000 and close the course for three months, costing about $150,000 in lost revenue. The substitution does not affect the course's market value. Pacheco's foreman admits he switched varieties because the specified grass was back-ordered and he didn't want to delay the job, and he didn't tell GreenView.
+? What are the parties' rights? What, if anything, does GreenView owe Pacheco, and what can GreenView recover?
+---
+# Breach
+- The contract specified a variety; a different one is a breach, whatever its quality.
+# Material breach or substantial performance
+- Factors: GreenView received essentially the benefit it bargained for (same play, same value), damages are easy to measure, Pacheco would forfeit $200,000.
+- GreenView: the breach was deliberate and concealed; a party's bad faith weighs against substantial performance.
+- Conclusion with reasons; note that a willful but beneficial substitution is the hard case.
+# Measure of GreenView's damages
+- Cost of completion (replacement): $350,000 plus lost revenue.
+- Diminution in value: zero.
+- When cost to remedy is clearly disproportionate to the value gained, courts award diminution in value (economic waste).
+- Willfulness may push a court toward cost of completion; argue both.
+# Pacheco's recovery
+- If substantial performance: the $200,000 contract balance minus GreenView's damages (likely nominal or zero diminution).
+- If material breach: GreenView may withhold, but Pacheco can still recover restitution for the value conferred minus GreenView's damages, so it isn't left with nothing.
+# Consequential damages
+- Lost revenue from closing the course is only relevant if replacement is the measure.
+! The substitution is a breach, but because the course plays and is valued the same, a court will likely find substantial performance and award diminution in value (near zero) rather than $350,000 in replacement costs. The concealment is GreenView's best argument for treating the breach as material or awarding cost of completion. Pacheco likely recovers most or all of the $200,000.
+===
+name: The Family Farm Deal
+time: 45 minutes
+areas: Undue influence; Duress; Capacity; Unconscionability; Statute of frauds; Part performance
+Walter, 84, owned a 300-acre farm worth $1.5 million. After a stroke he had some memory lapses but managed his own banking. His grandson Theo, who had moved in to help him, did his shopping and drove him to appointments. Theo repeatedly said Walter's other relatives "only want the land" and urged Walter not to talk to them about money.
+
+One evening, after a long hospital visit, Theo brought a typed document: "Walter agrees to sell the farm to Theo for $300,000, payable at $10,000 a year." Theo said, "Sign tonight, or I'll have to move out and you'll end up in a nursing home." Walter signed. No lawyer was involved. Theo then paid the first $10,000 and built a $40,000 barn on the farm.
+
+Walter's daughter, now his guardian, wants the sale set aside.
+? What arguments can be made to set aside the sale? What arguments support Theo? What is the likely result?
+---
+# Undue influence
+- Elements: a vulnerable party (age, illness, dependence) and overpersuasion by a dominant or trusted person.
+- Indicators: unusual time and place (evening, after a hospital visit), insistence on immediate signing, no independent advice, isolation from family, extreme terms.
+- Theo's side: Walter managed his own banking; Theo cared for him; family deals are often generous.
+# Duress
+- Improper threat: "I'll move out and you'll end up in a nursing home" is a threat to stop voluntary help Theo had no duty to provide.
+- Not improper if Theo was free to leave; but a threat used to extract an unfair exchange may be improper.
+- No reasonable alternative and inducement.
+# Mental capacity
+- Cognitive test: could Walter understand the nature and consequences of the transaction?
+- Memory lapses vs. managing his own banking; capacity is judged at the time of signing.
+- Volitional: unable to act reasonably, and Theo knew of the condition.
+# Unconscionability
+- Substantive: $300,000 for a $1.5 million farm, payable over 30 years without interest.
+- Procedural: no lawyer, pressure, dependence. Judged at formation.
+# Statute of frauds and part performance
+- Sale of land requires a signed writing; Walter signed the document, so it is satisfied as to him.
+- Part performance (payment, improvements) is relevant mainly to Theo's claim for restitution.
+# Remedy
+- Voidable: Walter (through his guardian) can avoid it.
+- Restitution to Theo: return of the $10,000 and the value of the barn to the extent it enhances the farm.
+! Undue influence is the strongest ground (dependence, isolation, late-night pressure, no independent advice, grossly unfair terms), backed by unconscionability; duress and incapacity are weaker. The sale is likely voidable, with Theo entitled to restitution for his payment and the barn's added value.
+===
+name: The Restaurant Sign
+time: 45 minutes
+areas: Unilateral contracts; Revocation; Part performance; Reward offers; Ambiguity; Good faith
+A restaurant posted a sign: "Eat our 6-pound 'Mega Burger' in 30 minutes or less and win $1,000 and a free meal every Friday for a year." Sam, a competitive eater, began the challenge at 7:00 p.m. on a Friday. At 7:20, with one bite left, the manager stopped the clock, saying, "We're ending this promotion. Too many people are winning." Sam finished the last bite at 7:21.
+
+Earlier that week, Tara had eaten the burger in 31 minutes; the manager let her try again next day and she finished in 28. The restaurant paid Tara $1,000 but refuses her free meals, saying "free meal every Friday" means "the meal you won, on one Friday."
+? Must the restaurant pay Sam? What does it owe Tara?
+---
+# Offer: is the sign an offer?
+- Ads are usually invitations, but an offer of a reward for completing a specific act, open to anyone, is an offer for a unilateral contract.
+- The terms are definite: a specific act, time limit, and prize.
+# Acceptance by performance and revocation
+- A unilateral offer is accepted by full performance.
+- Once the offeree begins performance, an option contract is created: the offeror can't revoke while the offeree completes performance.
+- Sam began and was nearly done; the attempted revocation at 7:20 is ineffective.
+- Did Sam complete within 30 minutes? He finished in 21, so yes.
+# Restaurant's arguments
+- The offer was revocable until acceptance; Sam hadn't finished.
+- Answer: beginning performance created an option; and the restaurant's conduct (stopping the clock) prevented completion.
+# Tara: was the first attempt a rejection? Was the retry within the offer?
+- She failed the first time; the manager's permission to retry was a new opportunity, and she completed it.
+# Interpreting "a free meal every Friday for a year"
+- Plain meaning: a meal on each Friday for 52 weeks.
+- Restaurant's reading: one meal; strained given "every" and "for a year."
+- Contra proferentem: ambiguity in a document the restaurant drafted is read against it.
+# Remedies
+- Sam: $1,000 and the year of Friday meals (or their value).
+- Tara: the Friday meals or their value.
+! The sign was a unilateral offer; once Sam began, the restaurant couldn't revoke, so he is entitled to the full prize. Tara is entitled to a meal every Friday for a year, because that is the natural reading and ambiguity is construed against the restaurant.
+===
+name: The Car Dealer's Add-Ons
+time: 45 minutes
+areas: Misrepresentation; Parol evidence; Duty to read; Unconscionability; Remedies for fraud
+Andre bought a used SUV from Metro Auto for an agreed price of $18,000. The salesperson said the SUV had "never been in an accident" and that a $1,500 "Platinum Protection" package was "required by the lender." Andre signed a stack of papers, including a sales contract that listed the price as $19,500 (with the package) and said: "Buyer has not relied on any oral statements. This is the entire agreement." The lender did not in fact require the package.
+
+Three months later, a mechanic found that the SUV had been in a major accident and had frame damage, reducing its value to $12,000. Metro's records show the dealer knew of the accident.
+? What claims does Andre have, and what remedies are available?
+---
+# Fraudulent misrepresentation: the accident
+- An assertion of fact ("never been in an accident"), false, known to be false, intended to induce assent.
+- Justifiable reliance: a buyer can rely on a dealer's statement of fact; he needn't hire an inspector.
+- Materiality: frame damage dropped the value by $6,000.
+# Fraudulent misrepresentation: the "required" package
+- "Required by the lender" is a false statement of fact that induced Andre to pay $1,500.
+# The no-reliance and merger clauses
+- Parol evidence rule bars prior terms that contradict an integrated writing, but evidence of fraud is admissible to avoid the contract.
+- A boilerplate no-reliance clause doesn't usually shield a party from its own fraud, especially about facts known only to it.
+# Duty to read
+- Andre signed the contract showing $19,500; but a signer may still avoid for fraud that induced the signature.
+# Unconscionability (secondary)
+- Hidden add-on, pressure tactics; substantive unfairness is moderate.
+# Remedies
+- Rescission: return the SUV, recover $19,500 (restitution), minus value of use.
+- Or affirm and sue for damages: benefit of the bargain ($18,000 represented value minus $12,000 actual = $6,000) plus the $1,500 package.
+- Election: not both rescission and benefit-of-the-bargain damages.
+! The dealer's statements about the accident and the lender requirement are fraudulent misrepresentations, and neither the merger clause nor the duty to read protects it. Andre may rescind and recover the price, or keep the SUV and recover about $7,500 ($6,000 in lost value plus the $1,500 package).
+===
+name: The Gym Membership
+time: 45 minutes
+areas: Illusory promises; Good faith; Interpretation; Unconscionability; Consumer contracts; Liquidated damages
+FitLife's online membership agreement, accepted by clicking "I agree," said: "FitLife may change the terms of this membership, including fees, at any time by posting new terms on its website. Member may cancel only in person at the home gym with 60 days' notice. Early termination fee: $400."
+
+Mia joined at $40 a month. Eight months later, FitLife posted new terms raising the fee to $75 and adding a $200 annual "facility fee," charging her card automatically. Mia moved across the country for a job and emailed a cancellation request. FitLife refused to accept emailed cancellations, continued charging her for three months, and charged the $400 fee.
+? Is Mia bound by the new terms and the cancellation provisions? What can she recover?
+---
+# Formation of an online contract
+- Clickwrap: clicking "I agree" after the terms were available is generally assent, even if Mia didn't read them.
+# Illusory promise
+- A promise that lets one party change all terms at will may be illusory; FitLife's promise to provide services is worth nothing if it can change everything.
+- Saving construction: changes must be prospective, with notice and in good faith; Mia keeps the right to cancel.
+# Good faith and notice of modifications
+- Posting on a website without notice to the member may not be enough to bind her to new terms.
+- Discretion to change fees must be exercised in good faith, consistent with reasonable expectations.
+# Cancellation terms
+- In-person cancellation only, with 60 days' notice, for someone who moved across the country.
+- Unconscionability: procedural (adhesion contract, no negotiation) and substantive (cancellation practically impossible).
+# Early termination fee
+- $400: is it a reasonable forecast of FitLife's loss from early termination? For a monthly membership at $40, it may be a penalty.
+# Remedies
+- Restitution of improperly charged fees (fee increase and facility fee if not binding, three months after cancellation, the $400 fee).
+- Damages for breach of the implied duty of good faith if applicable.
+! The original clickwrap terms likely bind Mia, but the unilateral change clause is enforceable only with notice and good faith, so the posted fee increase likely doesn't bind her. The in-person cancellation requirement and $400 fee are strong candidates for unconscionability and penalty arguments; Mia likely recovers the extra and post-cancellation charges.
+===
+name: The Medical Practice Sale
+time: 45 minutes
+areas: Mutual mistake; Misrepresentation; Express warranties; Conditions; Expectation damages; Restitution
+Dr. Ellis agreed to buy Dr. Moore's dental practice for $600,000. The signed contract said: "Seller represents that the practice has approximately 1,200 active patients and annual revenue of $750,000." The contract also said: "Buyer's obligation to close is conditioned on Buyer's receipt of a satisfactory audit of the practice's patient records."
+
+Ellis's auditor reviewed the records and reported they "appear consistent with the represented numbers." Ellis closed. Six months later, revenue was running at $480,000 a year. It turned out that 400 of the "active patients" had not visited in three years; Moore had counted them in good faith because his software flagged anyone with an appointment in the last five years.
+? Can Ellis get out of the deal or recover money? What arguments does each party have?
+---
+# Interpretation of the representation
+- "Approximately 1,200 active patients": what does "active" mean in the dental industry (trade usage)?
+- Moore's software definition vs. the ordinary industry meaning.
+# Misrepresentation
+- An innocent misrepresentation of a material fact can make the contract voidable if justifiably relied on.
+- Moore made it in good faith; that matters for fraud but not for material misrepresentation.
+- Justifiable reliance: Ellis's own audit cut against reliance? Or did the audit rely on Moore's data?
+# Mutual mistake
+- Both believed the patient base was 1,200 active patients; a basic assumption with a material effect (revenue down 36%).
+- Risk allocation: did the audit condition shift the risk to Ellis? A buyer who investigates and closes may bear the risk.
+# The audit condition
+- The condition was satisfied when Ellis closed after a satisfactory audit; that ended his right to refuse to close, but it doesn't waive claims based on the seller's representations.
+# Breach of the representation as a term
+- Representations in a contract can be enforced as express terms; if the count was materially wrong, Moore breached.
+- Damages: difference between the value of the practice as represented and as delivered.
+# Remedies
+- Rescission (if timely and practicable after six months of operation) with restitution on both sides.
+- Or damages: lost value; revenue numbers help estimate it.
+! Ellis has strong claims for material misrepresentation and breach of the contract's representation, even though Moore acted in good faith; the audit is Moore's best argument that Ellis took the risk. Damages for the difference in value are more practical than rescission six months after closing.
+===
+name: The Wedding Dress Shop
+time: 45 minutes
+areas: Anticipatory repudiation; Retraction; Mitigation; Expectation damages; Lost volume seller
+Bella ordered a custom wedding dress from Atelier Rose for $6,000, with $1,000 down and the balance due at final fitting. Atelier began cutting fabric. Two months before the wedding, Bella emailed: "Wedding's off. I don't want the dress. Please stop work." Atelier had spent $1,500 on materials and labor. It could have stopped, but finished the dress anyway, spending another $2,000, and demanded the $5,000 balance.
+
+A week later, Bella and her fiancé reconciled. She emailed: "Wedding's back on! Please continue with the dress." Atelier replied that it had already finished the dress but would deliver only on payment of $5,000 plus a $500 "rush fee." Bella refused and bought a dress from another shop for $4,500.
+? What are the parties' rights?
+---
+# Anticipatory repudiation
+- "I don't want the dress. Please stop work" is a clear, unequivocal refusal: repudiation.
+- Atelier could treat it as total breach and sue, or await performance.
+# Mitigation and continuing performance
+- After repudiation, the non-breaching party should stop performance when continuing would increase damages.
+- Custom goods: a seller may complete manufacture if it reasonably judges that completion will reduce loss (e.g., a dress it can resell); otherwise stop and resell for scrap.
+- Atelier's $2,000 to finish: recoverable only if completing was a reasonable commercial judgment.
+# Retraction
+- A repudiating party may retract unless the other party has materially changed position in reliance or indicated it treats the repudiation as final.
+- Atelier finishing the dress isn't a change of position that bars retraction; Bella's retraction was likely effective.
+- After retraction, the contract is reinstated; Atelier must deliver on payment of the $5,000 balance.
+# The rush fee
+- Demanding a $500 fee not in the contract as a condition of delivery is itself a repudiation by Atelier.
+# Bella's remedies
+- Cover: $4,500 is less than the $5,000 balance, so no cover damages; she can recover her $1,000 deposit minus any damage to Atelier from her original repudiation.
+# Atelier's remedies
+- If Bella's retraction was ineffective: damages = contract price minus resale value; custom dress has little resale value.
+! Bella repudiated but retracted before Atelier relied on the repudiation, so the contract was reinstated; Atelier's demand for a $500 rush fee was then its own repudiation. Bella can likely recover her $1,000 deposit, minus any costs her temporary repudiation caused.
+===
+name: The Brewery's Hops Contract
+time: 45 minutes
+areas: Requirements contracts; Good faith; Illusory promises; Consideration; UCC quantity terms
+Valley Hops agreed in a signed contract to sell Iron Gate Brewery "all the hops Brewery requires for its operations for three years" at $8 per pound. Iron Gate had used about 20,000 pounds a year.
+
+In year two, hop prices doubled because of a drought. Iron Gate, which was selling its own beer at a profit, ordered 80,000 pounds, intending to resell most of the excess to other breweries. Valley refused to ship more than 20,000 pounds. Iron Gate also stopped buying from Valley for two months, buying from a cheaper supplier when prices dipped, then returned to ordering from Valley.
+? What are the parties' rights?
+---
+# Is a requirements contract enforceable?
+- Illusory promise objection: Iron Gate could require nothing.
+- Answer: a requirements contract binds the buyer to buy its good-faith requirements from this seller exclusively, which is consideration.
+# Quantity limits under the Code
+- Requirements mean actual good-faith requirements; no quantity unreasonably disproportionate to any stated estimate or, absent one, to normal or comparable prior requirements may be demanded.
+- 80,000 pounds is four times normal, driven by a price spike, and meant for resale: not good-faith requirements for "its operations."
+# Iron Gate buying elsewhere
+- Exclusivity: buying from another supplier during the contract breaches the requirements contract.
+- Damages for Valley: lost profit on hops Iron Gate should have bought.
+# Valley's refusal
+- Valley must ship good-faith requirements; capping at exactly 20,000 is justified only if Iron Gate's real operational needs didn't increase.
+- If Iron Gate's own brewing needs grew, Valley must ship those.
+# Good faith
+- Both parties have a duty of good faith in performance: Iron Gate in setting requirements, Valley in filling them.
+! The requirements contract is enforceable, but Iron Gate's 80,000-pound order for resale isn't a good-faith requirement, so Valley may refuse the excess. Iron Gate breached the exclusivity of the contract by buying elsewhere for two months, giving Valley a claim for its lost profit on those sales.
+===
+name: The Charity Pledge
+time: 45 minutes
+areas: Consideration; Charitable subscriptions; Promissory estoppel; Conditional gifts; Statute of frauds
+At a fundraising gala, Harold signed a pledge card: "In consideration of the gifts of others, I promise to give Riverside Children's Hospital $500,000, payable over five years, for a new pediatric wing to be named the Harold Wing." The hospital publicly announced the pledge and began architectural plans, spending $80,000. It also used Harold's pledge in seeking other donors, who pledged $2 million more.
+
+Harold paid $100,000. After a dispute with the hospital's board over the wing's design, Harold wrote that he was revoking the pledge. The hospital sued for the remaining $400,000.
+? Is Harold's pledge enforceable?
+---
+# Consideration
+- A promise to make a gift isn't supported by consideration; "in consideration of the gifts of others" is a recital, and others' gifts weren't bargained for by Harold.
+- Naming the wing: could it be a bargained-for exchange (Harold sought the naming)? Or a condition of a gift?
+# Charitable subscriptions
+- A charitable subscription is binding without proof that the promise induced action or forbearance.
+- The hospital needn't prove reliance at all.
+# Promissory estoppel (if reliance is required)
+- The hospital spent $80,000 on plans and used the pledge to raise $2 million.
+- Reasonable reliance; injustice to the hospital and other donors.
+# The design dispute
+- Did Harold's pledge carry a condition about design? Nothing in the card; interpretation.
+- Did the hospital breach any agreed condition (naming)?
+# Statute of frauds
+- Payable over five years: a promise that can't be performed within a year (by its terms) may need a signed writing; the pledge card is signed.
+# Remedy
+- Full enforcement ($400,000) if the charitable subscription rule applies; or reliance ($80,000) if a court limits the remedy.
+! The pledge is likely enforceable as a charitable subscription, which doesn't require proof of reliance, and the hospital has strong reliance facts anyway. The naming of the wing also supports a bargain theory; Harold's design dispute isn't a recognized basis to revoke.
+===
+name: The Bakery's Late Oven
+time: 45 minutes
+areas: Expectation damages; Foreseeability; Certainty; Mitigation; Limitation of remedy; Attorney's fees; Emotional distress
+Carmen spent her savings opening a bakery, Dulce. Her only oven broke two weeks before the grand opening. She called OvenPro, a repair company, and explained: "My grand opening is Saturday. I've sold 300 tickets to a tasting event at $40 each and pre-sold 50 wedding cakes for that weekend. If the oven isn't fixed by Thursday, I lose all of it." OvenPro's technician said, "No problem, we'll have it running by Wednesday." The signed work order said: "Repair of convection oven, $1,200. OvenPro's liability for delay is limited to the cost of the repair. In any dispute, the losing party pays the winner's attorney's fees."
+
+OvenPro's part arrived Monday, but the technician was reassigned and the oven wasn't repaired until the following Tuesday. Carmen refunded the tickets ($12,000) and the cakes ($15,000). She could have rented a commercial oven for the weekend for $2,500 from a supplier across town but didn't, because she was too upset to think straight. Carmen had projected first-year profits of $90,000; Dulce has struggled since, and she says the failed opening cost her the year. She also says the stress made her physically ill for a week.
+? What damages can Carmen recover from OvenPro? Address each category of loss she claims.
+---
+# Breach and the governing law
+- A repair contract is mainly services (common law), though parts are included; predominant purpose.
+- OvenPro promised a Wednesday finish and was six days late; a breach.
+# The limitation of liability clause
+- Limits recovery for delay to $1,200.
+- Enforceable unless unconscionable: a short work order, a stressed small-business owner, but a commercial setting.
+- Interaction: the technician's specific oral promise vs. a printed limit; whether the limit fails its essential purpose.
+- If enforced, most of the analysis below is cut off; say so and argue in the alternative.
+# Foreseeability of consequential losses
+- Losses must arise naturally from the breach or be within the parties' contemplation at contracting.
+- Carmen told OvenPro specifically about the tickets, the cakes and the deadline: classic communicated special circumstances.
+- Ticket and cake refunds ($27,000) are foreseeable, minus costs Carmen saved by not baking (ingredients, labor).
+# Certainty of lost profits
+- $90,000 projected first-year profit for a new business is speculative; lost profits must be proved with reasonable certainty.
+- The opening losses are measurable; the year's profits are not, and other causes (market, location) may explain the struggles.
+# Mitigation
+- A $2,500 weekend oven rental was a reasonable step that would have avoided most of the $27,000 loss.
+- Being upset doesn't excuse failing to mitigate when a reasonable person would have rented.
+- Result: damages are likely capped near the $2,500 rental plus related costs (the avoidable loss isn't recoverable).
+# Emotional distress
+- Not recoverable for breach of an ordinary commercial contract; only where the contract or breach is of a kind that makes serious emotional disturbance a particularly likely result, or with bodily harm.
+- A bakery oven repair is commercial, so the claim is unlikely.
+# Attorney's fees
+- Each side normally pays its own; this contract shifts fees to the loser, so whoever prevails recovers fees.
+! If the limitation clause is enforced, Carmen recovers at most $1,200. If not, her foreseeable losses from the opening weekend were largely avoidable by renting an oven, so her damages are likely about the $2,500 rental plus incidental costs; the $90,000 profit claim fails for uncertainty and emotional distress isn't available. The prevailing party recovers attorney's fees under the clause.

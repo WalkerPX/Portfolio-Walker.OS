@@ -833,6 +833,8 @@
     els.doc.innerHTML = head + `<div class="d-body">${html}</div>` + blHtml;
     for (const a of els.doc.querySelectorAll('a.wl')) { const t = notesById.get(a.dataset.note); if (t) a.style.setProperty('--c', courseById.get(t.course).color); }
     if (els.doc.querySelector('.mcq')) quizRestore(id);
+    if (els.doc.querySelector('.eg')) egSetup(id);
+    if (els.doc.querySelector('.fc')) fcSetup(id);
     if (heading) {
       const h = els.doc.querySelector('#' + CSS.escape(heading));
       if (h) { h.scrollIntoView({ block: 'start' }); h.classList.add('flash'); }
@@ -908,7 +910,82 @@
     if (selected) { const st = quizLoad(selected); st[q.id] = +b.dataset.i; quizSave(selected, st); }
     quizScore();
   });
-  els.doc.addEventListener('mouseover', (e) => { const a = e.target.closest('a.wl'); linkHover = a ? a.dataset.note : null; });
+
+  // Essay question generator (.eg): "Generate" deals a prompt from a shuffled deck that doesn't repeat until every prompt
+  // has been seen (the seen list is kept in localStorage); "Previous" steps back through this visit's prompts.
+  const EKEY = (id) => 'wll-essay:' + id;
+  const egHist = new Map();     // note id -> { list: [prompt index...], at }
+  function egSeen(id) { try { return JSON.parse(localStorage.getItem(EKEY(id))) || []; } catch (_) { return []; } }
+  function egShow(eg, id) {
+    const h = egHist.get(id), n = +eg.dataset.total, cur = h && h.at >= 0 ? h.list[h.at] : -1;
+    eg.querySelectorAll('.eg-q').forEach((q) => { const on = +q.dataset.i === cur; q.hidden = !on; if (on) q.querySelector('.eg-key').open = false; });
+    eg.querySelector('.eg-empty').hidden = cur >= 0;
+    eg.querySelector('.eg-prev').disabled = !h || h.at <= 0;
+    eg.querySelector('.eg-gen').textContent = cur >= 0 ? 'Generate another' : 'Generate a question';
+    const seen = egSeen(id).length;
+    eg.querySelector('.eg-count').textContent = cur >= 0 ? `Prompt ${cur + 1} of ${n} · ${seen} of ${n} seen this round` : `${n} prompts in the deck`;
+  }
+  function egSetup(id) { const eg = els.doc.querySelector('.eg'); if (eg) egShow(eg, id); }
+  function egNext(eg, id) {
+    const n = +eg.dataset.total, h = egHist.get(id) || { list: [], at: -1 }, cur = h.at >= 0 ? h.list[h.at] : -1;
+    let seen = egSeen(id).filter((i) => i < n);
+    if (seen.length >= n) seen = [];
+    const pool = [...Array(n).keys()].filter((i) => !seen.includes(i) && i !== cur);
+    const pick = pool.length ? pool[Math.floor(Math.random() * pool.length)] : (cur + 1) % n;
+    seen.push(pick);
+    try { localStorage.setItem(EKEY(id), JSON.stringify(seen)); } catch (_) {}
+    h.list.push(pick); h.at = h.list.length - 1;
+    egHist.set(id, h);
+    egShow(eg, id);
+  }
+
+  // Essay flowchart (.fc): one card per box; the buttons on a card follow its arrows, Back retraces the path,
+  // and clicking a box in the chart jumps to it. The current box and the path so far light up in the chart.
+  const fcPath = new Map();     // note id -> [node ids walked]
+  function fcShow(fc, id) {
+    const path = fcPath.get(id) || [fc.dataset.start], cur = path[path.length - 1];
+    fc.querySelectorAll('.fc-card').forEach((c) => { c.hidden = c.dataset.node !== cur; });
+    fc.querySelectorAll('.fc-n').forEach((g) => {
+      g.classList.toggle('is-cur', g.dataset.node === cur);
+      g.classList.toggle('is-on', g.dataset.node !== cur && path.includes(g.dataset.node));
+    });
+    fc.querySelector('.fc-back').disabled = path.length <= 1;
+    fc.querySelector('.fc-step').textContent = `Step ${path.length} on your path`;
+  }
+  function fcSetup(id) { const fc = els.doc.querySelector('.fc'); if (fc) fcShow(fc, id); }
+  function fcGo(fc, id, to, { toCard = false } = {}) {
+    const path = fcPath.get(id) || [fc.dataset.start];
+    if (to === null) path.pop(); else if (to === '') path.splice(0, path.length, fc.dataset.start); else path.push(to);
+    if (!path.length) path.push(fc.dataset.start);
+    fcPath.set(id, path);
+    fcShow(fc, id);
+    const walk = fc.querySelector('.fc-walk');
+    if (toCard || walk.getBoundingClientRect().top < els.rScroll.getBoundingClientRect().top) walk.scrollIntoView({ behavior: REDUCED ? 'auto' : 'smooth', block: 'start' });
+  }
+
+  els.doc.addEventListener('click', (e) => {
+    if (!selected) return;
+    const eg = e.target.closest('.eg');
+    if (eg) {
+      if (e.target.closest('.eg-gen')) { egNext(eg, selected); eg.scrollIntoView({ behavior: REDUCED ? 'auto' : 'smooth', block: 'start' }); return; }
+      if (e.target.closest('.eg-prev')) { const h = egHist.get(selected); if (h && h.at > 0) { h.at--; egShow(eg, selected); } return; }
+    }
+    const fc = e.target.closest('.fc');
+    if (!fc) return;
+    const go = e.target.closest('.fc-go');
+    if (go) { fcGo(fc, selected, go.dataset.to); return; }
+    if (e.target.closest('.fc-back')) { fcGo(fc, selected, null); return; }
+    if (e.target.closest('.fc-restart')) { fcGo(fc, selected, ''); return; }
+    const box = e.target.closest('.fc-n');
+    if (box) fcGo(fc, selected, box.dataset.node, { toCard: true });
+  });
+  els.doc.addEventListener('keydown', (e) => {
+    const box = e.target.closest && e.target.closest('.fc-n');
+    if (!box || (e.key !== 'Enter' && e.key !== ' ')) return;
+    e.preventDefault();
+    fcGo(box.closest('.fc'), selected, box.dataset.node, { toCard: true });
+  });
+  els.doc.addEventListener('mouseover',(e) => { const a = e.target.closest('a.wl'); linkHover = a ? a.dataset.note : null; });
   els.doc.addEventListener('mouseleave', () => { linkHover = null; });
 
   // drag the reader window by its bar

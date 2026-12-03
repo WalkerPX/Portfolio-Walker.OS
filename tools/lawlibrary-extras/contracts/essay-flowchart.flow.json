@@ -1,0 +1,519 @@
+{
+  "title": "Essay Flowchart",
+  "intro": "One path through any Contracts essay, built on the course essay-writing guide. It starts where the guide says to start, with the call of the question, runs the doctrines in the order a dispute unfolds (which law, formation, enforceability, terms, performance and breach, remedies), and ends with the final check. Use it to practise until the order is automatic.",
+  "start": "call",
+  "phases": [
+    { "id": "read", "name": "1 · Read and plan" },
+    { "id": "law", "name": "2 · Which law governs" },
+    { "id": "form", "name": "3 · Formation" },
+    { "id": "enf", "name": "4 · Enforceability" },
+    { "id": "terms", "name": "5 · Terms" },
+    { "id": "perf", "name": "6 · Performance and breach" },
+    { "id": "rem", "name": "7 · Remedies" },
+    { "id": "write", "name": "8 · Write and check" }
+  ],
+  "nodes": [
+    {
+      "id": "call", "phase": "read", "type": "start",
+      "title": "Start: read the call of the question first",
+      "body": [
+        "Before the facts, read the question(s) at the very end. It tells you what you are writing.",
+        "- Who are you? A neutral analyst, a lawyer advising one party, a judge?",
+        "- What exactly is asked? Enforceability? Who prevails? What remedies? All of it?",
+        "- Is there more than one question? Each one needs its own answer.",
+        "Then read the facts knowing what to look for."
+      ],
+      "write": "Nothing yet. Underline the verbs in the call (assess, advise, explain who prevails) so your answer does what they ask.",
+      "next": "facts"
+    },
+    {
+      "id": "facts", "phase": "read", "type": "step",
+      "title": "Read the facts twice and mark them up",
+      "body": [
+        "First pass: get the story. Second pass: mark everything that has legal weight.",
+        "- The parties and what they are (merchants? a minor? someone vulnerable?)",
+        "- Dates and the order of events: offers, replies, deadlines, performance",
+        "- Every quoted word and every contract provision. The exact wording matters.",
+        "- Writings and signatures, and who signed what",
+        "- Every dollar figure: price, costs spent, costs saved, market value, lost profit",
+        "- Threats, pressure, lies, silence, or surprises after signing",
+        "Facts that seem odd or oddly specific are almost always there for a reason."
+      ],
+      "next": "limits"
+    },
+    {
+      "id": "limits", "phase": "read", "type": "decision",
+      "title": "Does the call tell you to assume or skip anything?",
+      "ask": "Does the question say to assume something (that a contract was formed) or not to address something (consideration, damages)?",
+      "body": [
+        "Practice essays often say things like \"assume a contract was formed, so do not address mutual assent and consideration.\" That instruction is part of the question."
+      ],
+      "branches": [ { "label": "Yes", "to": "limits-yes" }, { "label": "No", "to": "issues" } ]
+    },
+    {
+      "id": "limits-yes", "phase": "read", "type": "step", "side": true,
+      "title": "Cross those doctrines off and spend no time on them",
+      "body": [
+        "Writing about a doctrine you were told to skip earns nothing and costs time. Note the assumption in one line if it helps your reader, then move on.",
+        "Everything else in the chart still applies."
+      ],
+      "write": "Because the question asks us to assume a valid contract was formed, this answer addresses only Kendra's defenses to enforcement.",
+      "next": "issues"
+    },
+    {
+      "id": "issues", "phase": "read", "type": "step",
+      "title": "Build an issue list: run the whole checklist",
+      "body": [
+        "Go down the course in order and jot every issue a fact triggers. One or two words each is enough.",
+        "- Which law: goods or not?",
+        "- Formation: offer, acceptance, consideration; promissory estoppel; restitution",
+        "- Enforceability: statute of frauds; capacity, duress, undue influence, misrepresentation, unconscionability, mistake",
+        "- Terms: parol evidence, interpretation, implied good faith",
+        "- Performance: conditions, repudiation, material breach, excuse",
+        "- Remedies: expectation, reliance, restitution, specific performance, liquidated damages",
+        "Write the list for both sides. Each party's best argument is usually a separate issue."
+      ],
+      "next": "prioritize"
+    },
+    {
+      "id": "prioritize", "phase": "read", "type": "step",
+      "title": "Rank the issues and budget your time",
+      "body": [
+        "Not every issue deserves the same space. The guide says to give the most attention to the issues with the most impact on the parties' rights.",
+        "- Major issues decide who wins. They get full analysis with both sides.",
+        "- Minor issues get a few sentences: rule, key fact, conclusion.",
+        "- Non-issues (no facts support them) get skipped or one line at most.",
+        "Time: about 15 to 20 minutes of 100 reading and outlining (7 to 8 of 45 on a practice essay), the rest writing, and a few minutes at the end to review."
+      ],
+      "next": "bottomline"
+    },
+    {
+      "id": "bottomline", "phase": "read", "type": "step",
+      "title": "Open with a short bottom line",
+      "body": [
+        "Answer the question in two or three sentences before the analysis. The reader knows where you are going, and if time runs out the conclusion is already on the page.",
+        "Say how strong each conclusion is: likely, strong, possible but uncertain, unlikely."
+      ],
+      "write": "Bottom line: a contract for ten knives was formed, but the statute of frauds likely limits enforcement to the six already paid for and accepted, unless the June letter was signed.",
+      "next": "goods"
+    },
+    {
+      "id": "goods", "phase": "law", "type": "decision",
+      "title": "Is it a sale of goods?",
+      "ask": "Is the deal mainly a sale of movable things?",
+      "body": [
+        "Goods are things movable when identified to the contract. Services, land, employment, loans and construction are not goods.",
+        "- Mixed deals (goods plus services) go by the predominant purpose: what the parties mainly bargained for.",
+        "- The answer changes the rules for formation (battle of the forms, firm offers, open terms), the statute of frauds, performance (perfect tender, cure) and remedies (cover, resale, market price)."
+      ],
+      "branches": [ { "label": "Yes", "to": "ucc" }, { "label": "No", "to": "offer" } ]
+    },
+    {
+      "id": "ucc", "phase": "law", "type": "step", "side": true,
+      "title": "Use UCC Article 2, and common law where the Code is silent",
+      "body": [
+        "Flag the Code rules you will need later:",
+        "- Contract by conduct and open terms (2-204, 2-305): missing terms don't kill a deal if the parties meant to contract",
+        "- Battle of the forms (2-207): a definite acceptance with different or additional terms still forms a contract",
+        "- Firm offers by merchants (2-205): signed writing, irrevocable without consideration, up to three months",
+        "- Modifications need no consideration, only good faith (2-209)",
+        "- Statute of frauds for $500 or more (2-201) and its exceptions",
+        "- Merchant status: does anyone deal in goods of the kind?"
+      ],
+      "write": "The knives are goods, so Article 2 governs, with common law filling the gaps.",
+      "next": "offer"
+    },
+    {
+      "id": "offer", "phase": "form", "type": "decision",
+      "title": "Was there a definite offer?",
+      "ask": "Did someone objectively manifest a willingness to be bound, so that the other side's yes would close the deal?",
+      "body": [
+        "The test is objective: what a reasonable person in the other party's position would understand, not anyone's secret intent.",
+        "- Not offers: most ads and catalogs, price quotes, invitations to bid, jokes, statements of intent, preliminary negotiations",
+        "- \"I need to talk to my partner first\" or \"subject to a signed agreement\" reserves the final say",
+        "- Definiteness: are the essential terms (parties, subject, price, quantity) certain enough to tell whether there was a breach and to give a remedy?",
+        "- Agreements to agree and letters of intent: did they intend to be bound now, or only once a final document was signed?"
+      ],
+      "branches": [ { "label": "Yes", "to": "accept" }, { "label": "No", "to": "substitutes" } ]
+    },
+    {
+      "id": "accept", "phase": "form", "type": "decision",
+      "title": "Was it accepted while still open?",
+      "ask": "Did the offeree accept in a way the offer invited, before the offer ended?",
+      "body": [
+        "Did the offer end first?",
+        "- Rejection or counteroffer, lapse of time, revocation (direct, or indirect through reliable information), death or incapacity of the offeror",
+        "- Irrevocable offers: an option paid for, a merchant's firm offer, part performance of a unilateral offer, a subcontractor's bid the offeror should expect to be relied on",
+        "Was the acceptance effective?",
+        "- Common law: mirror image. A reply that changes terms is a counteroffer.",
+        "- Goods: a definite expression of acceptance works even with different or additional terms.",
+        "- Mode: bilateral (a promise) or unilateral (performance)? Mailbox rule: effective when sent.",
+        "- Silence is not acceptance unless a prior course of dealing or the offeree's own conduct makes it so."
+      ],
+      "branches": [ { "label": "Yes", "to": "consid" }, { "label": "No", "to": "substitutes" } ]
+    },
+    {
+      "id": "consid", "phase": "form", "type": "decision",
+      "title": "Is there consideration?",
+      "ask": "Was each promise given in exchange for something sought in return?",
+      "body": [
+        "Consideration is a bargained-for exchange: a promise or performance that was sought by the promisor and given in exchange.",
+        "- Courts don't weigh adequacy, but a sham or nominal recital may be no bargain.",
+        "- Past consideration: something already done wasn't given in exchange for the later promise.",
+        "- Preexisting duty: promising what you already owe is no consideration (unless the modification is fair after unforeseen difficulties; goods need only good faith).",
+        "- Illusory promises: a party free to do nothing gives nothing, but implied good faith or best efforts can supply the promise.",
+        "- Gift or bargain? A condition that just makes a gift possible is not a price."
+      ],
+      "branches": [ { "label": "Yes", "to": "sof" }, { "label": "No", "to": "substitutes" } ]
+    },
+    {
+      "id": "substitutes", "phase": "form", "type": "step",
+      "title": "No bargain? Check promissory estoppel and restitution",
+      "heading": "No bargain? Check promissory estoppel and restitution",
+      "body": [
+        "A failed contract is not the end of the analysis. Look for another way to recover.",
+        "- Promissory estoppel: a promise the promisor should reasonably expect to induce action, that does induce reasonable, definite reliance, where injustice can be avoided only by enforcement. The remedy may be limited as justice requires, often to reliance.",
+        "- Charitable subscriptions can bind without proof of reliance.",
+        "- Restitution (unjust enrichment): a benefit conferred, not officiously or as a gift, that it would be unjust to keep without paying. Measured by the benefit to the defendant.",
+        "- Promissory restitution: a promise made in recognition of a benefit already received is binding to the extent needed to prevent injustice.",
+        "If the call says to assume formation, skip this box."
+      ],
+      "write": "Even if the owner never made an offer, the organization may recover its deposit under promissory estoppel if the owner's \"go ahead and plan your season\" was a promise it should have expected the organization to rely on.",
+      "next": "sof"
+    },
+    {
+      "id": "sof", "phase": "enf", "type": "decision",
+      "title": "Is it within the statute of frauds?",
+      "ask": "Is this the kind of promise that has to be in writing?",
+      "body": [
+        "The usual categories:",
+        "- An interest in land (sales, most leases over a year, easements)",
+        "- A promise that by its terms cannot be performed within one year of making",
+        "- A sale of goods for $500 or more",
+        "- A promise to answer for another's debt (suretyship)",
+        "- A promise in consideration of marriage, and an executor's promise to pay estate debts personally",
+        "If it can possibly be performed within a year, it is outside the one-year provision."
+      ],
+      "branches": [ { "label": "Yes", "to": "sof-yes" }, { "label": "No", "to": "defense" } ]
+    },
+    {
+      "id": "sof-yes", "phase": "enf", "type": "step", "side": true,
+      "title": "Find a signed writing or an exception",
+      "body": [
+        "A sufficient writing: signed by the party to be charged, identifying the parties and subject, stating the essential terms. Several papers can be read together.",
+        "- Goods: a writing showing a contract, signed by the defendant, with a quantity term. Enforceable only up to the quantity shown.",
+        "- Merchant's confirmation: a merchant who gets a signed confirmation and doesn't object within ten days is bound too.",
+        "- Goods exceptions: specially manufactured goods, admission in court, goods paid for and accepted (only that part).",
+        "- Land: part performance, such as possession plus payment or improvements.",
+        "- Reliance may make the promise enforceable to prevent injustice.",
+        "No writing and no exception: the contract can't be enforced, but restitution for value conferred is still available."
+      ],
+      "next": "defense"
+    },
+    {
+      "id": "defense", "phase": "enf", "type": "decision",
+      "title": "Does a defense to enforcement fit the facts?",
+      "ask": "Do the facts support any defense to enforcement?",
+      "body": [
+        "Scan each defense against the facts you marked:",
+        "- Capacity: a minor (voidable until a reasonable time after 18; ratification), or mental incapacity (couldn't understand the deal, or couldn't act reasonably and the other side knew)",
+        "- Duress: an improper threat that left no reasonable alternative and induced assent",
+        "- Undue influence: a vulnerable party overpersuaded by someone dominant or trusted (timing, place, haste, no advisers, multiple persuaders)",
+        "- Misrepresentation: a fraudulent or material assertion of fact, justifiable reliance; nondisclosure where there is a duty to speak; opinion versus fact",
+        "- Unconscionability: procedural unfairness plus unfair terms, judged when the contract was made, on a sliding scale",
+        "- Mistake: a mutual mistake about a basic assumption with a material effect, where the party seeking relief didn't bear the risk; unilateral mistake needs more"
+      ],
+      "branches": [ { "label": "Yes", "to": "defense-yes" }, { "label": "No", "to": "per" } ]
+    },
+    {
+      "id": "defense-yes", "phase": "enf", "type": "step", "side": true,
+      "title": "Work each element, then say void or voidable",
+      "body": [
+        "Take each defense separately, element by element, with the facts that prove or undercut it and the other side's answer.",
+        "- Rank them: strong, possible, unlikely. Lead with the strongest.",
+        "- Most defenses make the contract voidable by the protected party, who can avoid it or affirm it.",
+        "- Avoidance usually means returning what each side received (restitution).",
+        "- Watch for ratification: keeping the benefits or waiting too long after the pressure ends."
+      ],
+      "write": "Kendra's strongest defense is duress. Sandra's threat to cancel the funeral the night before it was to happen was improper, and with guests arriving the next day Kendra had no reasonable alternative. Bob and Sandra will say Kendra had days to think it over, but she signed only after that threat.",
+      "next": "per"
+    },
+    {
+      "id": "per", "phase": "terms", "type": "decision",
+      "title": "Is there a final writing someone wants to add to or contradict?",
+      "ask": "Is one party relying on an earlier or side agreement that isn't in the signed writing?",
+      "body": [
+        "The parol evidence rule only matters when there is a written agreement and evidence of prior or contemporaneous terms outside it."
+      ],
+      "branches": [ { "label": "Yes", "to": "per-yes" }, { "label": "No", "to": "interp" } ]
+    },
+    {
+      "id": "per-yes", "phase": "terms", "type": "step", "side": true,
+      "title": "Apply the parol evidence rule",
+      "body": [
+        "- Is the writing integrated (a final expression)? Completely (the whole deal) or partially?",
+        "- A merger clause points to complete integration but isn't always the end of it.",
+        "- Contradicting terms are out if the writing is final on that point. Consistent additional terms come in only if the writing is partial, or if the term would naturally be made separately.",
+        "- Evidence always admissible: fraud, duress or mistake; a condition precedent to the whole agreement; meaning of ambiguous terms; later modifications."
+      ],
+      "next": "interp"
+    },
+    {
+      "id": "interp", "phase": "terms", "type": "step",
+      "title": "Pin down what the contract actually requires",
+      "body": [
+        "The guide says to establish what the contract required before deciding whether it was breached.",
+        "- Read the exact words, including limits and qualifiers (\"best efforts,\" \"satisfactory,\" \"time is of the essence\").",
+        "- If the meaning is disputed, give each party's reasonable reading.",
+        "- Context: course of performance, then course of dealing, then trade usage; the specific controls the general; read against the drafter.",
+        "- Gaps: reasonable time, reasonable price, and the implied duty of good faith and fair dealing (no exercising discretion to take away what the other side bargained for).",
+        "- Condition or promise? \"If,\" \"provided that,\" \"on condition that\" signal a condition."
+      ],
+      "next": "cond"
+    },
+    {
+      "id": "cond", "phase": "perf", "type": "decision",
+      "title": "Is a duty subject to an express condition?",
+      "ask": "Does someone's duty depend on an event happening first (approval, notice, financing, a certificate)?",
+      "body": [
+        "An express condition is an event that must occur before a duty is due. If it fails and isn't excused, there is no duty, so not performing is not a breach."
+      ],
+      "branches": [ { "label": "Yes", "to": "cond-yes" }, { "label": "No", "to": "repud" } ]
+    },
+    {
+      "id": "cond-yes", "phase": "perf", "type": "step", "side": true,
+      "title": "Strict compliance, unless the condition is excused",
+      "body": [
+        "Express conditions need strict compliance. Then look for an excuse:",
+        "- Waiver or estoppel: the protected party gave it up by words or conduct",
+        "- Prevention: the party it protects hindered it, a breach of good faith",
+        "- Disproportionate forfeiture: excuse a minor condition when enforcing it would forfeit far more than it protects",
+        "- Satisfaction clauses: honest satisfaction for taste, reasonable person for commercial quality"
+      ],
+      "next": "repud"
+    },
+    {
+      "id": "repud", "phase": "perf", "type": "decision",
+      "title": "Did someone repudiate or raise doubts before performance was due?",
+      "ask": "Before the time for performance, did a party clearly say or do something showing it won't perform?",
+      "body": [
+        "Look at statements and conduct before the due date. Vague doubts or requests to renegotiate are not enough on their own."
+      ],
+      "branches": [ { "label": "Yes", "to": "repud-yes" }, { "label": "No", "to": "breach" } ]
+    },
+    {
+      "id": "repud-yes", "phase": "perf", "type": "step", "side": true,
+      "title": "Repudiation, retraction, or a demand for assurance",
+      "body": [
+        "- Repudiation must be clear and unequivocal, by words or a voluntary act that makes performance impossible.",
+        "- The other party may treat it as a total breach and sue now, suspend its own performance, or wait a reasonable time.",
+        "- Retraction is possible until the other side relies on the repudiation or says it treats it as final.",
+        "- Reasonable grounds for insecurity: demand adequate assurance in writing (goods) and suspend. No adequate assurance within a reasonable time (30 days at most for goods) is a repudiation."
+      ],
+      "next": "breach"
+    },
+    {
+      "id": "breach", "phase": "perf", "type": "decision",
+      "title": "Did a party fail to perform what was required?",
+      "ask": "Compare what the contract required with what each party actually did. Did someone fall short?",
+      "body": [
+        "Check both parties. The one who sued is often in breach too, and the order of performance matters: whose performance was due first?"
+      ],
+      "branches": [ { "label": "Yes", "to": "material" }, { "label": "No breach", "to": "write" } ]
+    },
+    {
+      "id": "material", "phase": "perf", "type": "decision",
+      "title": "Is the breach material?",
+      "ask": "Did the breach deprive the other side of a substantial part of what it bargained for?",
+      "body": [
+        "Weigh the factors with the facts:",
+        "- How much of the expected benefit was lost?",
+        "- Can damages make up for it?",
+        "- How much would the breaching party forfeit?",
+        "- How likely is cure?",
+        "- Did the breaching party act in good faith?",
+        "If not material (substantial performance), the other side must still perform and gets damages only. Terminating anyway is itself a breach.",
+        "Goods: a buyer may reject any non-conforming tender, subject to the seller's right to cure. Installment contracts need substantial impairment."
+      ],
+      "branches": [ { "label": "Yes", "to": "material-yes" }, { "label": "No", "to": "excuse" } ]
+    },
+    {
+      "id": "material-yes", "phase": "perf", "type": "step", "side": true,
+      "title": "Suspend, then terminate if it isn't cured",
+      "body": [
+        "A material breach lets the injured party suspend its own performance. If the breach isn't cured in time, it becomes total and the injured party can terminate and recover damages for the whole contract.",
+        "Being in breach is not the same as justifying termination. Say which one the facts show."
+      ],
+      "next": "excuse"
+    },
+    {
+      "id": "excuse", "phase": "perf", "type": "decision",
+      "title": "Is the failure to perform excused?",
+      "ask": "Did an event after contracting make performance impracticable or its purpose pointless?",
+      "body": [
+        "- Impracticability or impossibility: an event whose non-occurrence was a basic assumption, not the party's fault, making performance extremely and unreasonably difficult or impossible, where the party didn't assume the risk",
+        "- Frustration of purpose: the principal purpose, known to both sides, substantially frustrated by such an event",
+        "- Increased cost alone is rarely enough. Read any force majeure clause first.",
+        "- Mistake is about facts at the time of contracting; these doctrines are about events afterwards."
+      ],
+      "branches": [ { "label": "Yes", "to": "excuse-yes" }, { "label": "No", "to": "expect" } ]
+    },
+    {
+      "id": "excuse-yes", "phase": "perf", "type": "step", "side": true,
+      "title": "Duties discharged; restitution for part performance",
+      "body": [
+        "Both sides' remaining duties end. Neither recovers expectation damages, but a party who partly performed can recover restitution (and sometimes reliance) for what it provided."
+      ],
+      "next": "expect"
+    },
+    {
+      "id": "expect", "phase": "rem", "type": "step",
+      "title": "Compute expectation damages with the numbers",
+      "body": [
+        "Expectation puts the injured party where performance would have put it.",
+        "- Formula: loss in value + other loss (incidental and consequential) − cost avoided − loss avoided",
+        "- Goods, buyer: cover price or market price minus contract price. Seller: resale or market price, or lost profit for a lost-volume seller.",
+        "- Construction: cost to complete or repair, unless that is clearly disproportionate to the gain in value (then diminution in value).",
+        "- Use every dollar figure in the facts and show the arithmetic."
+      ],
+      "write": "The chef's expectation is the cost of buying four comparable knives elsewhere minus the $400 he would have paid, plus any incidental costs of finding them.",
+      "next": "dlimits"
+    },
+    {
+      "id": "dlimits", "phase": "rem", "type": "step",
+      "title": "Apply the limits: foreseeability, certainty, mitigation",
+      "body": [
+        "- Foreseeability: consequential losses only if they arise naturally from the breach or were in the parties' contemplation, from what the breaching party knew, when the contract was made",
+        "- Certainty: lost profits must be proved with reasonable certainty (harder for a new business)",
+        "- Mitigation: no recovery for losses the injured party could have avoided without undue risk or expense; an employee need only take substantially similar work",
+        "- No punitive damages for breach. Emotional distress only where serious distress was a particularly likely result (or bodily harm).",
+        "- Attorney's fees only by contract or statute"
+      ],
+      "next": "alt"
+    },
+    {
+      "id": "alt", "phase": "rem", "type": "decision",
+      "title": "Is expectation unprovable, or is there no enforceable contract?",
+      "ask": "Are expectation damages too speculative, or is the claimant suing without an enforceable contract?",
+      "body": [
+        "Reliance and restitution are the fallback measures, and the usual ones for promissory estoppel and failed or unenforceable contracts."
+      ],
+      "branches": [ { "label": "Yes", "to": "alt-yes" }, { "label": "No", "to": "equity" } ]
+    },
+    {
+      "id": "alt-yes", "phase": "rem", "type": "step", "side": true,
+      "title": "Use reliance or restitution instead",
+      "body": [
+        "- Reliance: out-of-pocket costs spent in preparation or performance. The breaching party can deduct any loss the injured party would have suffered had the contract been performed.",
+        "- Restitution: the value of the benefit conferred on the other party, measured by its reasonable value or the increase in the defendant's wealth.",
+        "- A breaching party may recover restitution for benefits conferred beyond the damages it caused."
+      ],
+      "next": "equity"
+    },
+    {
+      "id": "equity", "phase": "rem", "type": "decision",
+      "title": "Would money be inadequate?",
+      "ask": "Is the subject unique (land, a rare item) or are damages too hard to measure?",
+      "body": [
+        "Specific performance and injunctions are the exception, not the rule."
+      ],
+      "branches": [ { "label": "Yes", "to": "equity-yes" }, { "label": "No", "to": "clause" } ]
+    },
+    {
+      "id": "equity-yes", "phase": "rem", "type": "step", "side": true,
+      "title": "Argue specific performance or an injunction",
+      "body": [
+        "- Damages inadequate: land, unique goods, no substitute available",
+        "- Terms definite enough to order, and performance feasible to supervise",
+        "- No specific performance of personal services, but an injunction against working for a competitor may be possible",
+        "- Equitable defenses: unfairness, hardship, unclean hands"
+      ],
+      "next": "clause"
+    },
+    {
+      "id": "clause", "phase": "rem", "type": "decision",
+      "title": "Does the contract set or limit damages?",
+      "ask": "Is there a liquidated damages, limitation of remedy, or attorney's fees clause?",
+      "body": [
+        "Clauses about remedies are terms like any other: read them carefully and test them."
+      ],
+      "branches": [ { "label": "Yes", "to": "clause-yes" }, { "label": "No", "to": "tally" } ]
+    },
+    {
+      "id": "clause-yes", "phase": "rem", "type": "step", "side": true,
+      "title": "Liquidated damages or a penalty? Other remedy clauses",
+      "body": [
+        "- A liquidated damages clause is enforceable if the amount is reasonable in light of the anticipated or actual loss and the difficulty of proving it. One meant to punish or deter is an unenforceable penalty.",
+        "- Compare the sum to the likely harm; a fixed amount for any breach, large or small, looks like a penalty.",
+        "- An attorney's fees clause overrides the usual rule that each side pays its own."
+      ],
+      "next": "tally"
+    },
+    {
+      "id": "tally", "phase": "rem", "type": "step",
+      "title": "Net it out: one recovery per loss, both sides' claims",
+      "body": [
+        "- Subtract payments already made and costs the injured party saved.",
+        "- Don't award expectation and reliance (or restitution) for the same loss.",
+        "- Look at the other side's claims too: unpaid contract price, restitution for part performance, damages for wrongful termination.",
+        "- State a final figure or range when the facts allow."
+      ],
+      "next": "write"
+    },
+    {
+      "id": "write", "phase": "write", "type": "step",
+      "title": "Write each issue: rule, facts, both sides, conclusion",
+      "body": [
+        "IRAC for every significant issue, under its own heading.",
+        "- Issue: name it in a heading or first sentence.",
+        "- Rule: state it accurately and completely. Case names aren't required.",
+        "- Application: tie specific facts to each element. Facts for one side, then the other side's answer.",
+        "- Conclusion: which argument is stronger and why, and what it means for the parties.",
+        "Reciting elements without facts is the most common way to lose points."
+      ],
+      "write": "Too conclusory: \"The breach was material, so the owner could terminate.\" Better: \"The owner will argue the breach was material because the crew missed the agreed finish date by three weeks and the owner lost its spring opening. The builder will answer that 95% of the work is done, the remaining items are cosmetic, and the delay can be compensated in money. Because the owner got nearly all it bargained for, the breach is likely not material, and terminating was itself a breach.\"",
+      "next": "ripple"
+    },
+    {
+      "id": "ripple", "phase": "write", "type": "decision",
+      "title": "Does one conclusion change another issue?",
+      "ask": "If a court decided an issue the other way, would the rest of your analysis change?",
+      "body": [
+        "Doctrines connect. No contract means remedies shift to reliance or restitution. A failed condition means no breach. An immaterial breach means termination was wrongful."
+      ],
+      "branches": [ { "label": "Yes", "to": "ripple-yes" }, { "label": "No", "to": "more" } ]
+    },
+    {
+      "id": "ripple-yes", "phase": "write", "type": "step", "side": true,
+      "title": "Argue in the alternative",
+      "body": [
+        "Don't stop at your conclusion. Tell the reader what happens if the court disagrees, briefly."
+      ],
+      "write": "If a court instead finds the June letter was unsigned, the chef can enforce only the six knives already paid for and accepted, and his claim to the remaining four fails.",
+      "next": "more"
+    },
+    {
+      "id": "more", "phase": "write", "type": "decision",
+      "title": "Another issue left on your list?",
+      "ask": "Is there another issue on your list you haven't written up yet?",
+      "body": [
+        "Go back to the list from the start. Cross off each issue as you write it; anything left gets at least a sentence before time runs out."
+      ],
+      "branches": [ { "label": "Yes", "to": "write" }, { "label": "No", "to": "final" } ]
+    },
+    {
+      "id": "final", "phase": "write", "type": "end",
+      "title": "Final check, then stop",
+      "body": [
+        "The guide's last questions before you submit:",
+        "- Did I answer the question asked?",
+        "- Did I address every significant issue?",
+        "- Are my rules accurate?",
+        "- Did I apply them to the specific facts?",
+        "- Did I give meaningful arguments for both parties?",
+        "- Did I reach a conclusion on each issue and explain the consequences?",
+        "- Did I address remedies and avoid duplicate recovery?"
+      ]
+    }
+  ]
+}

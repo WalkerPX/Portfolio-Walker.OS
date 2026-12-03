@@ -232,3 +232,99 @@ body.standalone #rClose { display: none; }
   .doc .mcq-why { margin-left: 0; }
   .doc .mcq-bar { font-size: 11px; }
 }
+
+/* essay question generator (tools/lawlibrary-extras, .essays): Generate deals a prompt, the answer key opens below it */
+.doc .eg { margin: 1.4em 0; scroll-margin-top: 12px; }
+.doc .eg-bar { position: sticky; top: 0; z-index: 2; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel-solid); }
+.doc .eg-gen { font: 500 13px var(--sans); color: #071019; background: var(--accent); border: 0; border-radius: 7px; padding: 8px 16px; cursor: pointer; transition: filter 0.15s; }
+.doc .eg-gen:hover { filter: brightness(1.12); }
+.doc .eg-prev, .doc .fc-back, .doc .fc-restart { font: 11px var(--mono); color: var(--ink-2); background: none; border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; cursor: pointer; }
+.doc .eg-prev:hover:not(:disabled), .doc .fc-back:hover:not(:disabled), .doc .fc-restart:hover { color: var(--ink); border-color: rgba(233, 230, 223, 0.3); }
+.doc .eg-prev:disabled, .doc .fc-back:disabled { opacity: 0.4; cursor: default; }
+.doc .eg-gen:focus-visible, .doc .eg-prev:focus-visible, .doc .fc-go:focus-visible, .doc .fc-back:focus-visible, .doc .fc-restart:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.doc .eg-count { margin-left: auto; font: 11px var(--mono); color: var(--ink-3); }
+.doc .eg-empty { margin: 1em 0; padding: 28px 18px; text-align: center; border: 1px dashed var(--line); border-radius: 10px; color: var(--ink-2); }
+.doc .eg-empty p { margin: 0.2em 0; }
+.doc .eg-empty .eg-sub { font-size: 13px; color: var(--ink-3); max-width: 520px; margin: 0.6em auto 0; }
+.doc .eg-empty[hidden], .doc .eg-q[hidden] { display: none; }
+.doc .eg-q { margin: 1.2em 0 0; animation: egIn 0.35s ease-out; }
+@keyframes egIn { from { opacity: 0; transform: translateY(6px); } }
+.doc .eg-h { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px; padding-bottom: 0.4em; border-bottom: 1px solid var(--line); }
+.doc .eg-name { font: 500 20px/1.3 var(--serif); color: var(--ink); }
+.doc .eg-time { font: 11px var(--mono); color: var(--ink-3); font-style: italic; }
+.doc .eg-facts blockquote { margin: 0.9em 0; padding: 8px 14px; border-left: 2px solid var(--accent); background: rgba(233, 230, 223, 0.04); font-family: var(--serif); font-size: 15px; }
+.doc .eg-call { margin: 1.1em 0; padding: 10px 14px; border-radius: 8px; background: rgba(233, 230, 223, 0.05); border: 1px solid var(--line); }
+.doc .eg-call p { margin: 0.25em 0; font-weight: 600; font-style: italic; color: var(--ink); }
+.doc .eg-key { margin: 1em 0 0.4em; border: 1px solid rgba(var(--ok), 0.45); border-radius: 10px; background: rgba(var(--ok), 0.05); }
+.doc .eg-key > summary { display: flex; align-items: center; gap: 10px; padding: 10px 14px; cursor: pointer; list-style: none; font: 500 14px var(--sans); color: var(--ink); }
+.doc .eg-key > summary::-webkit-details-marker { display: none; }
+.doc .eg-key > summary::before { content: "\25B8"; color: rgb(var(--ok)); transition: transform 0.15s; }
+.doc .eg-key[open] > summary::before { transform: rotate(90deg); }
+.doc .eg-key > summary .eg-n { margin-left: auto; font: 11px var(--mono); color: var(--ink-3); }
+.doc .eg-key > :not(summary) { margin-left: 14px; margin-right: 14px; }
+.doc .eg-areas { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 0.6em; }
+.doc .eg-issues { padding-left: 1.4em; margin: 0.4em 14px 0.8em; }
+.doc .eg-issues > li { margin: 0 0 0.8em; }
+.doc .eg-issues > li::marker { color: rgb(var(--ok)); font: 500 13px var(--mono); }
+.doc .eg-it { font-weight: 600; color: var(--ink); }
+.doc .eg-issues ul, .doc .eg-always ul { margin: 0.25em 0 0; padding-left: 1.1em; font-size: 14px; color: #d3d0c8; }
+.doc .eg-issues ul li, .doc .eg-always ul li { margin: 0.2em 0; }
+.doc .eg-bottom { margin-bottom: 0.8em; padding: 9px 12px; border-radius: 8px; background: rgba(var(--ok), 0.1); font-size: 14px; }
+.doc .eg-bottom strong { color: rgb(var(--ok)); }
+.doc .eg-always { margin-bottom: 14px; padding-top: 0.6em; border-top: 1px solid var(--line); font-size: 14px; }
+.doc .eg-always .eg-it { font: 500 10px var(--mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-3); }
+
+/* essay flowchart (tools/lawlibrary-extras, .flow.json): a step-by-step walk plus the whole chart as an SVG */
+.doc .fc-walk { margin: 1.2em 0 0.5em; scroll-margin-top: 12px; }
+.doc .fc-bar { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 8px; font: 11px var(--mono); color: var(--ink-3); }
+.doc .fc-btns { display: flex; gap: 6px; }
+.doc .fc-card { padding: 14px 18px 16px; border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 10px; background: rgba(233, 230, 223, 0.035); animation: egIn 0.3s ease-out; }
+.doc .fc-card[hidden] { display: none; }
+.doc .fc-card.fc-c-decision { border-left-color: var(--gold); }
+.doc .fc-card.fc-c-start, .doc .fc-card.fc-c-end { border-left-color: rgb(var(--ok)); }
+.doc .fc-k { font: 500 10px var(--mono); letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-3); }
+.doc .fc-card h3 { margin: 0.25em 0 0.5em; font: 500 20px/1.3 var(--serif); color: var(--ink); }
+.doc .fc-card ul { padding-left: 1.2em; }
+.doc .fc-card li { margin: 0.25em 0; }
+.doc .fc-write { margin: 0.9em 0; padding: 8px 12px; border-radius: 8px; background: rgba(var(--ok), 0.07); border-left: 2px solid rgba(var(--ok), 0.7); font-size: 14px; }
+.doc .fc-write p { margin: 0.2em 0 0; font-family: var(--serif); font-style: italic; color: #dcd9d1; }
+.doc .fc-wt { font: 500 10px var(--mono); letter-spacing: 0.14em; text-transform: uppercase; color: rgb(var(--ok)); }
+.doc .fc-ask { margin-top: 1em; padding-top: 0.8em; border-top: 1px solid var(--line); }
+.doc .fc-ask > p { margin: 0 0 0.6em; font-weight: 600; color: var(--ink); }
+.doc .fc-gos { display: flex; flex-wrap: wrap; gap: 8px; }
+.doc .fc-go { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; min-width: 150px; max-width: 100%; text-align: left; font: 500 13.5px var(--sans); color: var(--ink); background: rgba(232, 180, 90, 0.1); border: 1px solid rgba(232, 180, 90, 0.55); border-radius: 8px; padding: 8px 12px; cursor: pointer; transition: background 0.15s; }
+.doc .fc-go:hover { background: rgba(232, 180, 90, 0.2); }
+.doc .fc-go.fc-go-next { background: rgba(var(--ok), 0.1); border-color: rgba(var(--ok), 0.55); }
+.doc .fc-go.fc-go-next:hover { background: rgba(var(--ok), 0.2); }
+.doc .fc-to { font: 400 11px var(--mono); color: var(--ink-3); }
+.doc .fc-to::before { content: "\2192  "; }
+.doc .fc-legend { font: 11px var(--mono); color: var(--ink-3); }
+.doc .fc-key { display: inline-block; width: 11px; height: 11px; margin: 0 4px -1px 10px; border: 1.5px solid var(--ink-2); border-radius: 2px; }
+.doc .fc-key:first-child { margin-left: 0; }
+.doc .fc-key-d { transform: rotate(45deg) scale(0.85); border-color: var(--gold); }
+.doc .fc-key-o { border-style: dashed; }
+.doc .fc-map { overflow-x: auto; margin: 0.6em 0 1em; padding: 8px 0; border: 1px solid var(--line); border-radius: 10px; background: rgba(0, 0, 0, 0.25); }
+.doc .fc-svg { display: block; width: 100%; min-width: 560px; height: auto; margin: 0 auto; font: 12px var(--sans); }
+.doc .fc-e { fill: none; stroke: rgba(233, 230, 223, 0.38); stroke-width: 1.3; marker-end: url(#fc-arrow); }
+.doc .fc-j { stroke-dasharray: 4 3; }
+.doc .fc-svg marker path { fill: rgba(233, 230, 223, 0.55); }
+.doc .fc-el { fill: var(--gold); font: 500 10.5px var(--mono); }
+.doc .fc-ph { fill: var(--ink-3); font: 500 9.5px var(--mono); letter-spacing: 0.18em; }
+.doc .fc-phl { stroke: rgba(233, 230, 223, 0.1); }
+.doc .fc-n { cursor: pointer; outline: none; }
+.doc .fc-n rect, .doc .fc-n polygon { fill: #101217; stroke: rgba(233, 230, 223, 0.35); stroke-width: 1.2; transition: fill 0.15s, stroke 0.15s; }
+.doc .fc-n text { fill: #dedbd3; pointer-events: none; }
+.doc .fc-decision polygon { stroke: rgba(232, 180, 90, 0.75); }
+.doc .fc-start rect, .doc .fc-end rect { stroke: rgba(var(--ok), 0.75); }
+.doc .fc-side rect { stroke-dasharray: 4 3; }
+.doc .fc-n:hover rect, .doc .fc-n:hover polygon, .doc .fc-n:focus-visible rect, .doc .fc-n:focus-visible polygon { fill: #1a1d24; stroke: var(--ink); }
+.doc .fc-n.is-on rect, .doc .fc-n.is-on polygon { fill: rgba(156, 200, 240, 0.1); stroke: var(--accent); }
+.doc .fc-n.is-cur rect, .doc .fc-n.is-cur polygon { fill: var(--accent); stroke: var(--accent); stroke-width: 2; }
+.doc .fc-n.is-cur text { fill: #071019; font-weight: 600; }
+@media (max-width: 760px) {
+  .doc .eg-count { margin-left: 0; width: 100%; }
+  .doc .fc-go { min-width: 0; flex: 1 1 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .doc .eg-q, .doc .fc-card { animation: none; }
+}
