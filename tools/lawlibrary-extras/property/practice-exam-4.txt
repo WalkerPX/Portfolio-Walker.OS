@@ -1,0 +1,553 @@
+title: Practice Exam 4
+intro: A full-course set built like Practice Exam 2, but every question turns on applying a rule to new facts. No question asks you to name a case or pick between older and newer approaches; the explanations give the rule and how the facts fit it. Indiana rules apply where the question says so.
+description: Practice Exam 4 for Property: 50 rule-application questions across all six units, with no case names; every explanation states the rule and applies it.
+===
+topic: Capture
+A commercial fisher set a large net that fully enclosed a school of fish in open water and was drawing it closed when a rival boat cut a gap in the net and scooped up the fish. Who has the better claim to the fish?
+A) The rival, because the fish were still swimming freely in open water.
+= Incorrect. Fish enclosed in a net from which they can't escape are no longer at liberty.
+B*) The fisher, because the enclosing net put the fish under certain control.
+= Correct. Possession of wild animals requires depriving them of natural liberty and bringing them within certain control. A net that fully encloses the fish does that, so the fisher had possession before the rival interfered.
+C) The rival, because the fisher hadn't yet brought the fish aboard.
+= Incorrect. Physical seizure isn't required once the animals are under certain control.
+D) Neither, because fish in open water belong to the state.
+= Incorrect. Wild fish can be captured and owned by whoever first takes possession.
+===
+topic: Lost property
+A diner found a wallet on the floor under a restaurant table, apparently dropped by a prior customer. The diner gave it to the manager, who now refuses to return it. As between the diner and the restaurant, who is entitled to it?
+A) The restaurant, because property found on business premises belongs to the business.
+= Incorrect. That's the rule for mislaid property, not lost property.
+B) The restaurant, because the diner voluntarily handed it over.
+= Incorrect. Handing it to the manager for safekeeping didn't give up the finder's claim.
+C*) The diner, because the wallet was lost rather than mislaid.
+= Correct. A wallet dropped on the floor was accidentally parted with, so it is lost, not mislaid. The finder of lost property in a public place prevails over the owner of the premises.
+D) Neither, because unclaimed wallets must be given to the police.
+= Incorrect. Some statutes require reporting, but between these two parties the finder wins.
+===
+topic: Abandoned property
+A homeowner put an old armchair on the curb with a sign reading "FREE." A neighbor took it home and found $2,000 sewn into the cushion. The original owner didn't know the money was there and now demands it. Who is likely entitled to the money?
+A*) The original owner, because she didn't intend to abandon money she didn't know about.
+= Correct. Abandonment requires intent to give up ownership. The owner meant to abandon the chair, but she had no intent to abandon cash she didn't know was inside, so the money is treated as lost or mislaid rather than abandoned.
+B) The neighbor, because everything inside abandoned property is abandoned too.
+= Incorrect. Abandonment depends on intent, which didn't extend to the unknown cash.
+C) The neighbor, because the "FREE" sign transferred all rights in the chair and its contents.
+= Incorrect. The sign showed intent only as to the chair.
+D) The city, because abandoned items left on public property belong to the city.
+= Incorrect. There's no such rule; the competing claims are the owner's and the finder's.
+===
+topic: Adverse possession: exclusivity
+Pam fenced part of Owner's field and used it as a garden for fifteen years. Throughout that time, Owner also regularly walked through the gate to cut hay in the same area, and Pam never objected. The period is ten years. Which element is Pam most likely missing?
+A) Actual possession.
+= Incorrect. Fencing and gardening are actual possession.
+B) Open and notorious use.
+= Incorrect. A fence and garden are plainly visible.
+C) Continuous possession.
+= Incorrect. Pam used the land every season for fifteen years.
+D*) Exclusive possession.
+= Correct. Exclusive possession means the claimant possesses the land as an owner would, excluding the true owner. If the true owner shares in the use, the claimant's possession isn't exclusive.
+===
+topic: Adverse possession: open and notorious
+Leo built a shed and a driveway that extended four feet onto his neighbor's lot and used them openly for twelve years. The neighbor never looked closely and didn't realize where the line was. The period is ten years. Is Leo's possession open and notorious?
+A) No, because the neighbor never actually knew of the encroachment.
+= Incorrect. Actual knowledge isn't required.
+B) No, because a boundary encroachment can never be open and notorious.
+= Incorrect. Visible structures on the land can give notice.
+C*) Yes, because a shed and driveway are visible acts a reasonable owner would notice.
+= Correct. Open and notorious use is judged by what a reasonably attentive owner would discover. Permanent, visible improvements like a shed and a driveway put the owner on notice, whether or not she actually noticed.
+D) Yes, because any possession lasting more than ten years is open and notorious.
+= Incorrect. Length of time doesn't make hidden use open.
+===
+topic: Adverse possession: tenant turned claimant
+Ted rented a cabin from Owner on a lease that ended in 2010. Ted stayed, stopped paying rent, and wrote to Owner, "I own this cabin now and won't pay you anything." Owner did nothing. The period is ten years. When could Ted's adverse possession period have begun?
+A) In 2010, when the lease ended.
+= Incorrect. Holding over doesn't by itself make the possession hostile.
+B*) When Ted clearly repudiated Owner's title and Owner learned of it.
+= Correct. A tenant's possession is permissive. It becomes hostile only when the tenant clearly repudiates the landlord's title and the landlord has notice of the repudiation, as Ted's letter gave.
+C) Never, because a former tenant can't adversely possess the landlord's land.
+= Incorrect. A tenant can, after a clear repudiation brought to the owner's attention.
+D) When Ted first moved in under the lease.
+= Incorrect. Possession under a lease is permissive.
+===
+topic: Gifts: intangibles
+Father endorsed his stock certificate to his daughter, handed it to her and said, "These shares are yours now." He died before the company recorded the transfer on its books. Is the gift complete?
+A*) Yes, because he showed present intent and made delivery.
+= Correct. A gift of shares can be delivered by handing over an endorsed certificate. Present intent ("yours now") plus that delivery completes the gift; recording the transfer on the company's books isn't a requirement of the gift.
+B) No, because the company hadn't recorded the transfer.
+= Incorrect. The company's records concern its dealings with shareholders, not the validity of the gift.
+C) No, because intangible property can't be delivered.
+= Incorrect. Intangibles are delivered by handing over the document that represents them.
+D) Yes, but only if the daughter paid something for the shares.
+= Incorrect. A gift doesn't require payment.
+===
+topic: Gifts: acceptance
+A grandmother mailed her six-year-old grandson a valuable gold coin with a card saying "This is yours, keep it forever." The boy's parents put it in a drawer and never mentioned it to him. Is the gift complete?
+A) No, because a child can't legally accept a gift.
+= Incorrect. Children can receive gifts.
+B) No, because the boy never personally acknowledged it.
+= Incorrect. Acceptance of a valuable gift is presumed.
+C) Yes, but only once the boy turns eighteen.
+= Incorrect. The gift is complete now; age doesn't delay it.
+D*) Yes; acceptance of a valuable gift is presumed.
+= Correct. Acceptance is presumed when a gift is of value to the donee. Present intent and delivery by mail completed the gift.
+===
+topic: Vested remainders
+O conveys "to A for life, then to B." B dies before A, without a will, leaving one heir, H. Then A dies. Who owns the land?
+A) O, because B didn't survive A.
+= Incorrect. B's vested remainder didn't require B to survive A.
+B) A's heirs.
+= Incorrect. A's life estate ended at A's death.
+C*) H, who inherited B's vested remainder.
+= Correct. B had a vested remainder in fee simple, with no condition of survival. When B died, the remainder passed to B's heir, H, who takes possession when A dies.
+D) No one; the land escheats.
+= Incorrect. B's interest passed to H.
+===
+topic: Terms of years
+O leases land "to A for ten years." Two years later, O dies, leaving everything to her daughter. A has eight years left. What does the daughter own?
+A) A fee simple absolute in possession, so she can evict A.
+= Incorrect. A's term continues despite O's death.
+B*) The reversion, subject to A's remaining term.
+= Correct. A term of years leaves the grantor a reversion. It passed to the daughter, who takes possession when A's term ends; she becomes A's landlord in the meantime.
+C) Nothing until A dies.
+= Incorrect. A term of years is measured by time, not by A's life.
+D) A remainder.
+= Incorrect. A future interest retained by the grantor after a term of years is a reversion, not a remainder.
+===
+topic: Conditional estates
+O conveys land "to A, but if A ever sells alcohol on the land, O may enter and retake it." A opens a bar on the land. O has done nothing. A then sells the land to B. What does B take?
+A*) A fee simple subject to condition subsequent, still subject to O's right of entry.
+= Correct. The grant created a fee simple subject to condition subsequent. Breach gave O a right of entry, but the estate continues until O exercises it. A could convey the estate, and B takes it subject to O's right of entry.
+B) Nothing, because A's estate ended automatically when the bar opened.
+= Incorrect. Conditional language with a right of re-entry doesn't terminate automatically.
+C) A fee simple absolute, because O waived the condition by doing nothing.
+= Incorrect. Inaction alone usually isn't a waiver, though a very long delay might be.
+D) A life estate, because a breached fee converts into a life estate.
+= Incorrect. There's no such conversion.
+===
+topic: Successive life estates
+O conveys "to A for life, then to B for life." What interest does O have?
+A) None.
+= Incorrect. Two life estates can't account for the whole fee.
+B) A possibility of reverter.
+= Incorrect. A possibility of reverter follows a fee simple determinable.
+C) A right of entry.
+= Incorrect. A right of entry follows a fee simple subject to condition subsequent.
+D*) A reversion.
+= Correct. A's life estate is followed by B's vested remainder for life. Because neither interest is a fee, O keeps a reversion that becomes possessory when both A and B have died.
+===
+topic: Alternative contingent remainders
+O conveys "to A for life, then to B if B survives A, and if not, to C." What are B's and C's interests?
+A) B has a vested remainder subject to total divestment; C has a shifting executory interest.
+= Incorrect. The survival condition is a condition precedent to B's gift ("to B if..."), so B's remainder is contingent.
+B*) B and C have alternative contingent remainders.
+= Correct. B takes only if B survives A, and C takes only if B doesn't. Each remainder is subject to a condition precedent, and one of them will take when A dies.
+C) B has a vested remainder; C has nothing.
+= Incorrect. B's interest depends on surviving A.
+D) B has a springing executory interest; C has a remainder.
+= Incorrect. Both interests wait for A's life estate to end naturally, so both are remainders.
+===
+topic: Leases by life tenants
+Lil has a life estate in a house; Ron has the remainder. Lil leases the house to Tara for five years. Lil dies after two years. Can Tara stay for the rest of her lease?
+A) Yes, because a lease binds the property, not the person who signed it.
+= Incorrect. A life tenant can only lease what she has.
+B) Yes, because Ron is bound by any reasonable lease of the property.
+= Incorrect. Ron didn't join the lease.
+C*) No, because the lease ended when Lil's life estate ended.
+= Correct. A life tenant can transfer only her life estate. A lease from a life tenant ends at her death, so Ron takes free of Tara's lease.
+D) No, because life tenants can never lease the property.
+= Incorrect. A life tenant can lease; the lease just can't outlast her estate.
+===
+topic: Joint tenancy and creditors
+A and B own land as joint tenants. A owes an unsecured creditor $50,000, which hasn't been reduced to a lien on the land. A dies. Can the creditor reach the land?
+A*) No, because B takes the whole by survivorship.
+= Correct. At A's death, A's interest disappears and B owns the whole by survivorship. A creditor who didn't attach A's interest during A's life can't reach the land afterward.
+B) Yes, as to A's half, because A's debts follow the land.
+= Incorrect. A's interest ended at death; there's nothing for the creditor to reach.
+C) Yes, because joint tenancy can't be used to avoid creditors.
+= Incorrect. Survivorship defeats unsecured creditors who didn't act during the debtor's life.
+D) No, but only because the creditor didn't sue B.
+= Incorrect. Suing B wouldn't help; B owes nothing on A's debt.
+===
+topic: Co-tenants and improvements
+Co-tenant X spent $40,000 adding a garage to a house she owns equally with Y, without asking Y. X now sues Y for $20,000. What is the likely result?
+A) X recovers $20,000, because Y benefits from the garage.
+= Incorrect. A co-tenant generally can't force another to pay for improvements.
+B) X recovers nothing, ever, for the improvement.
+= Incorrect. X may get credit at partition.
+C) X recovers the full $40,000, because she owns half the garage.
+= Incorrect. There's no basis for full reimbursement.
+D*) X gets no contribution, but may get credit at partition.
+= Correct. Co-tenants have no right to contribution for improvements made without agreement. In a partition, though, the improving co-tenant may be credited with the value the improvement added (and bear any loss).
+===
+topic: Tenancy by the entirety: unilateral transfer
+A husband and wife own their home as tenants by the entirety. Without his wife's knowledge, the husband signs a deed conveying "my interest" in the home to his brother. What does the brother receive?
+A) An undivided half interest as a tenant in common with the wife.
+= Incorrect. A tenant by the entirety can't sever or convey alone.
+B) The whole home, subject to the wife's life estate.
+= Incorrect. The husband had no power to convey anything alone.
+C*) Nothing effective against the wife.
+= Correct. Entireties property is held by the couple as a unit. One spouse can't unilaterally convey, mortgage or sever it, so the deed doesn't affect the wife's rights.
+D) A joint tenancy with the wife.
+= Incorrect. Conveyances by one spouse alone are ineffective against the other.
+===
+topic: Community property
+A married couple lives in a community property state. The husband's salary of $100,000 a year is paid into an account in his name only. Who owns the salary?
+A) The husband alone, because the account is in his name.
+= Incorrect. In community property states, title isn't decisive for earnings during marriage.
+B*) Both spouses, equally.
+= Correct. In community property states, each spouse owns half of what either earns during the marriage, regardless of whose name is on the account. (Indiana, by contrast, is a separate-property state.)
+C) The husband, until a court divides it at divorce.
+= Incorrect. That's how separate-property states work.
+D) The wife alone, as a protection for the lower-earning spouse.
+= Incorrect. Community property is owned equally.
+===
+topic: Term of years: ending
+A lease runs "from June 1, 2025 to May 31, 2026." Neither party gives notice. On June 1, 2026, the landlord demands possession. Must the tenant leave?
+A*) Yes, because the term simply expired.
+= Correct. A term of years has a fixed end date and expires on its own. No notice is required, so the tenant must leave.
+B) No, because the landlord didn't give one month's notice.
+= Incorrect. Notice is required to end a periodic tenancy, not a term of years.
+C) No, because the lease automatically renews for another year.
+= Incorrect. Nothing in the lease provides for renewal.
+D) Yes, but only if the tenant has failed to pay rent.
+= Incorrect. The term simply ends; no breach is needed.
+===
+topic: Tenancy at will
+Under an oral arrangement, a landlord lets a tenant stay in a guest house "as long as we both want," with no rent period fixed. The landlord dies. What happens to the tenancy?
+A) It continues until the landlord's estate gives one year's notice.
+= Incorrect. There's no one-year notice rule for tenancies at will.
+B*) It ends, because a tenancy at will ends on the death of either party.
+= Correct. A tenancy at will lasts only as long as both parties wish and terminates automatically on the death of either landlord or tenant.
+C) It becomes a periodic tenancy measured by one month.
+= Incorrect. A periodic tenancy needs a rent period.
+D) It becomes a term of years for the rest of the tenant's life.
+= Incorrect. A term of years requires a fixed end date.
+===
+topic: Fair housing: steering
+A real estate agent shows Black home seekers houses only in one neighborhood, and white home seekers houses only in other neighborhoods, though all the buyers ask for the same features and price range. Which statement is most accurate?
+A) It's legal, because the agent didn't refuse to show anyone a house.
+= Incorrect. Steering doesn't require a refusal.
+B) It's legal, because buyers can still ask to see other neighborhoods.
+= Incorrect. The burden isn't on buyers to avoid being steered.
+C) It's legal unless the agent intended to harm the buyers.
+= Incorrect. Steering based on race is discrimination regardless of whether the agent wished to harm anyone.
+D*) It's illegal steering based on race.
+= Correct. The FHA makes it unlawful to make housing unavailable because of race, including steering buyers toward or away from neighborhoods based on race. Brokers have no exemption.
+===
+topic: Sublease vs. assignment
+Tenant has two years left on a lease. Tenant transfers the premises to Sam "for two years less one day." What has Tenant created, and who can the landlord sue for rent if Sam doesn't pay?
+A) An assignment; the landlord can sue Sam.
+= Incorrect. Keeping a reversion, even of one day, makes it a sublease.
+B) An assignment; the landlord can sue only Tenant.
+= Incorrect. It isn't an assignment.
+C*) A sublease; the landlord can sue only Tenant.
+= Correct. Transferring less than the full remaining term leaves Tenant a reversion, so it's a sublease. Sam isn't in privity with the landlord, so the landlord's claim is against Tenant, who can sue Sam on the sublease.
+D) A sublease; the landlord can sue both Tenant and Sam.
+= Incorrect. A sublessee isn't liable to the landlord unless she assumes.
+===
+topic: Waiver of consent clauses
+A lease bars assignment without the landlord's written consent. The tenant assigns without asking. For eight months the landlord knowingly accepts rent checks from the assignee. Then the landlord tries to evict the assignee for the unapproved assignment. What result?
+A*) The landlord likely waived the consent requirement by knowingly accepting the assignee's rent.
+= Correct. A landlord who, with knowledge of an unapproved transfer, accepts rent from the transferee generally waives the right to object to that transfer.
+B) The landlord may evict, because consent had to be in writing.
+= Incorrect. The writing requirement can be waived by conduct.
+C) The landlord may evict, because accepting rent is never a waiver.
+= Incorrect. Knowing acceptance of rent is the classic waiver.
+D) The assignment was void from the start, so the landlord's conduct doesn't matter.
+= Incorrect. An assignment in breach of a consent clause is voidable by the landlord, not void.
+===
+topic: Damages after reletting
+A tenant abandoned a residential lease with ten months left at $2,000 a month. The landlord promptly relet the unit for the same ten months at $1,700 a month. What can the landlord recover from the original tenant?
+A) $20,000, the full remaining rent.
+= Incorrect. The landlord must credit the rent received from reletting.
+B*) $3,000 plus reasonable reletting costs.
+= Correct. When a landlord mitigates by reletting, the tenant owes the difference between the lease rent and the rent obtained ($300 x 10 months), plus reasonable costs of reletting.
+C) Nothing, because reletting released the tenant.
+= Incorrect. Reletting for the tenant's account mitigates damages; it isn't a release.
+D) $17,000, the new tenant's rent.
+= Incorrect. That's what the new tenant owes, not the old one.
+===
+topic: Constructive eviction: timing
+The landlord failed to repair a leaking roof despite a tenant's complaints. The tenant stayed for two more years, paying full rent, then moved out and stopped paying, claiming constructive eviction. What is the landlord's best argument?
+A) The tenant never gave notice of the problem.
+= Incorrect. The facts say the tenant complained.
+B) A leaking roof can't be a substantial interference.
+= Incorrect. Serious leaks can be.
+C*) The tenant didn't leave within a reasonable time.
+= Correct. A tenant claiming constructive eviction must vacate within a reasonable time after the landlord fails to fix the problem. Staying two years while paying rent likely waives the claim.
+D) Constructive eviction requires a written lease clause.
+= Incorrect. The covenant of quiet enjoyment is implied in every lease.
+===
+topic: Habitability: tenant-caused damage
+A tenant's teenage son punched holes in the walls and broke the bathroom fixtures. The tenant demands that the landlord fix everything immediately and withholds rent under the implied warranty of habitability. What result?
+A) The tenant may withhold rent until the landlord repairs.
+= Incorrect. The warranty doesn't cover damage caused by the tenant or her household.
+B) The landlord must repair because habitability duties can't be waived.
+= Incorrect. Non-waivability doesn't make the landlord responsible for the tenant's own damage.
+C) The landlord must repair but may charge the cost to the tenant later.
+= Incorrect. The landlord has no duty to repair damage the tenant caused.
+D*) The landlord isn't in breach; the tenant caused the damage.
+= Correct. The implied warranty of habitability protects tenants from the landlord's failure to maintain the premises, not from conditions the tenant or her family created.
+===
+topic: Security deposit deductions
+At the end of a four-year residential lease, the landlord kept the tenant's deposit to repaint the apartment and replace carpet that had worn thin from normal use. Is this proper?
+A*) No, because ordinary wear and tear can't be charged against a deposit.
+= Correct. A security deposit may be applied to unpaid rent and damage beyond ordinary wear and tear. Paint and carpet that wore out from normal use over four years are ordinary wear and tear.
+B) Yes, because the landlord may charge for anything needed to prepare the unit for the next tenant.
+= Incorrect. Normal turnover costs aren't chargeable to the tenant.
+C) Yes, if the lease says the tenant must return the unit in its original condition.
+= Incorrect. Statutes generally override lease terms that shift ordinary wear and tear to the tenant.
+D) No, because a landlord can never keep any part of a deposit.
+= Incorrect. Deductions for unpaid rent and real damage are allowed.
+===
+topic: Statute of frauds: electronic signatures
+Seller and Buyer agreed by email on the sale of Seller's lot. Seller's email stated the price, the address and the closing date, and ended "—Sam Seller." Seller later backs out. Can Buyer enforce against Seller?
+A) No, because land contracts need a handwritten signature.
+= Incorrect. Electronic signature statutes treat a typed name intended as a signature as a signature.
+B) No, because emails can never satisfy the statute of frauds.
+= Incorrect. Electronic records can satisfy the writing requirement.
+C*) Likely yes; Seller's typed name can count as a signature.
+= Correct. Electronic signature laws treat an electronic record and a typed name adopted as a signature like a signed writing. The email names the parties, the property and the price, so it can bind Seller, the party to be charged.
+D) Yes, but only if Buyer also replied by email.
+= Incorrect. Only the party to be charged needs to sign.
+===
+topic: Risk of loss: contract terms
+A sales contract says, "Risk of loss stays with Seller until closing." Before closing, a storm destroys the house. The state follows the equitable conversion rule. Who bears the loss?
+A) Buyer, because equitable conversion puts the risk on the buyer.
+= Incorrect. Equitable conversion is a default rule that the contract can change.
+B*) Seller, because the contract's express allocation controls.
+= Correct. Parties may allocate the risk of loss by contract, and express terms override the default equitable conversion rule.
+C) The parties split it equally.
+= Incorrect. There is no splitting rule.
+D) Whoever had insurance, regardless of the contract.
+= Incorrect. Insurance may affect the money, but the contract determines who bears the risk.
+===
+topic: Liquidated damages
+A contract to buy a $400,000 house requires a $40,000 deposit and says the seller may keep it as liquidated damages if the buyer defaults. The buyer backs out. The seller resells two months later for $395,000. Can the seller keep the deposit?
+A) No, because the seller's actual loss was only $5,000.
+= Incorrect. A valid liquidated damages clause isn't limited to actual loss.
+B) No, because sellers' remedies for breach of land contracts are limited to specific performance.
+= Incorrect. Sellers can recover damages or keep valid liquidated damages.
+C) Yes, because the buyer signed the contract.
+= Incorrect. Signing doesn't make a penalty enforceable.
+D*) Likely yes, because a deposit of about 10% is generally a reasonable forecast of damages.
+= Correct. Liquidated damages are enforced if they were a reasonable forecast of probable loss when the contract was made. Courts routinely uphold deposits of around 10% of the price, even if the actual loss turns out smaller.
+===
+topic: Disclosure: obvious defects
+A house for sale had a large, clearly visible crack running across the living room ceiling. The sellers said nothing about it. After closing, the buyer sues for nondisclosure. What is the sellers' best defense?
+A*) There was no duty to disclose a readily observable defect.
+= Correct. The duty to disclose covers known material defects that aren't readily observable. A crack plainly visible during an ordinary inspection is a patent defect the buyer is expected to notice.
+B) Sellers never have a duty to disclose anything about a house.
+= Incorrect. Most states require disclosure of known latent material defects.
+C) The buyer didn't hire an inspector.
+= Incorrect. Whether or not there was an inspection, the crack was visible to anyone.
+D) Ceiling cracks are never material.
+= Incorrect. They can be; the defense is that it was obvious.
+===
+topic: Quitclaim deeds
+Buyer bought land for $100,000 with a quitclaim deed. A year later, a third party proves she owned half of the land all along and takes possession of it. What can Buyer recover from Seller?
+A) $50,000, under the covenant of seisin.
+= Incorrect. A quitclaim deed contains no covenants of title.
+B) $100,000, because title failed.
+= Incorrect. A quitclaim deed promises nothing about title.
+C*) Nothing on the deed.
+= Correct. A quitclaim deed conveys whatever interest the grantor has and makes no promises. Without fraud, Buyer has no claim against Seller on the deed.
+D) Nothing, but only because a year has passed.
+= Incorrect. Time isn't the reason; there was never any covenant.
+===
+topic: Delivery with an oral condition
+Grantor handed a deed to Grantee, saying, "This is yours, but only if you marry before you turn 30." Grantee recorded it. Grantee is now 31 and unmarried. Grantor sues to cancel the deed. In most states, what result?
+A) The deed is void, because the condition failed.
+= Incorrect. Most courts don't enforce oral conditions on a deed delivered directly to the grantee.
+B*) The deed is effective, because delivery directly to the grantee is treated as absolute.
+= Correct. When a grantor hands a deed to the grantee with an oral condition, most courts treat the delivery as absolute and the condition as unenforceable, to protect the reliability of deeds.
+C) The deed is effective only if Grantee eventually marries.
+= Incorrect. The condition is ignored.
+D) The deed was never delivered, because Grantor didn't intend it to take effect.
+= Incorrect. Handing it over with "this is yours" shows intent to deliver.
+===
+topic: Notice statutes: donees
+In a notice jurisdiction, O conveyed land to A for value; A didn't record. O then gave the same land to D as a gift, and D recorded. Who prevails?
+A) D, because D recorded first.
+= Incorrect. Recording first isn't enough; the statute protects only purchasers for value.
+B) D, because D had no notice of A's deed.
+= Incorrect. D still isn't a purchaser for value.
+C) Neither, because O had nothing left to give.
+= Incorrect. That's why A wins; D's deed is ineffective against A.
+D*) A, because D is a donee.
+= Correct. Only bona fide purchasers for value are protected. A donee who pays nothing isn't, so the common-law rule (first in time) applies, and A wins.
+===
+topic: Race-notice statutes: late recording
+In a race-notice jurisdiction, O conveyed to A on March 1; A recorded on March 20. O conveyed the same land to B on March 10; B paid value without notice and recorded on March 25. Who prevails?
+A) B, because B was a bona fide purchaser.
+= Incorrect. Under race-notice, B must also record first.
+B) B, because A recorded late.
+= Incorrect. Late isn't the test; A recorded before B did.
+C*) A, because B didn't record before A.
+= Correct. A race-notice statute protects a later BFP only if she records before the earlier grantee. A recorded on March 20, before B on March 25, so B loses and the earlier grantee, A, wins.
+D) Neither, because both recorded after the other's purchase.
+= Incorrect. Recording acts resolve this conflict.
+===
+topic: Foreclosure and surplus
+Land is subject to a first mortgage of $100,000 and a second mortgage of $50,000. The first mortgagee forecloses, joining the second mortgagee, and the land sells for $170,000. Who gets what?
+A*) The first mortgagee gets $100,000, the second mortgagee $50,000, and the owner $20,000.
+= Correct. Foreclosure sale proceeds pay the foreclosing senior mortgage first, then junior liens (whose liens on the land are wiped out but who share in the surplus), then any remainder goes to the owner.
+B) The first mortgagee gets everything, because it foreclosed.
+= Incorrect. The senior lender gets only what it is owed.
+C) The first mortgagee gets $100,000 and the owner $70,000; the second mortgage survives on the land.
+= Incorrect. Junior liens are wiped out by a senior foreclosure and are paid from any surplus.
+D) The proceeds are divided pro rata among the two lenders.
+= Incorrect. Priority, not pro rata sharing, governs.
+===
+topic: Appurtenant easements: transfer
+Alice's parcel has an express recorded driveway easement across Bob's land. Alice sells her parcel to Carl; the deed doesn't mention the easement. May Carl use the driveway?
+A) No, because the easement wasn't transferred in the deed.
+= Incorrect. An appurtenant easement passes with the dominant land automatically.
+B*) Yes, because the easement runs with Alice's parcel.
+= Correct. An appurtenant easement is tied to the dominant land and passes automatically to each new owner of it.
+C) Yes, but only if Bob consents to the transfer.
+= Incorrect. The servient owner's consent isn't needed.
+D) No, because easements are personal to the original holder.
+= Incorrect. That describes some easements in gross, not appurtenant ones.
+===
+topic: Scope of express easements
+An express easement gives the owner of the back lot "a footpath across the front lot to the lake." The back lot's new owner wants to pave the path and drive delivery trucks over it. Is that allowed?
+A) Yes, because easements may be used in any way that benefits the dominant estate.
+= Incorrect. Use is limited to the easement's purpose and scope.
+B) Yes, because changes in use are allowed as the dominant estate develops.
+= Incorrect. Normal changes in degree are allowed; changes in kind aren't.
+C) No, because easements can never be changed once created.
+= Incorrect. Reasonable changes in the manner and intensity of use are allowed.
+D*) No, because driving trucks is a different kind of use that exceeds the footpath grant.
+= Correct. An express easement's scope is set by its terms and reasonable expectations. Turning a footpath into a truck route is a change in kind that substantially increases the burden on the servient land.
+===
+topic: Profits
+A deed gives a lumber company "the right to cut and remove timber" from Owner's forest. The deed says nothing about access. The company needs to drive trucks onto the land to haul the logs. May it do so?
+A) No, because the deed didn't grant an access easement.
+= Incorrect. A profit carries an implied right of reasonable access.
+B) No, because profits allow only taking by hand.
+= Incorrect. There's no such limit.
+C*) Yes, because a profit implies reasonable access.
+= Correct. A profit gives the right to enter and take a resource. It's normally accompanied by an easement for reasonable access to exercise it.
+D) Yes, but only along a route the company chooses.
+= Incorrect. Access must be reasonable and may be limited to suitable routes.
+===
+topic: Easement by necessity: degree
+When Farmer split his land, he sold the back lot to Bea. The back lot has access to a public road over a steep, rough lane on its own land, but it would be much easier to drive across Farmer's remaining land. Does Bea have an easement by necessity across Farmer's land?
+A) Yes, because the route across Farmer's land is far more convenient.
+= Incorrect. Convenience isn't necessity.
+B*) No, because she has access to a public road, so there's no strict necessity.
+= Correct. An easement by necessity generally requires strict necessity, such as being landlocked. Access that is merely difficult or expensive doesn't qualify.
+C) Yes, because the parcels were once commonly owned.
+= Incorrect. Common ownership is required, but so is necessity.
+D) No, because easements by necessity require prior use.
+= Incorrect. Prior use is required for an easement implied from prior use, not one by necessity.
+===
+topic: Abandoning easements
+The holder of an express right-of-way across a neighbor's land sent the neighbor a signed letter saying, "I will never use the road again." Then the holder built a house across the end of the path that blocked it. Two years later, the holder's buyer wants to use the road. Is the easement still in effect?
+A*) No, it was abandoned.
+= Correct. Abandonment requires nonuse plus clear intent to relinquish the easement permanently. The letter and building a house across the path show that intent. (The signed letter could also be a written release.)
+B) Yes, because easements can't end without being recorded.
+= Incorrect. Recording isn't required for termination by abandonment.
+C) Yes, because two years of nonuse is too short to abandon.
+= Incorrect. Abandonment depends on intent, not a fixed time.
+D) Yes, because the buyer had no notice of the abandonment.
+= Incorrect. An abandoned easement no longer exists to pass to the buyer.
+===
+topic: Equitable servitudes: notice
+A covenant restricting land to residential use was in an unrecorded agreement between the original owner and a neighbor. The owner sold to a buyer who paid value and had no actual, record or inquiry notice. The neighbor seeks to enjoin the buyer from building a store. What result?
+A) Injunction, because equitable servitudes don't require horizontal privity.
+= Incorrect. That's true, but equitable servitudes do require notice.
+B) Injunction, because the covenant touches and concerns the land.
+= Incorrect. Touch and concern isn't enough without notice.
+C*) No injunction, because the buyer took without notice.
+= Correct. An equitable servitude binds successors only if they had actual, record or inquiry notice. A buyer for value without notice takes free of it.
+D) Damages, because the covenant was a real covenant.
+= Incorrect. Notice is required for real covenants too, and horizontal privity is missing here anyway.
+===
+topic: Covenants: the benefit side
+In a deed, Grantee promised Grantor not to build above two stories on the land Grantee bought, to protect the view from Grantor's adjoining land. Grantor later sold her adjoining land to Hal. Grantee then built a four-story building. Can Hal enforce the covenant for damages?
+A) No, because only the original promisee can enforce a covenant.
+= Incorrect. The benefit can run to the promisee's successors.
+B) No, because Hal didn't sign the deed.
+= Incorrect. A successor to the benefited land needn't sign.
+C) Yes, but only by injunction, because Hal lacks horizontal privity.
+= Incorrect. Horizontal privity existed between Grantor and Grantee, and it concerns only the burden side.
+D*) Yes, because Hal succeeded to the benefited land.
+= Correct. For the benefit of a real covenant to run, the successor needs only minimal vertical privity (some estate in the benefited land). Hal bought Grantor's land, so he can enforce against Grantee, the original promisor.
+===
+topic: Co-ops vs. condos
+In which type of common interest community is a resident most exposed to other residents' financial defaults, because the whole building usually secures one mortgage?
+A) A condominium.
+= Incorrect. Condominium units are separately mortgaged.
+B*) A cooperative.
+= Correct. In a cooperative, a corporation owns the building, usually under one blanket mortgage, and residents own shares and proprietary leases. If other residents don't pay their share, everyone is at risk.
+C) A homeowners association subdivision.
+= Incorrect. Each lot owner has a separate mortgage.
+D) A tenancy in common.
+= Incorrect. That isn't a common interest community structure.
+===
+topic: Spot zoning
+A town rezones a single residential lot in the middle of a quiet neighborhood to commercial, at the owner's request, so he can open a convenience store. The town's comprehensive plan calls for keeping the area residential. A neighbor challenges the rezoning. What result?
+A*) Likely invalid as spot zoning that benefits one owner and conflicts with the plan.
+= Correct. Spot zoning singles out a small parcel for a use inconsistent with its surroundings and the comprehensive plan, mainly for the owner's benefit. That fails even deferential review.
+B) Valid, because rezoning is a legislative act that courts never review.
+= Incorrect. Rezoning gets deferential review, but it is still reviewed.
+C) Valid, because the owner requested it.
+= Incorrect. An owner's request doesn't make arbitrary rezoning valid.
+D) Invalid, because towns can never rezone single lots.
+= Incorrect. Single-lot rezoning can be valid when it fits the plan and the area.
+===
+topic: Nonconforming uses: expansion
+A gas station became a nonconforming use when its block was rezoned residential. The owner now wants to add a car wash and double the station's size. Is he allowed to?
+A) Yes, because the property is already used for commercial purposes.
+= Incorrect. Nonconforming status protects only the existing use.
+B) Yes, as long as the new uses are related to the old one.
+= Incorrect. Even related expansions generally aren't allowed.
+C*) No, because a nonconforming use may continue but not expand.
+= Correct. A nonconforming use may continue in its existing form, but it generally can't be enlarged, changed to another nonconforming use, or rebuilt after substantial destruction.
+D) No, because the gas station must close immediately.
+= Incorrect. Lawful nonconforming uses may continue (subject to reasonable amortization in some states).
+===
+topic: Variance or special exception
+A zoning ordinance lists "day care centers" as permitted in residential zones if the board finds the site has adequate off-street parking and an enclosed play area. An applicant meets those standards. What should the applicant seek?
+A) A use variance, because day care is a business.
+= Incorrect. A variance is relief from the ordinance; here the ordinance already allows the use.
+B*) A special exception.
+= Correct. A special exception (conditional use) is a use the legislature has made available in the zone if specific standards are met. An applicant who meets them is generally entitled to approval.
+C) A rezoning, because the zone is residential.
+= Incorrect. No rezoning is needed for a use the ordinance already permits conditionally.
+D) An area variance for parking.
+= Incorrect. The facts say the parking standard is met.
+===
+topic: Public use: pretext
+A city condemns a small business's lot and transfers it to a neighboring developer. The record shows the city adopted no plan and acted only because the developer asked for the lot and offered to pay the city's costs. What is the owner's strongest argument?
+A) Takings for any private use are always invalid.
+= Incorrect. Transfers to private parties can serve a public purpose under a plan.
+B) The city didn't offer enough compensation.
+= Incorrect. Compensation doesn't fix a lack of public use.
+C) Eminent domain can be used only for roads and government buildings.
+= Incorrect. Public use is broader than that.
+D*) The taking is a pretext to benefit a private party, not a genuine public purpose.
+= Correct. Public use means public purpose and is reviewed deferentially, but a taking for the private benefit of a particular party, with only incidental or pretextual public benefits and no considered plan, fails the Public Use Clause.
+===
+topic: Emergencies and takings
+To stop a wildfire from spreading into a town, firefighters bulldozed a cabin to create a firebreak. The owner seeks compensation. What result?
+A*) No compensation, because destroying property to address an emergency isn't a taking.
+= Correct. Courts have long held that the government needn't compensate owners when destroying property is necessary to address an emergency such as a fire or flood.
+B) Compensation, because the government physically destroyed private property.
+= Incorrect. Emergency destruction is a recognized exception.
+C) Compensation, but only if the fire never reached the cabin.
+= Incorrect. Whether the fire would have reached it doesn't matter if the action was necessary at the time.
+D) No compensation, because cabins have little value.
+= Incorrect. Value doesn't matter.
+===
+topic: Regulatory takings: partial loss
+A new wetlands rule bars building on 40% of a 100-acre farm. The owner can still farm the whole tract and build on the other 60%. The land's value drops by 35%. Under the usual analysis, is this a taking?
+A) Yes, because 40 acres lost all development value.
+= Incorrect. The loss is measured against the parcel as a whole, not the restricted part alone.
+B) Yes, because any significant drop in value is a taking.
+= Incorrect. Substantial losses short of a total wipeout are commonly upheld.
+C) No, because environmental rules can never be takings.
+= Incorrect. Any regulation can go too far.
+D*) Probably not, under the balancing test.
+= Correct. When a regulation doesn't wipe out all economic use, courts balance the economic impact, interference with reasonable investment-backed expectations, and the character of the action, looking at the parcel as a whole. A 35% loss with continued farming and building is usually not a taking.

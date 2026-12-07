@@ -1,0 +1,377 @@
+{
+  "title": "Essay Flowchart",
+  "intro": "One path through any Property fact pattern. It starts with the call of the question, then asks one question per unit in course order (things and possession, estates and co-ownership, landlord and tenant, sales and recording, servitudes, land use and takings) and sends you to the checklist for each unit the facts raise. The final is multiple choice, so the last steps show how to run the same path on a long MCQ stem.",
+  "description": "Property essay flowchart: a step-by-step path through any Property fact pattern, from the call of the question through each unit's checklist to the final check, with Indiana rules flagged.",
+  "start": "call",
+  "phases": [
+    { "id": "read", "name": "1 · Read and plan" },
+    { "id": "poss", "name": "2 · Things and possession" },
+    { "id": "est", "name": "3 · Estates and co-ownership" },
+    { "id": "lt", "name": "4 · Landlord and tenant" },
+    { "id": "conv", "name": "5 · Sales, deeds and recording" },
+    { "id": "serv", "name": "6 · Servitudes" },
+    { "id": "land", "name": "7 · Land use and takings" },
+    { "id": "write", "name": "8 · Write and check" }
+  ],
+  "nodes": [
+    {
+      "id": "call", "phase": "read", "type": "start",
+      "title": "Start: read the call of the question first",
+      "body": [
+        "Before the facts, read the last sentence. It tells you what kind of answer you owe.",
+        "- Who prevails? Then you need every claim and every defense, in order.",
+        "- What interest does each person hold? Then you need the labels, step by step, after each event.",
+        "- What is X's best argument? Then you argue one side, but you still have to say why it should win.",
+        "- Is there more than one question or party? Each one gets its own answer."
+      ],
+      "write": "Nothing yet. Underline the verbs in the call (who owns, what can the landlord recover, advise the buyer) so your answer does what they ask.",
+      "next": "facts"
+    },
+    {
+      "id": "facts", "phase": "read", "type": "step",
+      "title": "Read the facts twice and mark them up",
+      "body": [
+        "Property questions turn on exact words and exact order. On the second read, mark:",
+        "- The grant language, word for word: \"for life,\" \"so long as,\" \"but if,\" \"then to,\" \"and her heirs\"",
+        "- Every date, and the order of conveyances, recordings, payments and moves",
+        "- Who paid value and who got a gift (donees aren't protected by recording acts)",
+        "- Who knew what, and what was visible on the land (notice)",
+        "- How many years someone used or possessed the land, and whether anyone gave permission",
+        "- What the lease, deed or declaration actually says",
+        "Facts that seem oddly specific (a fence, a tax bill, a recording date) are almost always there for a reason."
+      ],
+      "next": "juris"
+    },
+    {
+      "id": "juris", "phase": "read", "type": "decision",
+      "title": "Does the question say which state's law applies?",
+      "ask": "Does the question name Indiana (or give you a statute or a rule to apply)?",
+      "body": [
+        "Property rules vary by state more than most subjects. When the question names a state or hands you a statute, that rule controls over the general rule."
+      ],
+      "branches": [ { "label": "Yes", "to": "juris-yes" }, { "label": "No", "to": "issues" } ]
+    },
+    {
+      "id": "juris-yes", "phase": "read", "type": "step", "side": true,
+      "title": "Use that rule, and say you're using it",
+      "body": [
+        "The Indiana rules this course flagged:",
+        "- Adverse possession: 10 years, judged objectively, and the claimant must pay the taxes (substantial compliance can be enough)",
+        "- Prescriptive easements: 20 years",
+        "- Recording: race-notice",
+        "- Mortgages: lien theory, judicial foreclosure, deficiency judgments allowed",
+        "- Tenancy by the entirety recognized; divorce puts all property in one pot, presumed equal",
+        "- Leases over 3 years need a writing; deposits itemized within 45 days; tenant notice before suit; no residential lockouts",
+        "If the question gives you a statute, quote its key words and apply them."
+      ],
+      "write": "Indiana follows a race-notice statute, so B prevails only if she took without notice and recorded before A.",
+      "next": "issues"
+    },
+    {
+      "id": "issues", "phase": "read", "type": "step",
+      "title": "Build an issue list: run the whole course",
+      "body": [
+        "Go down the units in order and jot every issue a fact triggers. One or two words each.",
+        "- Things: capture, finders, gifts, adverse possession",
+        "- Estates: present estates, future interests, waste; co-ownership and severance",
+        "- Leases: tenancy type, discrimination, transfer, abandonment, condition of premises, eviction",
+        "- Sales: statute of frauds, disclosure, risk of loss, deeds, recording, mortgages",
+        "- Servitudes: easements, covenants, common interest communities",
+        "- Government: zoning, takings",
+        "Most fact patterns raise issues from two or three units. The decisions that follow walk you through each unit."
+      ],
+      "next": "prioritize"
+    },
+    {
+      "id": "prioritize", "phase": "read", "type": "step",
+      "title": "Rank the issues and put them in the order events happened",
+      "body": [
+        "Property answers read best in time order: what each person held after each event.",
+        "- Major issues decide who ends up with the land. They get full analysis with both sides.",
+        "- Minor issues get a rule, the key fact and a conclusion.",
+        "- Non-issues get skipped.",
+        "Spend about a fifth of your time reading and outlining. Leave a few minutes to check."
+      ],
+      "next": "thing-q"
+    },
+    {
+      "id": "thing-q", "phase": "poss", "type": "decision",
+      "title": "Is someone claiming an animal, a found item or a gift?",
+      "ask": "Is the dispute over who owns a wild animal, something found, or something given away?",
+      "body": [ "These questions turn on possession and intent, not on title documents." ],
+      "branches": [ { "label": "Yes", "to": "things" }, { "label": "No", "to": "ap-q" } ]
+    },
+    {
+      "id": "things", "phase": "poss", "type": "step",
+      "title": "Who owns the thing? Capture, finders and gifts",
+      "body": [
+        "- Capture: possession needs certain control (mortal wounding plus continued pursuit, trapping, netting). Pursuit alone isn't enough. Custom can matter in an industry.",
+        "- Finders: a finder beats everyone but the true owner and earlier possessors. Then classify: lost (accidentally parted with) goes to the finder; mislaid (put down on purpose and forgotten) goes to the premises owner; abandoned (intent to give up) goes to the finder. Items in a private home or embedded in the land usually go to the owner of the premises.",
+        "- Gifts: present intent, delivery (manual, constructive, or symbolic by a writing) and acceptance (presumed if valuable). A gift of a future interest is fine. A gift causa mortis is revoked if the donor survives."
+      ],
+      "write": "The ring was mislaid, not lost: the customer set it on the counter deliberately and forgot it. Mislaid property goes to the owner of the premises, who holds it for the true owner, so the store prevails over the finder.",
+      "next": "ap-q"
+    },
+    {
+      "id": "ap-q", "phase": "poss", "type": "decision",
+      "title": "Is someone claiming land through long possession?",
+      "ask": "Has someone used or occupied land titled to another for years?",
+      "body": [ "If the use was of a path or driveway rather than possession of the land, it's a prescriptive easement: see Servitudes. The elements are similar." ],
+      "branches": [ { "label": "Yes", "to": "ap" }, { "label": "No", "to": "est-q" } ]
+    },
+    {
+      "id": "ap", "phase": "poss", "type": "step",
+      "title": "Run every adverse possession element, one at a time",
+      "body": [
+        "Take each element as its own mini-issue and argue both sides on any close one.",
+        "- Actual: physical use like an owner of that kind of land",
+        "- Exclusive: not shared with the owner or the public",
+        "- Open and notorious: visible enough that a reasonable owner would notice. Small, hidden encroachments are the hard cases.",
+        "- Adverse (hostile): without permission. Indiana judges intent objectively, by acts. A tenant or co-tenant must clearly repudiate first.",
+        "- Continuous: as an ordinary owner would use it (seasonal use can count). Tacking needs privity.",
+        "- For the statutory period: 10 years in Indiana, plus paying the taxes",
+        "Color of title extends possession to the whole tract in the deed. Finish with what the possessor gets (title as of when the period ran)."
+      ],
+      "write": "Pam's possession was not exclusive. Owner kept cutting hay in the fenced area every year, so he shared the use, and Pam never held the land as an owner would, to his exclusion. Her claim fails on this element even though the others are met.",
+      "next": "est-q"
+    },
+    {
+      "id": "est-q", "phase": "est", "type": "decision",
+      "title": "Does a grant split ownership over time?",
+      "ask": "Do you see \"for life,\" \"so long as,\" \"but if,\" \"then to,\" or a lease inside a grant?",
+      "body": [ "Any grant with more than one taker, or with a condition, needs every interest labeled." ],
+      "branches": [ { "label": "Yes", "to": "estates" }, { "label": "No", "to": "co-q" } ]
+    },
+    {
+      "id": "estates", "phase": "est", "type": "step",
+      "title": "Label every interest, then apply each event in order",
+      "body": [
+        "1. Present estate, from the words: fee simple absolute; fee simple determinable (\"so long as,\" \"until\"); fee simple subject to condition subsequent (\"but if,\" \"provided that,\" plus a right to re-enter); fee simple subject to executory limitation (\"but if\" to a third party); life estate; term of years.",
+        "2. Future interests. To the grantor: reversion, possibility of reverter, right of entry. To a grantee: remainder (waits politely for a life estate or term to end) or executory interest (cuts someone short, or springs from the grantor).",
+        "3. Remainders: vested (ascertained, no condition precedent), vested subject to open (a class that can grow), vested subject to divestment (a later \"but if\"), or contingent (unborn or unascertained taker, or a condition precedent). A contingent remainder leaves the grantor a reversion.",
+        "4. Apply each event in order (a death, a birth, a breach) and relabel after each.",
+        "Life tenants: no waste (voluntary, permissive, ameliorative); pay taxes and ordinary repairs; a court can order a sale if needed to protect everyone. A bare statement of purpose usually makes a fee simple absolute."
+      ],
+      "write": "The words \"so long as\" create a fee simple determinable in the School Board, and O keeps a possibility of reverter. When the Board stopped using the land for school purposes, its estate ended automatically and title returned to O's heirs.",
+      "next": "co-q"
+    },
+    {
+      "id": "co-q", "phase": "est", "type": "decision",
+      "title": "Do two or more people own the land at once?",
+      "ask": "Are there co-owners (including spouses)?",
+      "body": [ "Co-ownership questions come up alone and inside other units, such as a co-owner who mortgages, leases or is a debtor." ],
+      "branches": [ { "label": "Yes", "to": "co" }, { "label": "No", "to": "lt-q" } ]
+    },
+    {
+      "id": "co", "phase": "est", "type": "step",
+      "title": "Type of co-ownership, severance, then co-tenant duties",
+      "body": [
+        "- Type: tenancy in common is the default. Joint tenancy needs clear language and the four unities (time, title, interest, possession). Tenancy by the entirety is for spouses (Indiana recognizes it).",
+        "- Severance of a joint tenancy: a conveyance by one tenant severs only that share. In a lien-theory state like Indiana, a mortgage doesn't sever, so the survivor takes free of it. Survivorship defeats unsecured creditors of the dead tenant.",
+        "- Entireties: neither spouse can convey or encumber alone, and one spouse's creditors can't reach it.",
+        "- Duties: no rent for sole possession unless ouster; account for rent from third parties; contribution for taxes and mortgage; improvements credited only at partition. Partition in kind is preferred over sale.",
+        "- Divorce in Indiana: one pot (even inherited property), presumed equal, rebuttable."
+      ],
+      "write": "A's conveyance to D severed the joint tenancy as to A's one-third only, so D is a tenant in common. B and C remained joint tenants of the other two-thirds, and C took B's share by survivorship.",
+      "next": "lt-q"
+    },
+    {
+      "id": "lt-q", "phase": "lt", "type": "decision",
+      "title": "Is there a landlord and a tenant?",
+      "ask": "Is anyone renting, subletting or holding over?",
+      "body": [ "Lease issues usually come in a chain: the tenancy, a transfer, a problem with the premises, then remedies." ],
+      "branches": [ { "label": "Yes", "to": "lease" }, { "label": "No", "to": "conv-q" } ]
+    },
+    {
+      "id": "lease", "phase": "lt", "type": "step",
+      "title": "Classify the tenancy and check the selection of tenants",
+      "body": [
+        "- Term of years (fixed end, no notice needed); periodic (ends on notice of one full period, at a period's end; annual rent stated means year-to-year); at will (ends on notice or either party's death); at sufferance (holdover). A landlord can evict a holdover or hold her to a new periodic tenancy.",
+        "- Statute of frauds: Indiana requires a writing for leases over 3 years.",
+        "- Fair Housing Act: race, color, religion, sex, national origin, familial status, disability. Small owner-occupied buildings (four units or fewer) are exempt for selection, never for ads. Steering is illegal. Disability means reasonable accommodations. Neutral policies can fail on disparate impact."
+      ],
+      "next": "transfer"
+    },
+    {
+      "id": "transfer", "phase": "lt", "type": "step",
+      "title": "Transfers, abandonment and the landlord's remedies",
+      "body": [
+        "- Assignment (whole remaining term) or sublease (less, so the tenant keeps a reversion). Landlord and assignee are in privity of estate; the original tenant stays in privity of contract. A sublessee is liable to the landlord only if she assumed.",
+        "- Consent clauses: free transfer if the lease is silent. Under a reasonableness rule, refusal must be about the assignee, not a better deal. Knowingly accepting rent waives the objection.",
+        "- Abandonment: the landlord may accept surrender or relet. Where mitigation is required, damages are the shortfall plus reletting costs.",
+        "- Deposits (Indiana): itemized list within 45 days, or the tenant recovers it all plus fees. No charging ordinary wear and tear.",
+        "- Eviction: Indiana bars residential lockouts; use the courts. Retaliation for code complaints is a defense."
+      ],
+      "write": "Because Tenant transferred the full remaining term, this is an assignment. The landlord can sue Abe for rent that came due while he held the lease (privity of estate) and Tenant for the whole term (privity of contract).",
+      "next": "condition"
+    },
+    {
+      "id": "condition", "phase": "lt", "type": "step",
+      "title": "The condition of the premises",
+      "body": [
+        "- Covenant of quiet enjoyment and constructive eviction: substantial interference caused by the landlord (including tenants it can control), notice and time to fix, and the tenant leaves within a reasonable time. Staying too long waives it.",
+        "- Implied warranty of habitability (residential): conditions that threaten health or safety, not caused by the tenant, notice to the landlord. It can't be waived. In Indiana the statute requires notice and a reasonable time to repair before suing.",
+        "- Tort: the landlord must use reasonable care in common areas it controls, and is liable for hidden dangers it knew about."
+      ],
+      "next": "conv-q"
+    },
+    {
+      "id": "conv-q", "phase": "conv", "type": "decision",
+      "title": "Is land being sold, deeded, mortgaged or recorded?",
+      "ask": "Is there a sale contract, a deed, a mortgage, or two people claiming from the same grantor?",
+      "body": [ "Take it in the order of a sale: the contract, the closing and deed, then priority against others." ],
+      "branches": [ { "label": "Yes", "to": "contract" }, { "label": "No", "to": "serv-q" } ]
+    },
+    {
+      "id": "contract", "phase": "conv", "type": "step",
+      "title": "The contract stage",
+      "body": [
+        "- Statute of frauds: a writing with the essential terms, signed by the party to be charged (a typed email name can count). Exceptions: part performance (possession, payment, improvements) and estoppel.",
+        "- Marketable title is measured at closing. Encumbrances and existing violations of covenants make title unmarketable.",
+        "- Disclosure: sellers must disclose known, material, latent defects in most states. Active concealment is fraud even with an \"as is\" clause.",
+        "- Risk of loss: the contract governs first. Default is equitable conversion (buyer bears it) unless the state uses the uniform act (seller bears it until title or possession passes).",
+        "- Remedies: specific performance for buyers; damages or a reasonable liquidated deposit (about 10%) for sellers."
+      ],
+      "next": "deed"
+    },
+    {
+      "id": "deed", "phase": "conv", "type": "step",
+      "title": "The deed stage",
+      "body": [
+        "- Delivery means intent to make the deed effective now. Handing it to the grantee is absolute (oral conditions drop out). Handing it to a third party works if the grantor gives up all control.",
+        "- Deed types: general warranty, special warranty, quitclaim (no covenants).",
+        "- Present covenants (seisin, right to convey, against encumbrances) are breached at delivery and don't run. Future covenants (warranty, quiet enjoyment, further assurances) are breached at eviction and run to later grantees.",
+        "- Estoppel by deed: title the grantor acquires later passes to the warranty grantee.",
+        "- New homes: implied warranty of quality against latent defects, sometimes extended to later buyers."
+      ],
+      "next": "record"
+    },
+    {
+      "id": "record", "phase": "conv", "type": "step",
+      "title": "Priority: run the recording act in four steps",
+      "body": [
+        "1. Start with the common law: first in time wins.",
+        "2. Is the later taker a bona fide purchaser? Value (not a gift) and no notice: actual, record (in the chain of title), or inquiry (possession by someone else, references in recorded documents).",
+        "3. Apply the statute. Race: first to record wins. Notice: a later BFP wins, whenever she records. Race-notice (Indiana): a later BFP wins only if she also records first.",
+        "4. Check chain-of-title problems (wild deeds give no notice) and the shelter rule (a buyer from a protected BFP is protected, even with notice).",
+        "Do this for every pair of competing claimants, in time order."
+      ],
+      "write": "Under Indiana's race-notice statute, B is protected only if she took for value without notice and recorded before A. B paid value and had no notice, but A recorded on March 20 and B on March 25, so A prevails.",
+      "next": "mortgage"
+    },
+    {
+      "id": "mortgage", "phase": "conv", "type": "step",
+      "title": "If there's a mortgage",
+      "body": [
+        "- Indiana is a lien-theory state with judicial foreclosure.",
+        "- Equity of redemption: the borrower can pay in full before the sale. It can't be waived in the mortgage.",
+        "- Foreclosure sale proceeds pay the foreclosing lender, then junior liens (which are wiped out but share any surplus), then the owner. Senior liens survive.",
+        "- A shortfall can become a deficiency judgment against whoever is personally liable: the original borrower and anyone who assumed, not someone who took \"subject to.\"",
+        "- Due-on-sale clauses are generally enforceable."
+      ],
+      "next": "serv-q"
+    },
+    {
+      "id": "serv-q", "phase": "serv", "type": "decision",
+      "title": "Does someone claim a right to use, or to restrict, another's land?",
+      "ask": "Is there a path, a driveway, a utility line, a restriction on use, or HOA rules?",
+      "body": [ "A right to do something on another's land is usually an easement. A promise about how land is used is a covenant or servitude." ],
+      "branches": [ { "label": "Yes", "to": "easement" }, { "label": "No", "to": "land-q" } ]
+    },
+    {
+      "id": "easement", "phase": "serv", "type": "step",
+      "title": "Easements: creation, then scope, then termination",
+      "body": [
+        "- Kind: appurtenant (benefits land, passes with it) or in gross (benefits a person; commercial ones transfer). A profit includes reasonable access. A license is revocable unless reliance makes it an easement by estoppel.",
+        "- Creation: express (in writing); implied from prior use (common owner, apparent and continuous use before severance, reasonably necessary); by necessity (strict necessity at severance; ends when the necessity does); by prescription (like adverse possession; 20 years in Indiana; permission defeats it).",
+        "- Scope: express terms and reasonable development in degree, not in kind; a prescriptive easement is limited to the use that created it; it can't be used to benefit other land.",
+        "- Termination: release, merger, abandonment (nonuse plus intent), end of necessity, prescription by the servient owner, estoppel."
+      ],
+      "write": "Buyer has an easement implied from prior use. Owner ran the sewer line across Lot 2 before dividing the land, the cleanout made it apparent, and it is reasonably necessary to Lot 1, so the easement passed with Lot 1 despite the deed's silence.",
+      "next": "covenant"
+    },
+    {
+      "id": "covenant", "phase": "serv", "type": "step",
+      "title": "Covenants and servitudes: damages or an injunction?",
+      "body": [
+        "- Real covenant (damages): writing, intent to bind successors, touch and concern, notice, horizontal privity (a conveyance between the original parties) and vertical privity.",
+        "- Equitable servitude (injunction): writing (or a common scheme), intent, touch and concern, notice. No privity needed, so it binds later possessors with notice.",
+        "- Common scheme: a restriction can be implied on a lot whose deed omits it if a general plan and notice exist.",
+        "- Defenses: changed conditions (only if the purpose can no longer be achieved), abandonment, unclean hands. Courts won't enforce racially restrictive covenants.",
+        "- Common interest communities: recorded declaration restrictions are presumed valid; board-made rules must be reasonable."
+      ],
+      "next": "land-q"
+    },
+    {
+      "id": "land-q", "phase": "land", "type": "decision",
+      "title": "Is the government limiting or taking the land?",
+      "ask": "Is there a zoning rule, a permit decision, a condemnation or a regulation the owner says goes too far?",
+      "body": [ "Separate the two questions: is the regulation valid, and if it is, does it require compensation?" ],
+      "branches": [ { "label": "Yes", "to": "zoning" }, { "label": "No", "to": "bottom" } ]
+    },
+    {
+      "id": "zoning", "phase": "land", "type": "step",
+      "title": "Zoning: name the relief or the challenge",
+      "body": [
+        "- Validity: deferential review; must fit the comprehensive plan. Spot zoning that singles out one parcel for its owner's benefit fails.",
+        "- Nonconforming uses: may continue, but not expand, change, or be rebuilt after substantial destruction. They end on abandonment or a reasonable amortization period.",
+        "- Use variance: unnecessary hardship unique to the land, not self-created. Area variance: practical difficulty. Special exception: a listed use; meet the standards and it's yours.",
+        "- Exclusionary zoning: definitions of family that split relatives get heightened scrutiny; some state courts require a fair share of affordable housing.",
+        "- Aesthetic review is allowed but needs meaningful standards."
+      ],
+      "next": "takings"
+    },
+    {
+      "id": "takings", "phase": "land", "type": "step",
+      "title": "Takings: run the tests in order",
+      "body": [
+        "1. Eminent domain: public use means public purpose, reviewed deferentially; a pretext to benefit one private party fails. Just compensation is fair market value.",
+        "2. Regulation, categorical rules first: a permanent physical occupation is a taking, however small. A total wipeout of economic use is a taking unless background nuisance or property principles already barred the use.",
+        "3. Otherwise, balance: economic impact, interference with reasonable investment-backed expectations, and the character of the action, looking at the parcel as a whole.",
+        "4. Exactions: a permit condition needs an essential nexus and rough proportionality.",
+        "Emergency destruction (fire, flood) isn't compensable."
+      ],
+      "write": "The rule bars building on 40% of the farm but leaves the owner able to farm it all and build on the rest. Looking at the parcel as a whole, a 35% loss in value is not a total wipeout, so the balancing test applies, and on these facts it likely isn't a taking.",
+      "next": "bottom"
+    },
+    {
+      "id": "bottom", "phase": "write", "type": "step",
+      "title": "Write each issue: rule, facts, both sides, conclusion",
+      "body": [
+        "- Lead with a one-line answer to the call, then take the issues in the order events happened.",
+        "- State the rule precisely (and say when you're using Indiana's).",
+        "- Apply it element by element with the specific facts: dates, words, dollars, years.",
+        "- On close elements, give the best argument on each side, then pick one and say why.",
+        "- End each issue with what each party now holds or can recover."
+      ],
+      "write": "C prevails. Under Indiana's race-notice statute, C took for value, had no notice of B's deed because it was outside the chain of title, and recorded first. B's only remedy is against her grantor.",
+      "next": "mcq"
+    },
+    {
+      "id": "mcq", "phase": "write", "type": "step",
+      "title": "On the multiple-choice final: same path, faster",
+      "body": [
+        "The final is about 50 multiple-choice questions, so use the chart as a sorting step.",
+        "- Read the call first and name its type: who wins, what interest, best argument, which fact matters most, or what changes the result.",
+        "- Find the unit and the one element in doubt. For \"which fact\" questions, that element is what the right answer proves or disproves.",
+        "- Predict the answer before reading the choices.",
+        "- Cross off choices that state a wrong rule, state the right rule for the wrong facts, overstate (\"always,\" \"never\"), or answer a different element.",
+        "- Between two plausible choices, prefer the one whose reason matches the rule's own test."
+      ],
+      "next": "final"
+    },
+    {
+      "id": "final", "phase": "write", "type": "end",
+      "title": "Final check, then stop",
+      "body": [
+        "Before you hand it in:",
+        "- Did I answer the question asked, for every party it names?",
+        "- Did I label every interest after every event?",
+        "- Did I run the recording act for every competing pair?",
+        "- Did I state Indiana's rule wherever the question names Indiana?",
+        "- Did I apply each rule to the specific facts and argue the close elements both ways?",
+        "- Did I end with who owns what, or who can recover what?"
+      ]
+    }
+  ]
+}

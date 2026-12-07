@@ -23,6 +23,8 @@
 //
 //   title: Essay Question Generator
 //   intro: One paragraph shown above the generator.
+//   (optional) description: the page's meta description; sub: the line under "Your prompt will appear here";
+//   always: the "Every answer also" checklist, items separated by ;
 //   ===
 //   name: The Food Truck Lease
 //   time: 45 minutes
@@ -57,7 +59,7 @@ const SRC = path.join(HERE, 'lawlibrary-extras');
 const GROUP = 'Practice Exams';
 // Courses whose extras join an existing orbit ring instead of getting their own (key = the vault folder of that ring).
 // Contracts: the innermost, gold (citrine) ring, next to the study guides.
-const JOIN_RING = { contracts: 'Formal Notes/Study Guides' };
+const JOIN_RING = { contracts: 'Formal Notes/Study Guides', property: 'Formal Notes/Study Guides' };
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
 const inline = (s) => esc(s).replace(/\*([^*\n]+)\*/g, '<em>$1</em>');
@@ -98,7 +100,7 @@ export function parseExam(src, file = 'exam') {
     return q;
   });
   if (!head.title) throw new Error(`${file}: missing "title:"`);
-  return { kind: 'exam', title: head.title, intro: head.intro || '', questions };
+  return { kind: 'exam', title: head.title, intro: head.intro || '', description: head.description || '', questions };
 }
 
 export function renderExam(exam, siblings = []) {
@@ -174,7 +176,8 @@ export function parseEssays(src, file = 'essays') {
     return p;
   });
   if (!head.title) throw new Error(`${file}: missing "title:"`);
-  return { kind: 'essays', title: head.title, intro: head.intro || '', prompts };
+  return { kind: 'essays', title: head.title, intro: head.intro || '', description: head.description || '', sub: head.sub || '',
+    always: head.always ? head.always.split(';').map((x) => x.trim()).filter(Boolean) : null, prompts };
 }
 
 // What every answer needs, whatever the facts (from the course's essay-writing guide).
@@ -194,7 +197,7 @@ export function renderEssays(deck, siblings = []) {
     + `<p>Click <strong>Generate a question</strong> for a fact pattern from a deck of ${n}. Outline and write your answer first, then open <strong>What a strong answer covers</strong> to check every issue you should have hit. The deck won't repeat a prompt until you have seen them all.</p></div></div>`);
   out.push(`<div class="eg" data-total="${n}">`);
   out.push(`<div class="eg-bar"><button type="button" class="eg-gen">Generate a question</button><button type="button" class="eg-prev" disabled>&#8249; Previous</button><span class="eg-count">${n} prompts in the deck</span></div>`);
-  out.push(`<div class="eg-empty"><p>Your prompt will appear here.</p><p class="eg-sub">Each one is a 45-minute practice essay in the style of the course practice essays: a realistic dispute, a call of the question, and an answer key built on the essay-writing guide.</p></div>`);
+  out.push(`<div class="eg-empty"><p>Your prompt will appear here.</p><p class="eg-sub">${deck.sub ? inline(deck.sub) : 'Each one is a 45-minute practice essay in the style of the course practice essays: a realistic dispute, a call of the question, and an answer key built on the essay-writing guide.'}</p></div>`);
   deck.prompts.forEach((p, i) => {
     const facts = p.facts.map((f) => f.kind === 'q' ? `<blockquote><p>${inline(f.text)}</p></blockquote>` : `<p>${inline(f.text)}</p>`).join('');
     const issues = p.issues.map((is) => `<li><div class="eg-it">${inline(is.title)}</div><ul>${is.points.map((pt) => `<li>${inline(pt)}</li>`).join('')}</ul></li>`).join('');
@@ -206,7 +209,7 @@ export function renderEssays(deck, siblings = []) {
       + (p.areas.length ? `<div class="eg-areas">${p.areas.map((a) => `<span class="chip">${esc(a)}</span>`).join('')}</div>` : '')
       + `<ol class="eg-issues">${issues}</ol>`
       + (p.bottom ? `<div class="eg-bottom"><strong>Bottom line.</strong> ${inline(p.bottom)}</div>` : '')
-      + `<div class="eg-always"><div class="eg-it">Every answer also</div><ul>${ALWAYS.map((a) => `<li>${esc(a)}</li>`).join('')}</ul></div>`
+      + `<div class="eg-always"><div class="eg-it">Every answer also</div><ul>${(deck.always || ALWAYS).map((a) => `<li>${esc(a)}</li>`).join('')}</ul></div>`
       + `</details></article>`);
   });
   out.push(`</div>`);
@@ -381,15 +384,15 @@ export function renderFlow(flow, siblings = []) {
 const KINDS = [
   { ext: '.txt', parse: parseExam, render: renderExam, tag: 'practice-exam',
     meta: (e) => ({ type: 'practice exam', coverage: `${e.questions.length} multiple-choice questions` }),
-    desc: (e, course) => `${course.name} practice exam: ${e.questions.length} multiple-choice questions on ${new Set(e.questions.map((q) => q.topic).filter(Boolean)).size} topics.`,
+    desc: (e, course) => e.description || `${course.name} practice exam: ${e.questions.length} multiple-choice questions on ${new Set(e.questions.map((q) => q.topic).filter(Boolean)).size} topics.`,
     count: (e) => `${e.questions.length} questions` },
   { ext: '.essays', parse: parseEssays, render: renderEssays, tag: 'essay-practice',
     meta: (e) => ({ type: 'essay question generator', coverage: `${e.prompts.length} essay prompts with answer keys` }),
-    desc: (e, course) => `${course.name} essay practice: generate one of ${e.prompts.length} essay prompts and check your answer against a list of every issue to hit.`,
+    desc: (e, course) => e.description || `${course.name} essay practice: generate one of ${e.prompts.length} essay prompts and check your answer against a list of every issue to hit.`,
     count: (e) => `${e.prompts.length} prompts` },
   { ext: '.flow.json', parse: parseFlow, render: renderFlow, tag: 'essay-practice',
     meta: (e) => ({ type: 'essay flowchart', coverage: `${e.nodes.length} boxes` }),
-    desc: (e, course) => `${course.name} essay flowchart: a step-by-step path through any essay question, from reading the call to the final check.`,
+    desc: (e, course) => e.description || `${course.name} essay flowchart: a step-by-step path through any essay question, from reading the call to the final check.`,
     count: (e) => `${e.nodes.length} boxes` },
 ];
 const kindOf = (f) => KINDS.find((k) => f.endsWith(k.ext) && !(k.ext === '.txt' && f.endsWith('.flow.json')));

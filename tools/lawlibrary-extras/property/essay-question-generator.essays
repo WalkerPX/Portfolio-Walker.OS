@@ -1,0 +1,502 @@
+title: Essay Question Generator
+intro: Practice hypos built from the six Property units: a realistic dispute, a call of the question, and a list of every issue a strong answer should hit, with the arguments on both sides. Case names are never needed. The final is multiple choice, so use these to practise sorting a long fact pattern into issues; Indiana law applies wherever the facts say so.
+description: Property essay practice: generate one of 16 hypos across all six units and check your answer against every issue a strong answer should hit, with Indiana rules flagged.
+sub: Each one is a 30-to-45-minute Property hypo: a realistic dispute, a call of the question, and an answer key that takes the issues in the order the events happened.
+always: State each rule before you apply it; Take the events in time order and say who holds what after each one; Use Indiana's rule wherever the facts name Indiana; Argue both sides of every close element; End with who owns what, or who can recover what
+===
+name: The Lake Lot Fence
+time: 45 minutes
+areas: Adverse possession; Indiana tax requirement; Tacking; Prescriptive easements
+In 2011, Rita bought a lakefront lot in Indiana. Her deed described the lot by survey, and she paid the property tax bill for it every year. The previous owner told her the old split-rail fence on the north side marked the boundary. In fact, the fence sat 15 feet inside the neighboring lot, owned by Sam, who lived out of state.
+
+Rita mowed up to the fence, planted a vegetable garden in the strip, and built a small dock off the strip's shoreline. In 2016 she sold the lot to her niece, Tess, by a deed that described only the surveyed lot. Tess kept using the strip and the dock exactly as Rita had. Tess also drove across a corner of Sam's remaining land, beyond the fence, to reach a public boat ramp, from 2012 (when she visited her aunt) to the present. Sam gave no one permission.
+
+In 2025, Sam had the land surveyed, learned where the true line was, and told Tess to remove the garden and dock and stop driving across his land.
+? Tess asks whether she owns the strip and whether she can keep driving to the boat ramp. Advise her.
+---
+# Adverse possession: the elements
+- Actual: mowing, a garden and a dock are the kind of use an owner of lakefront land makes.
+- Exclusive: nothing suggests Sam or the public used the strip.
+- Open and notorious: a garden and a dock are visible; a reasonable owner inspecting the land would notice. Sam's absence doesn't matter; the test is what a reasonable owner would see.
+- Adverse: Indiana judges control and intent objectively, by acts. Rita's mistaken belief that the fence was the line doesn't defeat hostility.
+- Continuous: the use was steady from 2011 to 2025, through two possessors.
+# The ten-year period and tacking
+- Indiana's period is ten years. Rita possessed 2011 to 2016 (five years); Tess 2016 to 2025 (nine years).
+- Tacking requires privity: a voluntary transfer between possessors. Rita deeded her lot to Tess and handed over the strip along with it.
+- Sam's argument: the deed described only the surveyed lot, so Rita never transferred the strip. Response: most courts allow tacking where the possessor actually transfers possession of the extra land along with the deeded land, as here.
+- With tacking: 2011 to 2021 completes the period. Without it, Tess alone has about nine years, which is short.
+# Indiana's tax requirement
+- An Indiana adverse possessor must pay the taxes on the land during the period.
+- Rita and Tess paid the bills for the surveyed lot, which didn't cover the strip.
+- Substantial compliance: a claimant who reasonably and in good faith believed she was paying taxes on the disputed land, because she paid on the parcel she thought included it, can satisfy the requirement. The prior owner's statement and the fence support a reasonable belief.
+# Prescriptive easement to the boat ramp
+- Driving over a corner of Sam's land is use, not possession, so the claim is a prescriptive easement.
+- Elements: open, continuous, adverse use for the statutory period. Indiana requires twenty years.
+- Tess has driven across since 2012, about thirteen years. Even tacking Rita's use (if any) wouldn't reach twenty years, and Tess's early use was as a visitor.
+- Result: no prescriptive easement yet. Sam can stop the driving.
+! Tess likely owns the 15-foot strip by adverse possession, tacking Rita's years and relying on substantial compliance with the tax requirement. She has no prescriptive easement to the ramp, because Indiana requires twenty years.
+===
+name: The Estate Sale Finds
+time: 30 minutes
+areas: Lost, mislaid and abandoned property; Finders on private premises; Gifts inter vivos; Gifts causa mortis
+Gwen held an estate sale at her late father's house. Shoppers walked through all the rooms. Hal bought an old desk for $40, with a sign above it reading "Everything as is, contents included." At home he found a hidden drawer holding $6,000 in cash and a diamond ring.
+
+During the sale, another shopper, Ivy, found a gold bracelet on the floor of the front hall, near where many shoppers had been trying on coats. She handed it to Gwen, saying, "Someone must have dropped this." No one claimed it.
+
+Two months before he died, Gwen's father, ill and expecting to die within weeks, handed his neighbor Jay a pocket watch and said, "This is yours if I don't pull through." He then recovered enough to live another five months, and died of the same illness.
+
+Gwen now claims the cash, the ring, the bracelet and the watch.
+? Who is entitled to each item? Discuss.
+---
+# The cash and ring in the desk
+- Abandonment requires intent to give up ownership. The sign shows intent to sell the desk "with contents," but did Gwen intend to give up contents she didn't know existed?
+- Hal's side: "contents included" is a clear statement; he bought the desk and everything in it.
+- Gwen's side: contents means visible contents; hidden cash and jewelry weren't knowingly sold, so they were mislaid by her father and passed to his estate.
+- Likely: the cash and ring belong to the father's estate (Gwen as heir), because no one intended to transfer items no one knew about.
+# The bracelet
+- Lost or mislaid? Found on the floor near where shoppers tried on coats, so likely dropped accidentally: lost.
+- A finder of lost property in a place open to the public prevails over everyone but the true owner.
+- Gwen's side: the sale was in a private home, and owners of private premises usually win.
+- Ivy's side: the home was open to the public for the sale; the bracelet probably belonged to a shopper, not the household.
+- Handing it to Gwen for safekeeping didn't give up Ivy's claim as finder.
+# The watch: gift causa mortis
+- Requirements: made in contemplation of imminent death, present intent, delivery, acceptance.
+- The father handed over the watch while expecting to die within weeks: delivery and intent are clear.
+- Revocation: a gift causa mortis is revoked if the donor survives the peril. Did he? He died of the same illness, but five months later, not within weeks.
+- Jay's side: death from the same illness completes the gift.
+- Gwen's side: he recovered for a meaningful time, so the peril passed and the gift was revoked.
+# Was it a completed inter vivos gift instead?
+- "Yours if I don't pull through" makes the gift conditional on death, so it isn't an unconditional present gift.
+! The desk contents likely go to the estate, the bracelet likely goes to Ivy as finder of lost property, and the watch turns on whether the father survived the peril; the better view is that dying of the same illness completed the gift to Jay.
+===
+name: The Farm Will
+time: 45 minutes
+areas: Life estates; Vested remainders; Waste; Forced sale; Conveyance of future interests
+Ted died in 2018. His will left "my farm to my wife Ann for life, then to my children Ben and Cara." Ann moved to town and rented the farmhouse to tenants. In 2020 she let a gravel company open the first gravel pit ever dug on the farm, and she kept the $30,000 in royalties. She has paid no property taxes since 2022, and the barn roof has collapsed.
+
+In 2021, Ben died. His will left everything to his partner, Dev. In 2023, Cara sold "all my interest in the farm" to a neighbor, Neil, for $50,000.
+
+Ann, now 80, says the farm costs more in upkeep and taxes than it brings in. She wants it sold and the proceeds invested so she can live on the income. Dev and Neil refuse.
+? Identify each party's current interest in the farm and advise Dev and Neil on their rights against Ann. Can Ann force a sale?
+---
+# Interests created by the will
+- Ann: a life estate.
+- Ben and Cara: a vested remainder in fee simple, as tenants in common. They were living, ascertained, and their interest had no condition precedent.
+- No survival condition: the will doesn't require Ben or Cara to outlive Ann.
+# Effect of Ben's death and Cara's sale
+- Ben's vested remainder didn't end at his death; it passed under his will to Dev.
+- Future interests are transferable. Cara's sale to Neil passed her half of the remainder.
+- Current state: Ann has a life estate; Dev and Neil each hold a one-half vested remainder as tenants in common.
+# Voluntary waste: the gravel pit
+- A life tenant may not consume the land itself. Under the open-mines doctrine, she may continue mines or pits open when her estate began, but not open new ones.
+- No pit existed when Ann's estate began, so opening one is voluntary waste.
+- Remedy: Dev and Neil can enjoin further digging and recover the royalties or the damage to the land.
+- Ann's side: the will gave her the farm's income. Response: royalties from depleting the land are principal, not income.
+# Permissive waste: taxes and repairs
+- A life tenant must pay current property taxes (up to the income the land produces) and make ordinary repairs.
+- Ann has rental income and royalties but has paid no taxes since 2022 and let the barn roof collapse.
+- Remedy: Dev and Neil can sue to compel payment and repairs, or recover damages; they may pay the taxes to prevent a tax sale and seek reimbursement.
+# Can Ann force a sale?
+- A life tenant can sell only her own life estate. But a court of equity may order a sale of the fee when necessary to protect the interests of both the life tenant and the remaindermen.
+- Ann's side: the farm loses money, she can't afford basic needs, and its value is eroding.
+- Remaindermen's side: the land may be appreciating; Ann's own waste caused some of the loss; a sale isn't necessary to protect their interests.
+- If a sale is ordered, the proceeds are split by the value of the life estate and the remainder.
+! Ann has a life estate; Dev and Neil each hold half of the vested remainder. Ann committed voluntary waste with the gravel pit and permissive waste by not paying taxes or repairing, and Dev and Neil can sue for both. A forced sale is possible only if a court finds it necessary to protect everyone, which the waste and appreciation arguments make doubtful.
+===
+name: The Church Parcels
+time: 45 minutes
+areas: Fee simple determinable; Fee simple subject to condition subsequent; Statements of purpose; Adverse possession after a defeasible fee ends
+In 1960, Olga conveyed two adjoining parcels to Grace Church. The deed to Parcel 1 read "to Grace Church so long as the land is used for worship services." The deed to Parcel 2 read "to Grace Church for use as a church school, but if the land is not so used, Olga or her heirs may re-enter and retake it." The deed to Parcel 3, a separate field, read "to Grace Church, for a parking lot for the church."
+
+Olga died in 1990, leaving everything to her son Paul. In 2012, the church stopped holding services and closed the school. It kept the buildings locked, mowed the grounds, and paid the utility bills. Paul learned of the closure in 2013 but did nothing.
+
+In 2025, the church contracted to sell all three parcels to a developer. Paul now claims all three. Assume the jurisdiction's adverse possession period is ten years and it has no tax-payment requirement.
+? Who owns each parcel? Discuss.
+---
+# Parcel 1: fee simple determinable
+- "So long as" is durational language: a fee simple determinable, with Olga keeping a possibility of reverter, which passed to Paul.
+- When worship services stopped in 2012, the church's estate ended automatically and title vested in Paul. No action by Paul was needed.
+# Parcel 1: can the church have regained title by adverse possession?
+- From 2012 the church was a possessor of Paul's land without permission; its possession became adverse when its estate ended.
+- Elements: actual (mowing, maintenance), exclusive, open (Paul knew in 2013), continuous, for ten years, 2012 to 2022.
+- Paul's side: locked, unused buildings and mowing are thin evidence of possession, and the church's continued presence looked like the same use as before, so it didn't put him on notice of a hostile claim.
+- Church's side: it acted as owner of a closed church would, keeping and maintaining the property.
+# Parcel 2: fee simple subject to condition subsequent
+- "But if ... may re-enter" is conditional language with a right of entry, passed to Paul.
+- Breach (closing the school) didn't end the estate. It continues until Paul exercises the right of entry.
+- Paul hasn't acted. Many states require the right to be exercised within a reasonable time or the adverse possession period after breach; a twelve-year delay may bar it, or be treated as a waiver.
+- If the right of entry is still alive, Paul can retake the land before the sale closes.
+# Parcel 3: statement of purpose
+- "For a parking lot" states a purpose without words of duration or condition.
+- Courts disfavor forfeitures and usually read a bare statement of purpose as a fee simple absolute.
+- The church owns Parcel 3 outright and can sell it.
+! Parcel 3 belongs to the church. Parcel 1 reverted to Paul automatically in 2012, unless the church's possession since then ripened into title in 2022, which is arguable. Parcel 2 stays the church's unless Paul's right of entry survives his long delay.
+===
+name: The Inherited Duplex
+time: 45 minutes
+areas: Joint tenancy; Severance; Mortgages by a joint tenant; Ouster; Accounting for rents; Partition
+In Indiana, Mom deeded a duplex "to my children Ava, Ben and Cal as joint tenants with right of survivorship." Ava lives in the upstairs unit. She rents the downstairs unit to a tenant for $1,200 a month and keeps all the rent. She also paid $9,000 for a new roof and $4,000 in property taxes.
+
+In 2023, Ben mortgaged "his interest" to a bank to secure a $40,000 loan, without telling the others. In 2024, Cal deeded "my one-third interest" to his friend Dee. Dee asked Ava for a key so she could move into the downstairs unit when it was free. Ava refused, saying, "This is a family house."
+
+In 2025, Ben died with the bank loan unpaid. His will leaves everything to his wife, Eve.
+? Who owns the duplex and in what shares? What claims do the owners have against one another, and how can the dispute be ended?
+---
+# The original estate
+- The deed expressly created a joint tenancy, and the four unities (time, title, interest, possession) were present.
+# Ben's mortgage
+- Indiana is a lien-theory state: a mortgage is a lien, not a transfer of title, so it doesn't sever the joint tenancy.
+- When Ben died, his interest ended and the survivors took it. The bank's lien, attached only to Ben's interest, ended too.
+- Bank's side: it relied on Ben's interest; in a title-theory state the mortgage would have severed. Indiana's rule controls.
+- Eve takes nothing, because Ben's interest passed by survivorship, not by his will.
+# Cal's deed to Dee
+- A conveyance by one joint tenant severs as to that share. Dee holds one-third as a tenant in common.
+- Ava and Ben remained joint tenants of two-thirds until Ben's death, when Ava took his share by survivorship.
+- Result: Ava two-thirds, Dee one-third, as tenants in common.
+# Rents and ouster
+- A co-tenant in possession owes no rent for her own use unless she ousts the others. Refusing Dee's request for access is likely ouster, so Ava owes Dee a share of the fair rental value from that point.
+- Rent from third parties must be shared: Ava must account for the $1,200 a month in proportion to the shares, net of expenses.
+# Contributions and credits
+- Property taxes: co-tenants must contribute their shares; Ava can get credit for the $4,000.
+- The roof: repairs generally aren't recoverable by contribution, though they may be credited in an accounting or at partition. A new roof is arguably a necessary repair rather than an improvement.
+# Ending the dispute
+- Any co-tenant may seek partition. Partition in kind is preferred; a duplex might be divided by unit, but unequal shares (two-thirds and one-third) make that hard.
+- Partition by sale, with an accounting for rents, taxes and the roof from the proceeds.
+! Ava owns two-thirds and Dee one-third, as tenants in common, free of Ben's mortgage; Eve and the bank take nothing. Ava must account to Dee for the outside rent and for fair rental value after the ouster, with credit for taxes and possibly the roof. Partition, probably by sale with an accounting, ends the dispute.
+===
+name: The Lake House and the Divorce
+time: 30 minutes
+areas: Tenancy by the entirety; Creditors of one spouse; Unilateral transfer; Indiana divorce
+Hugo and Wynn, married, bought a lake house in Indiana in 2015, taking title "to Hugo and Wynn, husband and wife." In 2022, Hugo's business failed, leaving him personally owing a supplier $150,000; Wynn had no part in the business. The supplier won a judgment against Hugo alone and seeks to have the lake house sold.
+
+In 2023, without telling Wynn, Hugo signed a deed purporting to convey "my half of the lake house" to his brother, Ivan, to keep it away from the supplier.
+
+In 2024, Hugo and Wynn began divorce proceedings. Hugo also inherited a $400,000 rental property from his father during the marriage, titled in his name alone. Wynn wants a share of everything.
+? Advise Wynn on the supplier's claim, on Ivan's deed and on how the property will be divided in the divorce.
+---
+# How the lake house is held
+- In Indiana, a conveyance to spouses creates a tenancy by the entirety, unless the deed says otherwise.
+- Each spouse holds the whole as a unit, with survivorship.
+# The supplier's claim
+- A creditor of only one spouse can't reach entireties property while both spouses are alive and married.
+- The debt is Hugo's alone. The supplier can't force a sale now.
+- Supplier's argument: after divorce, the tenancy becomes a tenancy in common, and Hugo's half can be reached then.
+# Ivan's deed
+- One spouse can't convey or encumber entireties property alone. Hugo's deed passed nothing that affects Wynn.
+- Even if the deed had some effect on Hugo's interest, a transfer made to avoid a creditor could be set aside as fraudulent.
+# Divorce: the lake house
+- Divorce ends the tenancy by the entirety; the spouses hold as tenants in common unless the court divides the property.
+- Indiana puts all property in the marital estate and presumes an equal division.
+# Divorce: the inherited rental
+- Indiana's one-pot rule includes inherited property in the marital estate, despite title in Hugo's name.
+- Hugo's argument: property acquired by inheritance is a statutory reason to divide unequally in his favor.
+- Wynn's argument: the presumption is equal division, and the court should weigh all factors, including her contributions and economic circumstances.
+! The supplier can't reach the lake house while the marriage lasts, and Ivan's deed is ineffective against Wynn. In the divorce, both the lake house and the inherited rental go into the marital pot, presumed to be divided equally, though Hugo can argue for an unequal division of the inherited property.
+===
+name: The Student Apartment
+time: 45 minutes
+areas: Periodic tenancies; Implied warranty of habitability; Indiana tenant remedies; Security deposits; Self-help eviction; Retaliation
+In August, Zoe rented an apartment in Indiana from Lou under an oral agreement: $900 a month, paid on the first of each month, with a $1,200 security deposit. In November the heat stopped working. Zoe called and texted Lou six times over three weeks; he never responded. Zoe reported the problem to the city housing inspector, who cited Lou. The next day, Lou gave Zoe written notice that her tenancy would end on December 31.
+
+Zoe paid no rent for December, saying the apartment was unlivable. On December 20, while she was away, Lou changed the locks and put her belongings in the hallway. Zoe moved in with a friend. Three months later, Lou had still not returned any of her deposit or sent her anything in writing, although Zoe had given him her new address.
+? What claims does Zoe have against Lou, and what can Lou recover from her?
+---
+# The tenancy
+- An oral lease with monthly rent and no end date is a month-to-month periodic tenancy. A lease of this length needs no writing.
+- It ends on notice of one full period, effective at the end of a period. Notice given in late November for December 31 is timely, unless it is retaliatory.
+# Habitability
+- The implied warranty of habitability (and Indiana's landlord-tenant statute) requires the landlord to deliver and maintain the premises in a safe, habitable condition, including heat.
+- Zoe gave notice and Lou failed to repair within a reasonable time. Indiana's statute requires notice and a reasonable time before the tenant sues.
+- Rent withholding: Indiana's statute provides damages and injunctive relief, not rent withholding, so Zoe's December nonpayment is risky; Lou can claim the rent, and Zoe can offset her damages from the loss of heat.
+# Retaliation
+- Lou's notice came the day after the city cited him, following Zoe's complaint. That timing strongly supports retaliation.
+- Retaliatory termination is a defense to eviction, so Lou's December 31 termination may be unenforceable.
+- Lou's side: he can end a periodic tenancy without cause. Response: not in retaliation for a code complaint.
+# The lockout
+- Indiana bars residential landlords from self-help: changing locks or removing belongings is prohibited even when rent is unpaid.
+- Zoe can recover damages for the illegal lockout, along with any statutory remedies and attorney's fees.
+# The security deposit
+- Indiana requires the landlord to return the deposit, or send an itemized list of damages, within 45 days after the tenancy ends and the tenant gives a forwarding address.
+- Lou sent nothing in three months. Zoe can recover the whole deposit plus reasonable attorney's fees. He may still be able to sue separately for unpaid rent, but not keep the deposit for damages.
+# Lou's claims
+- December rent: $900, offset by the reduced value of an apartment without heat.
+! Zoe has strong claims for breach of habitability, for the illegal lockout and for the full deposit plus fees, plus a retaliation defense. Lou's claim is limited to December's rent, reduced for the lack of heat.
+===
+name: The Bakery Lease
+time: 45 minutes
+areas: Assignment and sublease; Consent clauses; Liability after transfer; Constructive eviction; Abandonment and mitigation
+Bea leased a storefront in a strip mall from Lars for five years, from 2022, at $3,000 a month. The lease said, "Tenant shall not assign or sublet without Landlord's written consent." The jurisdiction requires landlords to act reasonably in withholding consent.
+
+In 2024, Bea asked Lars to consent to assigning the lease to a well-financed bakery chain. Lars refused unless the chain paid $3,800 a month. Bea then "sublet" the store to Cy, a local baker, "for the remainder of the term, except the last month." Cy took possession. Lars knew Cy was there and accepted three rent checks from him.
+
+In 2025, Lars leased the unit next door to a karaoke bar whose lease limited noise. The bar's music made Cy's late-night business impossible. Cy complained to Lars, who did nothing. Two weeks later Cy moved out and stopped paying. Lars left the store empty for six months and refused two applicants, then sued Bea and Cy for all unpaid rent.
+? Analyze the liability of Bea and Cy to Lars, and any defenses they have.
+---
+# Assignment or sublease?
+- Bea kept the last month of the term, so she retained a reversion: under the traditional test this is a sublease, whatever it is called.
+- Some courts look to the parties' intent; the label "sublet" and the retained month support a sublease either way.
+- Consequence: Cy isn't in privity of estate with Lars, so Lars can't sue Cy directly for rent unless Cy assumed the lease.
+# The consent clause
+- Lars's demand for higher rent isn't a commercially reasonable ground for refusing consent to a well-financed assignee.
+- Bea could have sued for a declaration or damages for unreasonable refusal.
+- Was the sublease to Cy a breach? Lars knowingly accepted rent from Cy, which likely waives the objection.
+# Bea's continuing liability
+- Bea remains liable to Lars on her promise to pay rent (privity of contract) for the whole term.
+# Constructive eviction
+- Covenant of quiet enjoyment: substantial interference caused by the landlord, including by tenants the landlord can control. The bar's lease limited noise, so Lars could have stopped it.
+- Notice and failure to fix: Cy complained and Lars did nothing.
+- Leaving within a reasonable time: Cy left two weeks later.
+- Who can raise it? Cy as Bea's subtenant, and Bea, whose own tenancy suffered the interference through her subtenant.
+- If constructive eviction is established, rent stops from the date of abandonment.
+# Mitigation
+- If the jurisdiction requires mitigation, Lars had to make reasonable efforts to relet. Leaving the store empty for six months and refusing two applicants falls short.
+- Damages would be reduced by the rent reasonable efforts would have produced.
+! Cy is a subtenant, not liable directly to Lars. Bea remains liable on her contract, but she has a strong constructive eviction defense based on the bar Lars could control, and in any case Lars's failure to mitigate cuts his recovery.
+===
+name: The Rental Listing
+time: 30 minutes
+areas: Fair Housing Act; Owner-occupied exemption; Discriminatory advertising; Familial status; Reasonable accommodation; Steering
+Mae owns a four-unit building and lives in one unit. She posted online: "Quiet building, perfect for professionals. No kids. No pets." A couple with a two-year-old applied and Mae turned them down, telling them, "I just don't want kids here."
+
+Another applicant, Rob, who uses a wheelchair, asked Mae to let him install a ramp at the building's side entrance at his own expense, and to let him keep a trained service dog. Mae refused both, citing the "no pets" rule and saying the ramp would look bad.
+
+Mae later listed a different property she owns, a single-family rental house, with a real estate agent. The agent showed the house only to white applicants and told a Black applicant that "you'd be more comfortable" in another neighborhood.
+? Discuss the Fair Housing Act claims against Mae and the agent.
+---
+# The owner-occupied exemption
+- The Act exempts rentals in a building of four units or fewer if the owner lives in one of them.
+- Mae's building qualifies, so her selection of tenants in that building is generally exempt from the Act (state or local law may still apply).
+# The advertisement
+- The exemption doesn't cover discriminatory statements or ads. "No kids" states a preference based on familial status, a protected class.
+- "Perfect for professionals" is weaker on its own but reinforces the message.
+- Mae is liable for the ad even though her selection decisions are exempt.
+# Turning away the family
+- Familial status covers households with children under 18. The refusal is discrimination on its face.
+- Because of the exemption, the refusal itself may not violate the Act, though Mae's statement to them is another discriminatory statement.
+# Rob's requests
+- Disability: the Act requires landlords to permit reasonable modifications at the tenant's expense, and to make reasonable accommodations in rules.
+- The ramp is a reasonable modification Rob offered to pay for; looks aren't a valid reason to refuse.
+- The service dog is a reasonable accommodation to the no-pets rule.
+- But Mae's building is exempt from the Act's selection rules. Do the disability provisions reach exempt owners? The exemption covers the rental decision, so Rob's federal claim against Mae is weak, though state law may differ.
+# The agent and the house
+- The exemption doesn't apply when the owner uses a real estate agent, and a single-family rental through a broker is covered.
+- Showing only to white applicants and steering a Black applicant elsewhere is steering, which the Act prohibits.
+- Mae may also be liable for her agent's discrimination.
+! Mae is liable for the "no kids" ad despite the small-building exemption, but her tenant selection in that building is likely exempt. The agent's steering on the single-family house violates the Act, and Mae may share that liability.
+===
+name: The Craftsman Bungalow
+time: 45 minutes
+areas: Statute of frauds; Disclosure and concealment; Risk of loss; Equitable conversion; Liquidated damages
+Sela agreed by email to sell her bungalow to Finn for $300,000. Her email listed the address, the price and a closing date of June 30, and ended "Thanks, Sela." Finn replied, "Agreed," and wired a $30,000 deposit. A follow-up email from Sela said the deposit was "nonrefundable, as liquidated damages if you back out."
+
+Before listing the house, Sela had repainted the basement walls to cover water stains from repeated flooding. Finn's inspector saw fresh paint but no stains. The email said nothing about risk of loss, and Sela stayed in the house until closing.
+
+On June 1, a storm caused a tree to fall on the house, doing $80,000 of damage. Sela's insurer will pay her $80,000. Finn wants out and wants his deposit back. Sela says the deal is binding and Finn must close. She would also resell for at least $290,000 if Finn backs out.
+? Advise Finn on whether he must close and what happens to his deposit. Consider two versions of the law: equitable conversion, and the Uniform Vendor and Purchaser Risk Act.
+---
+# Statute of frauds
+- A contract for the sale of land must be evidenced by a writing signed by the party to be charged, with the essential terms.
+- Sela's email has the parties, the property, the price and a closing date, and "Thanks, Sela" can be an electronic signature.
+- Against Finn: his reply "Agreed" is a signed writing incorporating Sela's terms. So the contract is likely enforceable against both.
+# Risk of loss: equitable conversion
+- Under equitable conversion, once the contract is signed the buyer bears the risk of loss, even before closing.
+- Finn would have to close and pay $300,000 for a damaged house.
+- But most courts give the buyer credit for the seller's insurance proceeds, so Finn would receive the $80,000 or a price reduction.
+# Risk of loss: the Uniform Act
+- Under the Uniform Act, unless the contract says otherwise, the risk stays with the seller until legal title or possession passes.
+- Sela still had possession, so Finn can rescind and recover his deposit (if the damage is material, as $80,000 likely is).
+# Concealment
+- Painting over flood stains is active concealment of a known material defect, which is fraud even where sellers have no general duty to disclose.
+- Finn can rescind for fraud and recover his deposit, or close and recover damages. This works under either risk rule.
+- Sela's side: Finn's inspector saw fresh paint and should have asked. Response: concealment defeats the inspection defense.
+# The deposit as liquidated damages
+- The deposit term came in a later email. Did Finn agree to it? If not, it isn't part of the contract.
+- If agreed, a 10% deposit is generally a reasonable forecast of damages and is enforceable even if actual damages are smaller (here about $10,000 on resale).
+- If Finn rescinds for fraud or under the Uniform Act, he isn't in breach and the clause doesn't apply.
+! The email contract likely satisfies the statute of frauds. Finn's best ground for getting out is Sela's concealment of the flooding, which lets him rescind and recover the deposit under either risk rule. Under the Uniform Act he could also rescind for the storm damage; under equitable conversion he'd bear the loss but get credit for the insurance proceeds.
+===
+name: The Double Sale
+time: 45 minutes
+areas: Recording acts; Bona fide purchasers; Inquiry notice; Donees; Shelter rule; Wild deeds
+In Indiana, Otto owned Blackacre. On March 1, he sold it to Ana for value. Ana didn't record, but she put a camper on the land and stayed there on weekends.
+
+On March 10, Otto sold Blackacre to Bo for value. Bo never visited the land. He recorded on March 12. On March 15, Ana recorded.
+
+On April 1, Bo deeded Blackacre to his daughter Cat as a gift. Cat recorded immediately.
+
+Separately, Ana had earlier received a deed to Whiteacre from Max, who had bought it from Otto but never recorded his deed from Otto. Ana recorded her deed from Max. Later, Otto sold Whiteacre to Dex, who paid value, searched the records under Otto's name and recorded.
+? Who owns Blackacre, and who owns Whiteacre?
+---
+# Blackacre: the starting point
+- At common law, first in time wins: Otto conveyed to Ana first, so Bo took nothing unless the recording act protects him.
+# Is Bo a bona fide purchaser?
+- Bo paid value and had no actual notice.
+- Inquiry notice: possession by someone other than the seller puts a buyer on inquiry. Ana's camper and weekend stays are visible possession.
+- Bo's side: occasional weekend camping isn't clear possession; a camper looks temporary.
+- Ana's side: a reasonable buyer would inspect the land and ask who was living there. Bo never visited.
+# Indiana's race-notice statute
+- A later purchaser prevails only if she takes without notice and records first.
+- Bo recorded March 12, before Ana's March 15. So Bo wins if he lacked notice, and loses if inquiry notice applies.
+# Cat
+- Cat is a donee, not a purchaser for value, so the recording act doesn't protect her on her own.
+- Shelter rule: if Bo was a protected BFP, Cat, as his grantee, takes his protected title even though she paid nothing.
+- If Bo wasn't protected (because of inquiry notice), Cat gets nothing better, and Ana owns Blackacre.
+# Whiteacre: wild deed
+- Max never recorded his deed from Otto, so Ana's recorded deed from Max is outside the chain of title: a searcher under Otto's name can't find it.
+- A wild deed doesn't give constructive notice. Dex paid value, had no notice and recorded, so Dex prevails under the race-notice statute.
+- Ana's remedy is against Max, on any covenants in her deed.
+! Blackacre turns on inquiry notice: if Ana's camper put Bo on notice, Ana owns it; if not, Bo was protected and Cat takes through the shelter rule. Dex owns Whiteacre, because Ana's deed was a wild deed outside Otto's chain of title.
+===
+name: The Warranty Deed Chain
+time: 30 minutes
+areas: Deed delivery; Present and future covenants; Remote grantees; Estoppel by deed; Quitclaim deeds
+In 2012, Gus gave a general warranty deed to Lot 9 to Hana for $100,000. In fact, Gus owned only the eastern half. The western half belonged to Nate, to whom its former owner, Ivo, had deeded it in 2010; Nate recorded his deed but never visited the land. A recorded utility easement also crossed the lot.
+
+In 2015, Hana sold Lot 9 to Jo by a quitclaim deed. In 2018, Gus paid Ivo $5,000 for a quitclaim deed to the western half. In 2024, Nate evicted Jo from the western half.
+
+Separately, before he died, Gus signed a deed giving his cabin to his son and handed it to his lawyer with instructions to deliver it at Gus's death, saying, "I can always change my mind." The lawyer delivered it after Gus died.
+
+The statute of limitations for deed covenants is ten years.
+? What claims does Jo have against Gus's estate? Who owns the cabin?
+---
+# Present covenants
+- Seisin, right to convey, and against encumbrances are present covenants, breached at delivery in 2012.
+- Gus didn't own the western half (seisin and right to convey), and the easement was an encumbrance.
+- These claims belonged to Hana, didn't run to Jo in most states, and the ten years ran in 2022. Jo can't use them.
+# Future covenants
+- Warranty and quiet enjoyment are breached only at eviction, and they run with the land to remote grantees.
+- Jo was evicted in 2024 by Nate, who held paramount title, so the claim is timely.
+- The quitclaim from Hana to Jo doesn't cut off the warranty Gus gave Hana; the covenant runs with the land.
+- Damages are typically capped at what Gus received: here, a share of the $100,000 for the western half.
+# Estoppel by deed
+- When Gus acquired the western half in 2018, his after-acquired title would pass automatically to his warranty grantee's successor.
+- But Ivo had already conveyed to Nate in 2010, so Ivo's quitclaim gave Gus nothing, and there was no after-acquired title to pass.
+# The cabin: delivery
+- Delivery requires intent to make the deed presently effective. A deed given to a third party to deliver at death can work only if the grantor gives up all control.
+- "I can always change my mind" shows Gus kept control, so the lawyer was his agent and there was no delivery during his life.
+- An undelivered deed is ineffective; the cabin passes under Gus's will or by intestacy.
+! Jo's claim against Gus's estate is on the covenant of warranty, which ran to him and was breached at his 2024 eviction; the present covenants are unavailable and time-barred. The cabin deed was never delivered, so the cabin passes through Gus's estate.
+===
+name: The Foreclosure
+time: 45 minutes
+areas: Lien theory; Assumption and taking subject to; Due-on-sale clauses; Foreclosure priorities; Deficiency judgments; Equity of redemption
+In Indiana, Pia bought a house in 2019 with a $200,000 loan from First Bank, secured by a recorded mortgage containing a due-on-sale clause. In 2021 she took a $30,000 home-equity loan from Second Bank, secured by a second recorded mortgage.
+
+In 2023, Pia sold the house to Quin. Quin took "subject to" First Bank's mortgage and expressly "assumed and agreed to pay" Second Bank's loan. First Bank learned of the sale and did nothing for a year.
+
+In 2025, Quin stopped paying both loans. First Bank sued to foreclose, joining Second Bank. Before the sale, Quin's mother offered to pay First Bank everything due on its loan; First Bank refused, wanting to sell. At the sale, the house brought $190,000. First Bank was owed $195,000 and Second Bank $28,000.
+? Analyze each party's rights and liabilities.
+---
+# The nature of the mortgage
+- Indiana is a lien-theory state with judicial foreclosure: the mortgagee has a lien, not title, and must foreclose through the courts.
+# The due-on-sale clause
+- The sale to Quin triggered the clause, and such clauses are generally enforceable.
+- First Bank could have accelerated in 2023. Did its year of inaction waive the right? Arguably, but the question is now moot because Quin defaulted.
+# Equity of redemption
+- Before a foreclosure sale, the borrower (or her successor) may pay the full amount due and redeem.
+- Quin's mother's offer to pay everything due on First Bank's loan, if made for Quin, was a valid tender; First Bank had to accept it.
+- If the tender was valid, the sale should not have gone forward, and Quin may be able to set it aside.
+# Distribution of the proceeds
+- Proceeds go first to the foreclosing senior lender, then to junior lienholders in order, then to the owner.
+- $190,000 goes to First Bank, leaving it $5,000 short. Second Bank gets nothing; its lien is wiped out by the senior foreclosure.
+# Deficiency liability
+- Indiana allows deficiency judgments.
+- First Bank's $5,000: Pia, as the original borrower, remains personally liable. Quin took subject to First Bank's mortgage and isn't personally liable.
+- Second Bank's $28,000: Quin assumed, so he is personally liable. Pia also remains liable as original borrower, as a surety, with a right to recover from Quin if she pays.
+! If the mother's tender was valid, Quin can challenge the sale as having cut off his right to redeem. Otherwise First Bank takes the $190,000 and can pursue Pia, not Quin, for the $5,000 shortfall; Second Bank, wiped out, can sue Quin (who assumed) or Pia for its $28,000.
+===
+name: The Landlocked Cabin
+time: 45 minutes
+areas: Easement by necessity; Easement implied from prior use; Prescriptive easements; Scope; Termination
+In 1995, Ruth owned a 100-acre tract in Indiana with a cabin in the back and a gravel drive from the cabin across the front acreage to the county road. She also had a buried water line running from a well on the front acreage to the cabin, marked by a visible pump house. In 2000, she sold the back 20 acres with the cabin to Sid, keeping the front 80. The deed mentioned neither the drive nor the water line. The back 20 acres had no other access to a public road.
+
+Sid used the drive and the water line. From 2001 on, Sid also hiked a footpath across a third neighbor's land, Tia's, to reach a lake, without asking. In 2023, Sid opened a campground on his land and began sending campers' cars down the drive and hikers down the footpath to the lake.
+
+In 2024, the county built a new road along the back of Sid's land. Ruth's successor, Uma, and Tia now want all use of their land stopped.
+? Advise Sid on his rights to the drive, the water line and the footpath.
+---
+# The drive: easement by necessity
+- Requirements: common ownership, then severance leaving one parcel without access, with strict necessity at the time.
+- In 2000 the back 20 acres was landlocked, so an easement by necessity arose over Ruth's remaining land.
+- Termination: an easement by necessity ends when the necessity ends. The 2024 county road gives Sid access, so this easement ends.
+# The drive: easement implied from prior use
+- Requirements: common ownership, a use apparent and continuous before severance, and reasonable necessity at severance.
+- Ruth used the gravel drive to reach the cabin before the sale; the drive was visible.
+- An implied-from-prior-use easement doesn't end just because a new road is built, so the drive may survive on this theory.
+- Uma's side: once other access exists, the drive is no longer reasonably necessary. Response: necessity is measured at severance.
+# The water line
+- Implied from prior use: the line served the cabin before severance; the pump house made the buried line apparent; water is reasonably necessary.
+- The new road doesn't affect it. Sid likely keeps the water line.
+# The footpath: prescriptive easement
+- Open, continuous, adverse use without permission for the statutory period. Indiana requires twenty years.
+- Sid hiked from 2001: twenty years ran in 2021, before Tia objected. Sid likely has a prescriptive easement.
+# Scope and the campground
+- The drive: an implied easement may accommodate normal development of the dominant land, but a commercial campground's car traffic is arguably a change in kind that overburdens it.
+- The footpath: a prescriptive easement is limited to the use during the prescriptive period. Sid's personal hiking doesn't establish a right to send campground guests.
+- Remedy: an injunction against the excess use, not termination of the easements.
+! The easement by necessity ended with the new road, but Sid likely keeps the drive as an easement implied from prior use and the water line on the same theory. He has a prescriptive easement for the footpath. Uma and Tia can likely stop the campground traffic as beyond the scope of the easements.
+===
+name: The Subdivision Rules
+time: 45 minutes
+areas: Real covenants; Equitable servitudes; Common scheme; Common interest communities; Changed conditions; Racially restrictive covenants
+In 1950 a developer platted Maple Grove, 60 lots, and sold 58 of them by deeds restricting each to "one single-family dwelling," following a plan advertised in its sales brochure. The deeds also contained a covenant, now unenforceable, barring sale to non-white buyers. Lots 59 and 60, sold last, have no restrictions in their deeds.
+
+In 1990 the owners formed a homeowners association under a recorded declaration requiring annual dues for street lights and a park. In 2024 the HOA board, without amending the declaration, adopted a rule banning all rentals shorter than 90 days.
+
+Wes recently bought Lot 60 and plans a four-unit apartment building. Every house in Maple Grove is a single-family home. Xena owns Lot 12, rents her house on a short-term rental site, and has stopped paying dues because "I never agreed to them." A highway was built along Maple Grove's edge in 2010, and the lots next to it have lost value.
+? Advise the HOA on whether it can stop Wes's building, collect Xena's dues and enforce the rental rule. Can the highway-side owners get out of the single-family restriction?
+---
+# Wes and Lot 60: implied reciprocal servitude
+- A restriction can be implied on a lot whose deed omits it if the developer sold under a common scheme and the buyer had notice.
+- Common scheme: 58 of 60 lots restricted under an advertised plan.
+- Notice: no restriction in Wes's own deed, but the uniform single-family character of the neighborhood gives inquiry notice, and the restricted deeds of neighboring lots from the same developer may give record notice.
+- Wes's side: the developer chose not to restrict the last lots, showing the scheme didn't include them.
+- Remedy: an injunction, enforcing the restriction as an equitable servitude.
+# Xena's dues
+- An affirmative covenant to pay dues for shared facilities touches and concerns the land.
+- The recorded declaration gives notice and binds successors; Xena needn't have personally agreed.
+- For damages (a money judgment for dues), the covenant must run at law, which needs privity; the declaration and the chain of deeds usually satisfy this, and many states enforce dues by a lien anyway.
+# The short-term rental rule
+- Restrictions in the recorded declaration are presumed valid. Rules adopted by the board alone are tested for reasonableness.
+- The HOA's side: short-term rentals bring traffic, noise and strangers, and the rule protects the residential character.
+- Xena's side: the declaration says nothing about rentals; a board-made ban on a use owners relied on goes beyond the board's authority.
+# Changed conditions
+- A restriction ends for changed conditions only when the change makes it impossible to achieve the restriction's purpose.
+- The highway is at the edge; the rest of the neighborhood still benefits from the single-family restriction.
+- The highway-side owners' best argument: their lots no longer get the benefit, so enforcement is inequitable as to them. Courts usually refuse to end the restriction for edge lots, because that would erode it for the rest.
+# The racial covenant
+- Courts won't enforce racially restrictive covenants (judicial enforcement is state action and violates equal protection), and the Fair Housing Act makes them illegal.
+! The HOA can likely enjoin Wes's apartment building under a common-scheme servitude and collect Xena's dues under the recorded declaration. The board-made rental rule is vulnerable unless it is reasonable or added to the declaration. The highway-side owners probably can't escape the restriction. The racial covenant is void.
+===
+name: The Corner Store and the Wetlands
+time: 45 minutes
+areas: Nonconforming uses; Variances; Spot zoning; Takings; Exactions
+Yara has run a corner store since 1980. In 2000 the town rezoned her block residential, making the store a nonconforming use. In 2024 she applied to add a gas pump and double the store's size. The board denied it. She then asked the town council to rezone just her lot commercial; the council did, over neighbors' objections, though the comprehensive plan calls for the block to stay residential.
+
+Yara also owns 50 acres outside town that she bought in 2015, when the land was zoned for a subdivision, planning to build 40 homes. In 2023, the state classified 45 of the acres as protected wetland, barring all building there. Yara can still build 5 homes on the other 5 acres. Her land's value fell from $2 million to $500,000.
+
+When Yara applied for a permit to build the 5 homes, the county required her to deed a 30-foot strip along the road for a future public bike trail. The county made no findings about the homes' effect on traffic or recreation.
+? Advise Yara on the store expansion, the rezoning, the wetlands rule and the bike-trail condition.
+---
+# The nonconforming use
+- A nonconforming use may continue but not expand or change into a different use.
+- Adding a gas pump and doubling the size is an expansion, so the board properly denied it.
+- A use variance would require unnecessary hardship unique to the land, not self-created. Yara wants to expand a business, which is unlikely to qualify.
+# The rezoning: spot zoning
+- Spot zoning singles out a small parcel for a use inconsistent with its surroundings and the comprehensive plan, mainly to benefit its owner.
+- One lot, rezoned at the owner's request, contrary to the plan: the neighbors have a strong challenge.
+- Yara's side: the store has been there since 1980, and the rezoning recognizes an existing use that serves the neighborhood.
+# The wetlands rule: categorical tests
+- No permanent physical occupation.
+- Not a total wipeout: Yara can build 5 homes and her land keeps $500,000 in value, so the categorical rule for loss of all economic use doesn't apply.
+- The parcel as a whole: she can't isolate the 45 acres to claim a total loss.
+# The wetlands rule: balancing
+- Economic impact: a 75% drop in value is severe.
+- Investment-backed expectations: she bought in 2015 under subdivision zoning, planning 40 homes. That is a reasonable expectation the rule upset.
+- Character: a generally applicable environmental rule, not a physical invasion.
+- Close case: severe loss and clear expectations favor Yara; the remaining value and the public-harm nature of the regulation favor the state.
+# The bike-trail condition
+- A condition requiring dedication of land must have an essential nexus to a legitimate interest and be roughly proportional to the project's impact, shown by an individualized determination.
+- Five homes may add some traffic, but the county made no findings. Without them, the condition likely fails.
+- If it fails, it's an unconstitutional condition: the county must grant the permit without it or justify it.
+! Yara can't expand the store as a nonconforming use, and her single-lot rezoning is likely invalid spot zoning. The wetlands rule isn't a categorical taking, but the balancing test is close given her loss and expectations. The bike-trail condition likely fails for lack of an individualized showing of nexus and rough proportionality.
