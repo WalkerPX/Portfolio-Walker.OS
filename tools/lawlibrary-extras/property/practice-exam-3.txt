@@ -1,0 +1,552 @@
+title: Practice Exam 3
+intro: A third full-course set built around how the rules interact: custom and possession, relativity of title, seasonal adverse possession, gifts of future interests, class gifts under the Rule Against Perpetuities, co-tenant accounting, risk of loss, merger and the deed covenants, notice versus race-notice, installment contracts, servitude misuse, and the per se takings rules. Apply the Indiana rules from class where a question says "Indiana."
+===
+topic: Custom and capture
+A whaler harpooned and killed a whale, which sank and later washed up on a beach miles away. A local man found it, stripped the blubber and sold it. In the local whaling industry, the settled custom was that the whale belonged to the ship that killed it, and the finder got a small fee for reporting it. Under *Ghen v. Rich*, who is entitled to the value of the whale?
+A*) The whaler, because the court will follow the settled whaling custom.
+= Correct. *Ghen v. Rich* applied the whaling custom: the killer acquired property by marking and killing the whale, and the finder's duty was to report it. Custom can define what counts as capture.
+B) The finder, because he was the first to take actual physical possession.
+= Incorrect. Under *Pierson*'s strict rule he might win, but *Ghen* followed the industry custom instead.
+C) The finder, because a dead whale washed ashore is abandoned property.
+= Incorrect. The whaler didn't intend to abandon the whale.
+D) The owner of the beach, because the whale came to rest on his land.
+= Incorrect. The question is between the whaler and the finder, and the custom gave the whale to the whaler.
+===
+topic: Relativity of title
+A chimney sweep's boy found a jewel and took it to a goldsmith to be appraised. The goldsmith's apprentice removed the stones and refused to return them. The boy sued the goldsmith. What result under *Armory v. Delamirie*?
+A) The goldsmith wins, because the boy isn't the true owner.
+= Incorrect. A finder's right is good against everyone except the true owner (and prior possessors).
+B*) The boy wins, valued at the finest jewel that fits, unless the stones are produced.
+= Correct. *Armory* held the finder has a property right good against all but the rightful owner. Because the goldsmith withheld the stones, the court presumed the highest value against him.
+C) The boy wins, but recovers only the value of the empty setting he got back.
+= Incorrect. The court valued the missing stones against the wrongdoer.
+D) Neither party wins until the true owner of the jewel is found.
+= Incorrect. Relative title lets the boy win against a later wrongdoer without the true owner.
+===
+topic: Finders and absent owners
+An owner bought a house but never moved in. During wartime, the government requisitioned it and quartered a soldier there. The soldier found a brooch in a crack in a window frame. Both the soldier and the owner claim it; the true owner is unknown. Under *Hannah v. Peel*, who prevails?
+A) The owner, because he held title to the house where it was found.
+= Incorrect. The owner had never possessed the house and didn't know of the brooch.
+B) The government, because it was occupying the house when the soldier found the brooch.
+= Incorrect. The government didn't claim the brooch, and the soldier found it.
+C*) The soldier, because the owner never occupied the house or knew of the brooch.
+= Correct. *Hannah v. Peel* awarded the brooch to the finder because the landowner had never been in physical possession of the house and didn't know the brooch existed.
+D) The owner, because the brooch was mislaid property.
+= Incorrect. The court treated the brooch as lost, not deliberately placed, and favored the finder.
+===
+topic: Minor encroachments
+A homeowner's new steps extended 15 inches onto the neighbor's land. Neither owner knew it, and the encroachment couldn't be seen without a survey. After the statutory period, the homeowner claims title by adverse possession. Under *Mannillo v. Gorski*, what result?
+A) The homeowner gets title because the steps were in plain view.
+= Incorrect. *Mannillo* held that a minor encroachment isn't open and notorious unless the true owner actually knows of it.
+B) The neighbor may have the steps torn down immediately at the homeowner's cost.
+= Incorrect. *Mannillo* suggested an equitable remedy instead of tearing down.
+C) The homeowner gets title, but only if she acted in good faith throughout.
+= Incorrect. *Mannillo* adopted an objective approach to hostility; good faith wasn't required. The problem was notice.
+D*) No title, but a court may make the neighbor convey the strip for fair value.
+= Correct. *Mannillo* held a small border encroachment isn't open and notorious without the owner's actual knowledge, but equity may force the owner to convey the strip for fair value where removal would cause undue hardship.
+===
+topic: Seasonal possession
+A family used a beach cabin only during summers for the full statutory period, which is how similar cabins in the area were typically used. They sought title by adverse possession. Under *Howard v. Kunto*, was their possession continuous?
+A*) Yes, because it matched how owners ordinarily use such cabins.
+= Correct. *Howard v. Kunto* held that summer-only occupancy of a summer home is continuous, because that's how a true owner would use such property.
+B) No, because adverse possession must be year-round to be continuous.
+= Incorrect. Continuity is judged by the nature of the property.
+C) No, because summer-only use of a cabin is always treated as permissive use.
+= Incorrect. Seasonal use isn't permissive by nature.
+D) Yes, but only if the family also paid the property taxes.
+= Incorrect. Tax payment isn't the test for continuity.
+===
+topic: Adverse possession against government
+A rancher grazed cattle openly and exclusively on a fenced section of state land for 30 years. Can she claim title by adverse possession?
+A) Yes, if she proves all the elements for the statutory period.
+= Incorrect. The usual rule exempts government land.
+B) Yes, because the state could have ejected her at any time.
+= Incorrect. The government's ability to act doesn't override the immunity rule.
+C*) Generally no, because adverse possession doesn't run against public land.
+= Correct. Most states (and the federal government) don't allow adverse possession against public land, under the principle that time doesn't run against the sovereign.
+D) No, because grazing cattle is never enough to count as actual possession of land.
+= Incorrect. Grazing on fenced land can be actual possession. The problem is that the land is the state's.
+===
+topic: Gifts causa mortis
+Facing risky surgery, Ellen handed her niece the keys to her safe-deposit box and said, "If I don't make it, everything in the box is yours." Ellen survived the surgery and asked for the keys back. Must the niece return them?
+A) No, because the delivery of the keys completed the gift.
+= Incorrect. A gift causa mortis is revoked automatically if the donor survives.
+B*) Yes, because a gift causa mortis is revoked when the donor survives.
+= Correct. A gift in contemplation of imminent death is conditioned on the donor's death from that peril. Survival revokes it.
+C) Yes, because delivering keys is never enough for delivery.
+= Incorrect. Keys to a box can be constructive delivery when the items can't easily be handed over.
+D) No, because Ellen had donative intent when she handed over the keys to the box.
+= Incorrect. Her intent was conditioned on her death.
+===
+topic: Gifts of future interests
+A father wrote to his son: "I give you my painting for your birthday, but I want to keep it on my wall for as long as I live." He kept the painting until he died. The father's widow claims the painting. Under *Gruen v. Gruen*, who owns it?
+A) The widow, because the father never delivered the painting.
+= Incorrect. Physical delivery of the painting would have been inconsistent with the father's retained life estate.
+B) The widow, because the gift was testamentary and didn't comply with the formalities for a will.
+= Incorrect. *Gruen* held that the gift wasn't testamentary; it gave a present interest in a remainder.
+C) The son, but only if he paid the estate fair value for the painting.
+= Incorrect. Gifts don't require consideration.
+D*) The son, because the father gave him a valid present gift of the remainder.
+= Correct. *Gruen* upheld a gift of a remainder interest in a painting with the donor keeping a life estate. Delivery of the letter was sufficient.
+===
+topic: Words of limitation
+O conveys Blackacre "to A and her heirs." A has two children. What interest do A's children have?
+A) A vested remainder that becomes possessory when A dies.
+= Incorrect. "And her heirs" are words of limitation, not purchase.
+B) A contingent remainder, because they must survive A to be heirs.
+= Incorrect. The children receive nothing under this conveyance.
+C*) No interest, because "and her heirs" only describes A's fee simple.
+= Correct. "And her heirs" are words of limitation that describe the duration of A's estate (fee simple). A living person has no heirs, only heirs apparent, who have no interest.
+D) A fee tail, because the grant runs to A's descendants.
+= Incorrect. A fee tail would require "and the heirs of her body," and it's largely abolished.
+===
+topic: Life estates
+A life tenant who is elderly and in poor health owns a farm for life, with the remainder to her grandchildren. The farm produces little income and she can't afford to pay the property taxes. Selling the farm would yield a large sum. The remaindermen object. Under *Baker v. Weedon*, what may a court do?
+A*) Order a sale if it serves everyone's best interests, protecting all of them.
+= Correct. *Baker v. Weedon* recognized a court's equitable power to order the sale of the property when it's necessary for the best interests of all the owners. It found the facts didn't yet justify the sale but allowed it later if needed.
+B) Order a sale only if all the remaindermen consent to it in writing.
+= Incorrect. A court may order a sale without unanimous consent.
+C) Nothing, because a life tenant can never force a sale over the remaindermen's objections.
+= Incorrect. Courts have equitable power to order sales.
+D) Order the remaindermen to pay the taxes, because the land will be theirs.
+= Incorrect. The life tenant owes the taxes up to the property's income.
+===
+topic: Ameliorative waste
+A life tenant tore down an old home in an area that had become industrial. The home had no value as a residence, and the land is worth more without it. The remainderman sues for waste. Under *Melms v. Pabst Brewing Co.*, what result?
+A) The life tenant is liable, because any change in the property's character is waste.
+= Incorrect. Ameliorative changes that increase value aren't waste when the conditions changed.
+B) The life tenant is liable for the full value of the house she tore down.
+= Incorrect. The house had no value given the changed neighborhood.
+C) The life tenant is liable only if she didn't notify the remainderman.
+= Incorrect. Notice isn't the test.
+D*) Likely not liable, because the change raised the value in a changed neighborhood.
+= Correct. *Melms* held that demolishing a house that had lost its use because the neighborhood had changed wasn't waste. Ameliorative waste is tolerated when it increases value and suits changed circumstances.
+===
+topic: Defeasible fees
+O conveys land "to the school district so long as it's used for school purposes." Ten years later the district stops using it for school purposes. What happens?
+A) O may retake the land, but only after filing a lawsuit to exercise a right of entry.
+= Incorrect. That describes a right of entry, which follows a fee simple subject to condition subsequent.
+B*) The district's estate ends automatically, and the land reverts to O.
+= Correct. "So long as" creates a fee simple determinable, which ends automatically when the stated condition fails. O's possibility of reverter becomes possessory.
+C) The district keeps the land but must pay O damages.
+= Incorrect. Defeasible fees end the estate. They aren't enforced by damages.
+D) The land escheats to the state because the public use has ended.
+= Incorrect. O holds a possibility of reverter.
+===
+topic: Remainders
+O conveys land "to A for life, then to A's children." A has one child, B. What is B's interest?
+A) A contingent remainder, because more children may be born.
+= Incorrect. B exists and has no condition precedent to meet, so B's remainder is vested.
+B) An executory interest, because it could cut short other children's shares.
+= Incorrect. B's interest follows a life estate naturally, so it's a remainder.
+C*) A vested remainder subject to open.
+= Correct. B is an ascertained member of the class with no condition precedent, so B's remainder is vested, but the class can still grow if A has more children.
+D) A vested remainder subject to divestment.
+= Incorrect. Nothing in the conveyance can take away B's interest. The class can only grow, which partially divides it.
+===
+topic: Divestment
+O conveys land "to A for life, then to B, but if B doesn't survive A, to C." What interests do B and C hold?
+A) B has a contingent remainder and C has an alternative contingent remainder.
+= Incorrect. The survival condition appears after B's interest in a separate clause ("but if"), so it's a condition subsequent.
+B) B has a vested remainder and C has a contingent remainder.
+= Incorrect. C's interest would cut B's interest short, so it's an executory interest, not a remainder.
+C) B has a fee simple subject to executory limitation and C has a springing executory interest.
+= Incorrect. B's interest isn't present until A dies, and C's interest would divest a grantee, so it's shifting.
+D*) B has a vested remainder subject to divestment and C has a shifting executory interest.
+= Correct. B's remainder is given without a condition precedent, then cut short by a condition subsequent. C's interest divests B (another grantee), so it's a shifting executory interest.
+===
+topic: Rule Against Perpetuities
+A testator's will leaves property "to my grandchildren who reach age 21." When he dies, the testator has two living children and no grandchildren. Is the gift valid under the common-law Rule Against Perpetuities?
+A*) Yes, because the testator's children are the lives in being and close the class.
+= Correct. Because the gift is in a will, the testator can have no more children after his death. His children are the measuring lives, so every grandchild will be born during their lives and will reach 21 within 21 years after the last child dies.
+B) No, because the testator's children might have more children.
+= Incorrect. More grandchildren may be born, but only to the testator's living children, who are the measuring lives.
+C) No, because no grandchildren were alive at the testator's death.
+= Incorrect. No one needs to be alive yet. The question is whether the interest must vest or fail within the period.
+D) Yes, but only under wait-and-see, not under the common-law rule as applied at death.
+= Incorrect. The gift is valid under the common-law rule itself.
+===
+topic: Rule Against Perpetuities
+In an inter vivos deed, O conveys land "to A for life, then to A's children who reach age 25." A is alive and has one child, age 3. Is the gift to A's children valid under the common-law rule, and under Indiana's USRAP?
+A) Valid under both, because A's child is a life in being.
+= Incorrect. Under the common-law rule, the class gift fails if any member might vest too late.
+B) Invalid under both, because the class could include children born after the deed.
+= Incorrect. USRAP's 90-year wait-and-see period saves interests that actually vest within 90 years.
+C*) Invalid at common law, but likely valid under USRAP if it vests in 90 years.
+= Correct. A might have another child after the conveyance who reaches 25 more than 21 years after A and every other life in being dies, so the common-law rule voids the gift. Indiana's USRAP waits 90 years to see if it actually vests.
+D) Valid under the common-law rule, but invalid under USRAP.
+= Incorrect. USRAP saves interests that the common law would void. It doesn't void ones the common law allows.
+===
+topic: Joint tenancy and leases
+Joint tenants Ana and Ben own a building. Without Ben's consent, Ana leases her interest to a tenant for 10 years. Ana dies two years later. In a jurisdiction following *Tenhet v. Boswell*, what happens?
+A) The lease severed the joint tenancy, so Ana's heirs take her half subject to the lease.
+= Incorrect. *Tenhet* held a lease by one joint tenant doesn't sever the joint tenancy.
+B) Ben takes the whole property subject to the remaining eight years of the lease.
+= Incorrect. *Tenhet* held the lease ended when Ana died.
+C) The lease is void from the start because Ben didn't consent.
+= Incorrect. A joint tenant can lease her interest without the other's consent.
+D*) Ben takes the whole free of the lease, which didn't sever and ended at her death.
+= Correct. *Tenhet v. Boswell* held the lease didn't sever the joint tenancy and expired when the lessor died, because Ana's interest died with her.
+===
+topic: Ouster
+Co-tenants Will and Xia each own half of a building. Will occupies the whole building to run his business and Xia never asks to use it. Xia sues Will for half the building's fair rental value. In a jurisdiction following *Spiller v. Mackereth*, what result?
+A*) Will owes nothing, because he never ousted Xia.
+= Correct. *Spiller* held that a co-tenant in possession owes no rent to the others absent ouster, meaning a refusal of the other co-tenant's demand to share possession.
+B) Will owes half the rental value, because he used more than his share.
+= Incorrect. Each co-tenant may use the whole property.
+C) Will owes half the rental value, because he made a profit from the business.
+= Incorrect. Profits from his own business are his own.
+D) Will owes nothing, because only joint tenants can sue for rent.
+= Incorrect. Tenants in common can sue for rent if there's an ouster.
+===
+topic: Rents from third parties
+Co-tenants Yara and Zed own a duplex equally. Yara rents both units to outside tenants and collects $2,000 per month. Zed demands his share. What is Zed entitled to?
+A) Nothing, unless Yara ousted Zed from the duplex.
+= Incorrect. Ouster matters for a co-tenant's own use, not for rents from third parties.
+B*) Half of the net rents, after Yara deducts expenses she paid.
+= Correct. A co-tenant who collects rent from third parties must account to the others for their share of the net rents.
+C) The fair rental value of half the duplex, whatever Yara collected.
+= Incorrect. The measure is the actual rent collected, net of expenses.
+D) All of the rents, because Yara acted without his permission.
+= Incorrect. Each co-tenant is entitled to her share.
+===
+topic: Partition
+Co-tenants own a large parcel. One lives on part of it and runs a small business; the other wants the whole parcel sold to a developer for more money. The parcel can easily be divided. Under *Delfino v. Vealencis*, what kind of partition should the court order?
+A) Partition by sale, because a sale to the developer yields more money.
+= Incorrect. Higher sale value alone doesn't justify partition by sale.
+B) Partition by sale, because one co-tenant demands it and has that right.
+= Incorrect. A co-tenant can demand partition, but the court chooses the method.
+C*) Partition in kind, because physical division is practical and fair.
+= Correct. *Delfino* held partition in kind is the preferred remedy. Sale is allowed only when physical division is impractical or wouldn't serve the owners' interests.
+D) No partition, because the occupying co-tenant objects.
+= Incorrect. A co-tenant has an absolute right to partition.
+===
+topic: Tenancy by the entirety
+A husband injures a pedestrian in a car accident. She wins a judgment against him alone. He and his wife own their home as tenants by the entirety. After the accident, they convey the home to their children. Under *Sawada v. Endo*, can the pedestrian set aside the conveyance?
+A) Yes, because the transfer was a fraudulent conveyance to avoid her judgment.
+= Incorrect. A conveyance of property creditors can't reach isn't fraudulent as to them.
+B) Yes, because the husband's half was reachable by his creditors.
+= Incorrect. In states like Hawaii, neither spouse has a separate interest that creditors can reach.
+C) No, but she can reach the husband's right of survivorship.
+= Incorrect. Under *Sawada*, the survivorship right is also immune from a creditor of one spouse.
+D*) No, because entirety property is immune from one spouse's creditors.
+= Correct. *Sawada v. Endo* held that entireties property is immune from the separate creditors of either spouse, so a transfer of it can't defraud them.
+===
+topic: Professional degrees
+During a 6-year marriage, a wife supported her husband while he earned an MBA. They divorce shortly after he graduates. In a state following *In re Marriage of Graham*, is the MBA divisible marital property?
+A) Yes, because it was acquired during the marriage with marital funds.
+= Incorrect. *Graham* held a degree isn't property in the traditional sense.
+B*) No, because a degree isn't property, though her support can count elsewhere.
+= Correct. *Graham* held that a degree is personal to the holder and has no exchange value. Many states compensate the supporting spouse through maintenance or reimbursement instead. New York (*O'Brien*) is the leading contrary view.
+C) Yes, valued at the husband's increased lifetime earnings from the MBA degree.
+= Incorrect. That is the *O'Brien* approach, which *Graham* rejected.
+D) No, and the wife has no remedy for the support she gave him.
+= Incorrect. Courts can address her contributions through maintenance.
+===
+topic: Discriminatory advertising
+An owner of a single-family home that falls within the FHA's single-family exemption posts an online ad saying "No children." Is the ad lawful?
+A) Yes, because the exemption covers everything the owner does.
+= Incorrect. The exemption doesn't cover discriminatory advertising.
+B) Yes, because familial status isn't a protected trait under the Act.
+= Incorrect. Familial status has been protected since 1988.
+C) Yes, unless the owner actually refuses to rent to a family.
+= Incorrect. The ad itself is the violation.
+D*) No, because the ban on discriminatory ads applies even to exempt owners.
+= Correct. The single-family and Mrs. Murphy exemptions don't apply to § 3604(c), so even an exempt owner may not publish discriminatory ads.
+===
+topic: Delivery of possession
+A tenant signs a lease starting June 1. On June 1, the prior tenant is still in the unit and refuses to leave. In a jurisdiction following the English rule, as in *Hannan v. Dusch*'s dissent, what are the tenant's rights?
+A*) The landlord had to deliver actual possession, so he may end the lease.
+= Correct. The English rule (the majority) requires the landlord to deliver actual possession at the start of the term. *Hannan v. Dusch* adopted the American rule, requiring only legal possession.
+B) The tenant must evict the holdover himself before he can claim anything from anyone.
+= Incorrect. That is the American rule from *Hannan*.
+C) The tenant can only sue the holdover, not the landlord, for damages.
+= Incorrect. Under the English rule, the tenant can also sue the landlord.
+D) The tenant must pay rent but may withhold it later once he moves in.
+= Incorrect. The tenant owes no rent for a period without possession.
+===
+topic: Habitability remedies
+A tenant whose apartment has no heat stays in possession and stops paying rent. The landlord sues to evict for nonpayment. In a jurisdiction following *Hilder v. St. Peter*, what may the tenant do?
+A) Nothing, because the tenant's duty to pay rent is independent of the landlord's duties.
+= Incorrect. Modern law makes the duties dependent.
+B) Defend only if the tenant moved out first and then stopped paying rent.
+= Incorrect. That is the constructive eviction rule. Habitability lets the tenant stay.
+C*) Raise the breach as a defense and offset, measured by the reduced rental value.
+= Correct. *Hilder* made the warranty of habitability part of residential leases and allowed tenants to withhold rent, with damages based on the reduced value of the defective premises.
+D) Recover punitive damages in every case where the warranty is breached.
+= Incorrect. *Hilder* allowed punitive damages only for willful and wanton conduct.
+===
+topic: Indiana habitability
+An Indiana tenant's furnace breaks in winter. She wants to sue the landlord under the Indiana statute (IC 32-31-8). What must she do first?
+A) Nothing, because she can sue for damages as soon as the furnace fails in winter.
+= Incorrect. The Indiana statute requires notice first.
+B) Withhold all rent until the landlord fixes the furnace.
+= Incorrect. Indiana's statute provides court remedies. It doesn't authorize self-help rent withholding.
+C) Move out first, then sue the landlord for constructive eviction.
+= Incorrect. She doesn't need to move out to use the statutory remedy.
+D*) Give the landlord notice and a reasonable time to repair before suing.
+= Correct. Indiana's statute requires the tenant to give the landlord notice and a reasonable amount of time to make repairs before bringing an action for damages or injunctive relief.
+===
+topic: Indiana security deposits
+An Indiana landlord kept a tenant's entire security deposit after the lease ended without sending any itemized list of damages. What can the tenant recover?
+A) Only the portion of the deposit not needed for actual damages.
+= Incorrect. Failing to send the itemized notice costs the landlord its right to keep any of it.
+B*) The full deposit plus reasonable attorney's fees.
+= Correct. Under Indiana's security deposit statute, a landlord who fails to provide the itemized list of damages within 45 days forfeits the right to keep any of the deposit, and the tenant may recover all of it plus attorney's fees.
+C) Nothing, because the tenant never asked the landlord for the list.
+= Incorrect. The landlord must provide it after the tenant gives a forwarding address.
+D) Treble damages in every case where a deposit is kept.
+= Incorrect. The statute's remedy is the full deposit plus fees.
+===
+topic: Risk of loss
+After signing a contract to buy a house but before closing or taking possession, the buyer's house is destroyed by a fire that neither party caused. The state has adopted the Uniform Vendor and Purchaser Risk Act. Who bears the loss?
+A) The buyer, because equitable conversion puts the risk on the buyer once the contract is signed.
+= Incorrect. That is the common-law majority rule, which the Uniform Act changes.
+B) The parties split the loss, because neither one caused the fire.
+= Incorrect. The Uniform Act puts the whole risk on one party.
+C*) The seller, because under the Act the risk stays with the seller until then.
+= Correct. The Uniform Vendor and Purchaser Risk Act places the risk of loss on the seller until legal title or possession passes to the buyer, so the buyer may rescind and recover payments.
+D) The buyer's insurer, because the buyer had an insurable interest.
+= Incorrect. The question is which party bears the risk, not insurance coverage.
+===
+topic: Marketable title and zoning
+A buyer contracted to buy a house with marketable title. The house violates a setback ordinance because it sits two feet from the line, and a private covenant also requires the house to be painted white (it is). Under *Lohmeyer v. Bower*, which is correct?
+A) The title is marketable because zoning laws don't affect title.
+= Incorrect. A zoning ordinance doesn't affect title, but an existing violation of one does.
+B*) Unmarketable, because of the existing violation of the setback ordinance.
+= Correct. *Lohmeyer* held that a zoning restriction alone isn't an encumbrance, but an existing violation of it, which exposes the buyer to litigation, makes title unmarketable.
+C) Unmarketable, because of the private covenant requiring the house to be painted white.
+= Incorrect. The buyer agreed to take subject to restrictions, and the house complies with the covenant.
+D) The title is marketable because the buyer could get a variance.
+= Incorrect. The buyer isn't required to buy a lawsuit or seek a variance.
+===
+topic: Warranty of quality
+A builder sells a new house to the first buyer, who sells it two years later to a second buyer. The roof's structural defect, unknown to anyone, causes leaks. Under *Lempke v. Dagenais*, can the second buyer sue the builder?
+A) No, because only the original buyer is in privity with the builder.
+= Incorrect. *Lempke* extended the implied warranty to later buyers.
+B) No, because the second buyer could have had the roof inspected.
+= Incorrect. The defect was latent.
+C) Yes, for any defect that appears at any time, latent or not.
+= Incorrect. The warranty is limited to latent defects that appear within a reasonable time.
+D*) Yes, for latent defects found within a reasonable time, despite no privity.
+= Correct. *Lempke v. Dagenais* allowed a subsequent purchaser to sue the builder for latent defects despite the lack of privity, limited to defects found within a reasonable time.
+===
+topic: Merger
+Seller and Buyer signed a contract requiring Seller to convey title free of all easements. At closing, Seller delivered a deed with covenants that excepted a recorded drainage easement. Buyer accepted the deed. A year later, Buyer sues Seller for breach of the contract based on the easement. What result?
+A*) Buyer likely loses, because the contract merged into the deed.
+= Correct. Under the merger doctrine, accepting a deed ends the contract's title obligations, and the buyer must rely on the deed's covenants. Here the deed excepted the easement.
+B) Buyer wins, because the contract required title free of easements.
+= Incorrect. The contract term merged into the deed.
+C) Buyer wins, because merger applies only to quitclaim deeds.
+= Incorrect. Merger applies to any deed the buyer accepts.
+D) Buyer loses because the drainage easement was too minor to matter.
+= Incorrect. Its size isn't the reason; merger is.
+===
+topic: Running of deed covenants
+In 2010, O conveyed land to A by general warranty deed, but O never owned a 10-acre strip described in the deed. A conveyed to B in 2015. In 2022, the true owner of the strip evicted B. Which claims does B have against O?
+A) Covenant of seisin only, which O broke when the deed was delivered to A in 2010.
+= Incorrect. In most states, present covenants like seisin don't run to remote grantees, and the claim would be barred by time anyway.
+B*) Warranty and quiet enjoyment, which run and are breached on eviction.
+= Correct. Future covenants run with the land to remote grantees and are breached by actual or constructive eviction by a paramount title holder. B's eviction in 2022 is the breach.
+C) No claims, because B isn't O's own grantee and lacks privity.
+= Incorrect. Future covenants benefit remote grantees.
+D) Only a claim against A, B's own grantor, under A's deed.
+= Incorrect. B may also sue O on the future covenants.
+===
+topic: Conditional delivery
+A grantor handed a signed deed directly to the grantee and said, "This is yours, but only if you take care of me until I die." The grantee stopped caring for the grantor a year later. Can the grantor treat the deed as void?
+A) Yes, because the delivery was conditioned on the grantee's care.
+= Incorrect. Most courts hold that an oral condition on a deed handed directly to the grantee is ineffective.
+B) Yes, because the grantor kept the right to revoke the deed if the care stopped.
+= Incorrect. She didn't keep control. She handed over the deed.
+C*) No, in most states, because oral conditions on a deed handed over are ignored.
+= Correct. Courts generally disregard oral conditions on a deed handed directly to the grantee. The grantor's remedy, if any, is a contract or equitable claim.
+D) No, because a deed is always effective upon signing.
+= Incorrect. A deed needs delivery, which happened here.
+===
+topic: Notice versus race-notice
+O conveyed land to A, who didn't record. O then sold the same land to B, who paid value and had no notice of A's deed. Before B recorded, A recorded. Who wins in a notice jurisdiction, and who wins in a race-notice jurisdiction?
+A) A wins in both, because A recorded before B did.
+= Incorrect. A notice statute doesn't require B to record first.
+B) B wins in both, because B paid value without notice.
+= Incorrect. In a race-notice jurisdiction, B must record first.
+C) A wins in a notice jurisdiction; B wins in a race-notice jurisdiction instead.
+= Incorrect. It's the reverse.
+D*) B wins in a notice jurisdiction; A wins in a race-notice jurisdiction.
+= Correct. Under a notice statute, a subsequent purchaser for value without notice wins whether or not she records. Under race-notice, she must also record first, and A recorded before B did.
+===
+topic: Purchasers for value
+O conveyed land to A, who didn't record. O then gave the same land as a gift to his nephew B, who knew nothing about A and recorded right away. Who wins in a race-notice jurisdiction?
+A*) A, because B is a donee, not a purchaser for value.
+= Correct. Recording acts protect only purchasers (and often creditors) for value. A donee takes subject to prior unrecorded interests.
+B) B, because B recorded first without notice.
+= Incorrect. B didn't pay value.
+C) B, because a deed is valid with or without consideration.
+= Incorrect. The deed is valid between O and B, but B doesn't get the recording act's protection.
+D) A and B share the land, because both took deeds from O.
+= Incorrect. A's earlier conveyance has priority.
+===
+topic: Foreclosure sale price
+A lender foreclosed on a house worth $300,000 through a power-of-sale proceeding. It advertised only in a small legal newspaper, rejected a request to postpone the sale, and bought the house itself for $60,000. Under *Murphy v. Financial Development Corp.*, what duty did the lender have?
+A) None, because it complied with the statute's notice requirements.
+= Incorrect. *Murphy* imposes duties beyond the statute's minimums.
+B) A duty to get the property's full fair market value at the sale.
+= Incorrect. *Murphy* didn't require fair market value.
+C*) A duty to act in good faith and with diligence to get a fair price.
+= Correct. *Murphy v. Financial Development Corp.* held that a foreclosing mortgagee must exercise good faith and due diligence to obtain a fair price. A grossly inadequate price plus a lack of diligence can make the lender liable.
+D) A duty to delay the sale whenever the borrower asks for more time.
+= Incorrect. There's no automatic right to postpone.
+===
+topic: Installment land contracts
+An Indiana buyer bought land on an installment contract, paying $45,000 of the $60,000 price before defaulting. The contract says that on default the seller may keep all payments and retake the land. Under *Skendzel v. Marshall*, what is the likely result?
+A) The seller may enforce the forfeiture clause, keeping the $45,000 and the land.
+= Incorrect. *Skendzel* refused to enforce forfeiture where the buyer had built up substantial equity.
+B) The buyer may keep the land without paying the $15,000 balance.
+= Incorrect. The buyer still owes the balance.
+C) The seller must refund the $45,000 and may then keep the land.
+= Incorrect. The court treats the contract like a mortgage, not a rescission.
+D*) The contract is treated like a mortgage, requiring judicial foreclosure.
+= Correct. *Skendzel* held that forfeiture of a substantial equity is a penalty. The seller's remedy is generally judicial foreclosure, as with a mortgage, so any surplus goes to the buyer.
+===
+topic: Appurtenant or in gross
+A deed from O to A grants "a right of way across O's land." A owns the parcel next door, and the path connects A's land to the road. The deed doesn't say whether the easement is appurtenant or in gross. How will a court likely classify it?
+A*) Appurtenant, because courts prefer that reading.
+= Correct. Courts presume an easement is appurtenant when it can be, particularly when it serves the use of adjacent land the holder owns.
+B) In gross, because the grant doesn't mention A's land at all.
+= Incorrect. Silence doesn't make it in gross. The preference runs the other way.
+C) A license, because it doesn't say how long it lasts.
+= Incorrect. A written grant of a right of way is an easement. An easement can last indefinitely.
+D) Void for vagueness, because it doesn't define the route.
+= Incorrect. Courts construe ambiguous grants rather than voiding them.
+===
+topic: Easements in gross
+A landowner granted two companies, together, the exclusive right to fish and boat on his lake as easements in gross. The companies later want to divide the rights so each can license them separately to different customers. Under *Miller v. Lutheran Conference & Camp Ass'n*, may they?
+A) Yes, each can license the rights to anyone independently.
+= Incorrect. Separate exercise could overburden the servient estate.
+B) No, because easements in gross can never be transferred.
+= Incorrect. Commercial easements in gross can be transferred.
+C*) No, they must exercise the rights together, as "one stock."
+= Correct. *Miller* held commercial easements in gross can be transferred and divided, but co-owners must exercise them as one stock, licensing them only jointly, so the burden on the servient estate doesn't increase.
+D) Yes, but only if the landowner consents to the division.
+= Incorrect. Consent isn't the answer. *Miller* required joint exercise.
+===
+topic: Light and air
+A hotel builds an addition that blocks afternoon sunlight from a neighboring hotel's pool. There's no zoning violation and no express easement. The neighboring hotel claims an easement of light and air based on decades of use. Under the reasoning of *Fontainebleau Hotel Corp. v. Forty-Five Twenty-Five, Inc.*, what result?
+A) The neighbor wins, because it has enjoyed the sunlight for the prescriptive period.
+= Incorrect. U.S. courts generally refuse to recognize a prescriptive easement of light and air.
+B*) The neighbor loses, because there's no right to light and air without an easement.
+= Correct. *Fontainebleau* held that no legal right to light and air exists over adjoining land absent a contract or statute, and the doctrine of ancient lights isn't followed.
+C) The neighbor wins under the English doctrine of ancient lights.
+= Incorrect. American courts have rejected ancient lights.
+D) The neighbor wins because the addition was built out of spite.
+= Incorrect. The court found no spite here, and spite fences are a separate doctrine.
+===
+topic: Easement by necessity
+In 1900, a single owner divided a parcel, selling the back portion, which had access to a road only across the front portion. Today, the back owner claims an easement by necessity, but evidence shows that at the time of severance, a reasonable alternative road existed. Under *Othen v. Rosier*, what must the claimant prove?
+A) That access across the front parcel is convenient today.
+= Incorrect. Convenience isn't enough.
+B) That the claimant has used the route for the prescriptive period.
+= Incorrect. That's an element of prescription, not necessity.
+C) That the necessity arose at any time after severance.
+= Incorrect. Necessity must exist at the time of severance.
+D*) Unity of title and strict necessity at severance.
+= Correct. *Othen v. Rosier* required unity of title and a strict necessity at the time of severance. The reasonable alternative road defeats the claim.
+===
+topic: Misuse of easements
+Owner A has an easement across B's land to reach Parcel A. A buys Parcel C next door and builds a house straddling A and C, using the easement to reach the house. Under *Brown v. Voss*, which is correct?
+A) The easement is automatically extinguished by the misuse.
+= Incorrect. Misuse doesn't terminate an easement.
+B) The use is proper because it doesn't increase traffic.
+= Incorrect. Using the easement to benefit a non-dominant parcel is a misuse regardless of traffic.
+C*) It's a misuse, but a court may deny an injunction if the equities favor A.
+= Correct. *Brown v. Voss* held that using an appurtenant easement to benefit land other than the dominant estate is misuse, but the court upheld a denial of an injunction because B suffered no real harm and A had invested heavily.
+D) B may block the easement entirely until A stops the misuse.
+= Incorrect. A still has the right to use the easement for Parcel A.
+===
+topic: Equitable servitudes
+An owner sold a garden square in the city, and the buyer covenanted to keep it as an open garden. The land passed through several owners. A later buyer, who knew of the covenant but whose deed didn't mention it, plans to build on the square. Under *Tulk v. Moxhay*, can the original seller stop him?
+A) No, because the later buyer didn't sign the covenant.
+= Incorrect. Equitable servitudes bind successors who take with notice.
+B) No, because the covenant isn't in the later buyer's deed.
+= Incorrect. Actual notice is enough.
+C) Only by suing the later buyer for damages, not for an injunction.
+= Incorrect. Equitable servitudes are enforced by injunction.
+D*) Yes, because equity enforces the covenant against a buyer with notice.
+= Correct. *Tulk v. Moxhay* held that equity will enforce a covenant against a successor with notice, even without privity of estate.
+===
+topic: Racial covenants
+A neighborhood has racially restrictive covenants. A Black family buys a house there, and neighbors sue to enforce the covenant. Under *Shelley v. Kraemer*, what result?
+A*) No, because judicial enforcement would be state action.
+= Correct. *Shelley* held that private racial covenants aren't themselves unconstitutional, but court enforcement is state action barred by the Fourteenth Amendment. (Today the FHA also prohibits them.)
+B) The court must enforce the covenant, because it's a private agreement.
+= Incorrect. Judicial enforcement turns private discrimination into state action.
+C) The court may enforce the covenant only by awarding damages.
+= Incorrect. *Barrows v. Jackson* later barred damages actions too.
+D) The covenant is valid because the buyers had notice.
+= Incorrect. Notice doesn't make the covenant enforceable.
+===
+topic: Common interest communities
+A condominium's recorded declaration bans cats and dogs. A resident keeps three cats indoors and claims the ban is unreasonable as applied to her. Under *Nahrstedt v. Lakeside Village Condominium Ass'n*, what is the test?
+A) Whether the restriction is reasonable as applied to this resident's cats.
+= Incorrect. *Nahrstedt* rejected case-by-case review of recorded restrictions.
+B) Whether the restriction is the least restrictive way to serve the association's goals.
+= Incorrect. That isn't the standard.
+C*) Whether it's arbitrary, burdens outweigh benefits, or it violates public policy.
+= Correct. *Nahrstedt* held that recorded use restrictions in a declaration are presumed reasonable and enforced unless they meet one of these narrow exceptions, judged against the development as a whole.
+D) Whether a majority of residents currently support the restriction.
+= Incorrect. The question is the restriction's validity, not its current popularity.
+===
+topic: Zoning challenges
+A landowner brings a facial challenge to a town's comprehensive zoning ordinance, arguing that excluding industry from her residential district is unconstitutional. Under *Village of Euclid v. Ambler Realty Co.*, what must she show?
+A) That the ordinance substantially reduces her land's market value.
+= Incorrect. Lost value doesn't invalidate zoning.
+B*) That it's clearly arbitrary and unreasonable.
+= Correct. *Euclid* upheld comprehensive zoning and held a facial challenge fails unless the ordinance is clearly arbitrary and unreasonable with no substantial relation to the police power.
+C) That the town has a compelling interest in excluding industry.
+= Incorrect. Zoning is reviewed deferentially, not under strict scrutiny.
+D) That industrial use of her land would be a nuisance there.
+= Incorrect. The ordinance may exclude uses that aren't nuisances.
+===
+topic: Definition of family
+A village limits its residential zone to families, defined as people related by blood, marriage or adoption, or no more than two unrelated people. Six unrelated college students rent a house together and challenge the ordinance under the federal Constitution. Under *Village of Belle Terre v. Boraas*, what result?
+A) The students win, because the ordinance burdens their right to associate.
+= Incorrect. The Court found no fundamental right involved.
+B) The students win, because the ordinance discriminates against unmarried people.
+= Incorrect. The Court applied rational basis review and found the ordinance rational.
+C) The village wins only if it shows the students caused a nuisance.
+= Incorrect. No nuisance showing was required.
+D*) The village wins, because the limit rationally serves legitimate goals.
+= Correct. *Belle Terre* upheld the ordinance under rational basis review. (*Moore v. City of East Cleveland* later struck down a limit that split extended families.)
+===
+topic: Physical occupation
+A state law requires landlords to let cable companies install small cable boxes and wires on their buildings. The installations occupy about 1.5 cubic feet of a landlord's roof. Under *Loretto v. Teleprompter Manhattan CATV Corp.*, is this a taking?
+A*) Yes, because a permanent physical occupation is a taking however small.
+= Correct. *Loretto* held that a permanent physical occupation of property authorized by the government is a per se taking, regardless of its size or the public interest.
+B) No, because the occupation of 1.5 cubic feet is too tiny to matter.
+= Incorrect. Size matters only to compensation.
+C) Only if the landlord's building value falls substantially.
+= Incorrect. A per se rule applies without balancing.
+D) No, because the law serves an important public purpose.
+= Incorrect. Public purpose doesn't avoid the compensation requirement.
+===
+topic: Regulatory takings
+A state law bans coal mining that causes surface subsidence under homes, making it commercially impossible for a coal company to mine coal it had reserved under the homes by deed. Under *Pennsylvania Coal Co. v. Mahon*, what is the result?
+A) No taking, because the law protects public safety from subsidence.
+= Incorrect. The Court found the safety interest too limited to justify the burden.
+B) No taking, because physical occupation is the only kind of taking.
+= Incorrect. *Mahon* recognized regulatory takings.
+C*) A taking, because making the coal impossible to mine goes too far.
+= Correct. *Pennsylvania Coal* held that if regulation goes too far it will be recognized as a taking. Making it commercially impracticable to mine coal, which was a recognized estate, had nearly the same effect as appropriating it.
+D) A taking, because any reduction in property value requires compensation.
+= Incorrect. *Mahon* itself said government couldn't function if every value reduction required compensation.
+===
+topic: Penn Central
+A city designates a historic train station as a landmark, blocking the owner from building a tall office tower above it. The owner can still use the station profitably and can transfer development rights to nearby lots. Under *Penn Central Transportation Co. v. New York City*, what result?
+A) A taking, because the owner lost the air rights above the station.
+= Incorrect. The Court looks at the parcel as a whole, not just air rights.
+B) A taking, because the regulation singled out one building.
+= Incorrect. The landmark law was part of a citywide program.
+C) No taking, because historic preservation is always valid.
+= Incorrect. The result depends on balancing, not a categorical rule.
+D*) No taking, under the Penn Central balancing factors.
+= Correct. *Penn Central* applied an ad hoc balancing test and upheld the landmark law because the owner could still earn a reasonable return and had transferable development rights.

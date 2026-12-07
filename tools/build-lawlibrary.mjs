@@ -89,6 +89,10 @@ const courseByName = new Map(courses.map((c) => [c.name, c]));
 
 const notes = [];
 const byPath = new Map(), byName = new Map(), byAlias = new Map();
+// Several courses can share a note name (each has a "Formal Notes" hub, a "Case Briefs" index): keep every
+// note per name and let a link prefer the one in its own course.
+const addTo = (m, k, n) => { if (!m.has(k)) m.set(k, []); m.get(k).push(n); };
+const pick = (list, from) => (list ? list.find((n) => from && n.course === from.course) || list[0] : null);
 for (const f of files) {
   const r = rel(f), parts = r.split('/');
   if (parts.length < 2) continue;                       // loose files at the Law School root have no course
@@ -102,8 +106,8 @@ for (const f of files) {
   const n = { course: course.id, folder, title, path: r, fm, body, slug: '', id: '', links: new Set(), hasCourse: course };
   notes.push(n);
   byPath.set(r.slice(0, -3).toLowerCase(), n);
-  byName.set(title.toLowerCase(), n);
-  for (const a of [].concat(fm.aliases || fm.alias || [])) if (a) byAlias.set(String(a).toLowerCase(), n);
+  addTo(byName, title.toLowerCase(), n);
+  for (const a of [].concat(fm.aliases || fm.alias || [])) if (a) addTo(byAlias, String(a).toLowerCase(), n);
 }
 
 // Slugs are unique inside a course.
@@ -127,8 +131,11 @@ function resolve(target, from) {
   if (byPath.has(relTry)) return byPath.get(relTry);
   const base = lc.split('/').pop();
   // a partial path like "Slides/Foo" or "Contracts/Contracts": match the end of a real path
-  if (lc.includes('/')) for (const [p, n] of byPath) if (p.endsWith('/' + lc)) return n;
-  return byName.get(base) || byAlias.get(lc) || byAlias.get(base) || null;
+  if (lc.includes('/')) {
+    const ends = [...byPath].filter(([p]) => p.endsWith('/' + lc)).map(([, n]) => n);
+    if (ends.length) return pick(ends, from);
+  }
+  return pick(byName.get(base), from) || pick(byAlias.get(lc), from) || pick(byAlias.get(base), from) || null;
 }
 
 // ---------- render ----------
