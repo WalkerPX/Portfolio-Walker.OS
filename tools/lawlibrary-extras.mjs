@@ -381,7 +381,10 @@ export function renderFlow(flow, siblings = []) {
 const KINDS = [
   { ext: '.txt', parse: parseExam, render: renderExam, tag: 'practice-exam',
     meta: (e) => ({ type: 'practice exam', coverage: `${e.questions.length} multiple-choice questions` }),
-    desc: (e, course) => `${course.name} practice exam: ${e.questions.length} multiple-choice questions on ${new Set(e.questions.map((q) => q.topic).filter(Boolean)).size} topics.`,
+    desc: (e, course) => {
+      const topics = new Set(e.questions.map((q) => q.topic).filter(Boolean)).size;
+      return `${course.name} practice exam: ${e.questions.length} multiple-choice questions ${topics ? `on ${topics} topics` : 'across the whole course'}.`;
+    },
     count: (e) => `${e.questions.length} questions` },
   { ext: '.essays', parse: parseEssays, render: renderEssays, tag: 'essay-practice',
     meta: (e) => ({ type: 'essay question generator', coverage: `${e.prompts.length} essay prompts with answer keys` }),
