@@ -281,11 +281,11 @@ C) It is valid for the two living children and void only for any afterborn child
 D*) It is void, because of the possibility of an afterborn child.
 = Correct. The class stays open until A dies, so A could have a child after the conveyance. That child might reach 25 more than 21 years after A and every other life in being dies.
 ===
-T has a three-year commercial lease. With L's approval, T transfers the premises to S in a document called a "sublease" for the entire remaining term. T writes that he stays liable to L. S stops paying rent, and L sues S directly. What is the most likely result in a jurisdiction that follows the cases from class?
+T has a three-year commercial lease. With L's approval, T transfers the premises to S in a document called a "sublease" for the entire remaining term. T writes that he stays liable to L. S stops paying rent, and L sues S directly. What is the most likely result?
 A) S is liable only if S signed a written promise to pay L.
 = Incorrect. An assumption would make S liable by privity of contract, but an assignee is liable for rent by privity of estate even without one.
 B*) S is liable, because the transfer of the whole remaining term is treated as an assignment.
-= Correct. In *Ernst v. Conditt*, the court looked past the label "sublease" and found an assignment based on the parties' intent and the transfer of the entire remaining term. An assignee is in privity of estate with the landlord and owes the rent directly.
+= Correct. The label "sublease" doesn't control. A transfer of the entire remaining term is an assignment. An assignee is in privity of estate with the landlord and owes the rent directly.
 C) S isn't liable, because the document calls itself a sublease.
 = Incorrect. The label doesn't control. The court decided from what was actually transferred and what the parties intended.
 D) S isn't liable, because T agreed to stay liable to L.
@@ -569,7 +569,7 @@ B) Owens wins, because paying taxes is the only act that counts for unimproved l
 C) Burr wins, but only because Owens didn't object during the 25 years.
 = Incorrect. Silence by the true owner isn't an element. Burr wins because his possession was actual, open, exclusive, hostile, and continuous for the full period.
 D*) Burr wins, because his use fit the character of the land.
-= Correct. Under *Ewing v. Burnet*, actual possession is measured by the nature of the land. Residence, cultivation, or a fence isn't required when the land isn't suited to them. Digging sand, paying taxes, and suing trespassers were acts of ownership.
+= Correct. Actual possession is measured by the nature of the land. Residence, cultivation, or a fence isn't required when the land isn't suited to them. Digging sand, paying taxes, and suing trespassers were acts of ownership.
 ===
 A city adopts a redevelopment plan for a blighted area and condemns all the property in it. One owner's department store isn't blighted, and she argues that taking it for a private redeveloper isn't a public use. Which result is most consistent with the cases from class?
 A) The taking is invalid, because her property isn't blighted.
