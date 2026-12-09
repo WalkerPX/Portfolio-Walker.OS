@@ -37,7 +37,7 @@ A) L wins, because the tenant's promise to pay rent is independent of L's duties
 B) L wins, because T stayed in the apartment instead of moving out.
 = Incorrect. This confuses habitability with constructive eviction. Constructive eviction requires leaving, but a tenant may stay and raise the warranty of habitability.
 C*) T may defend under the implied warranty of habitability and may get rent abated.
-= Correct. Under *Javins*, a residential lease carries an implied warranty of habitability. A tenant who loses heat in winter may stay, withhold rent, and use the breach as a defense to eviction.
+= Correct. Under *Hilder v. St. Peter*, every residential lease carries a non-waivable implied warranty of habitability. After notice and a reasonable time to repair, the tenant may stay, withhold rent, and use the breach as a defense.
 D) T wins only if the written lease expressly promises to provide heat.
 = Incorrect. The warranty is implied by law in residential leases and generally can't be waived. It doesn't depend on any express promise in the lease.
 ===
@@ -61,15 +61,15 @@ C) B, because a buried pipe can never be an apparent use of land.
 D) A, under an easement by necessity because the house needs a sewer.
 = Incorrect. Necessity requires strict necessity, usually a landlocked parcel. A sewer line is the kind of use covered by an easement implied from prior use, which needs only reasonable necessity.
 ===
-A large cement plant that employs 300 people emits dust and vibration that substantially damage nearby homes. The neighbors sue for an injunction. Following *Boomer v. Atlantic Cement*, what is the most likely remedy?
-A) An immediate injunction closing the plant until the dust and vibration stop.
-= Incorrect. New York's old rule called for an injunction once substantial damage was shown. *Boomer* departed from it because of the huge gap between the plant's value and the neighbors' damages.
-B) No relief at all, because the plant's economic value outweighs the neighbors' harm.
-= Incorrect. The court found a nuisance and gave the neighbors relief. Social utility affected the remedy, not whether there was liability.
-C) Past damages only, with the neighbors free to sue again for each new injury.
-= Incorrect. *Boomer* avoided repeated lawsuits. Permanent damages cover past and future harm in one award.
-D*) An injunction that ends once the plant pays the neighbors permanent damages.
-= Correct. The court granted an injunction that would be lifted when the plant paid permanent damages, which in effect gave the plant a servitude on the neighbors' land.
+A lumber mill has operated lawfully at the edge of town for decades. The town grows around it, the area becomes residential, and the city passes an ordinance banning sawmills in the district. The mill land loses more than 80 percent of its value. The owner argues the ban is a taking that requires compensation. What is the most likely result?
+A) A taking, because the ban wiped out most of the land's value.
+= Incorrect. In *Hadacheck v. Sebastian*, a drop from about $800,000 to about $60,000 didn't make the brickyard ban a taking. A large loss in value alone isn't enough.
+B) A taking, because the mill was there lawfully before the neighborhood grew up around it.
+= Incorrect. Hadacheck's brickyard also came first. Being first doesn't protect a use that has become harmful in its locality.
+C) No taking, but only if the city pays the owner's costs of moving the mill.
+= Incorrect. That's the *Spur* remedy in a private nuisance suit. A valid police-power ban requires no payment.
+D*) No taking, because the city may stop a use that has become harmful where it is.
+= Correct. Under *Hadacheck v. Sebastian*, a police-power regulation that suppresses a use harmful to the surrounding community is valid even if it sharply reduces the land's value.
 ===
 Landowner hires Worker to dig a foundation. Three feet down, Worker uncovers a sealed clay jar of gold coins about 150 years old. The true owner can't be identified. The jurisdiction doesn't recognize treasure trove and treats articles buried in the soil as embedded property. Who has the better claim to the coins?
 A) Worker, because as the finder Worker has the best claim against anyone but the true owner.
@@ -107,9 +107,9 @@ A) T wins, because repeated flooding substantially interfered with T's use of th
 B) T wins, because every commercial lease carries an implied warranty of habitability.
 = Incorrect. Most jurisdictions limit the implied warranty of habitability to residential leases. Commercial tenants generally rely on constructive eviction.
 C) L wins, because constructive eviction is available only to residential tenants.
-= Incorrect. Constructive eviction applies to commercial leases too. *Reste Realty* was a commercial case.
+= Incorrect. Constructive eviction applies to commercial leases too. *Village Commons v. Marion County Prosecutor's Office* involved a commercial office lease.
 D*) L wins, because T stayed too long after the problem began and so waived the claim.
-= Correct. A tenant must leave within a reasonable time after the landlord fails to fix the problem. In *Reste Realty* a delay was excused because the landlord kept promising repairs, but L made no such promises.
+= Correct. Constructive eviction requires the tenant to leave within a reasonable time after the landlord fails to cure (*Village Commons*). A tenant who stays and pays rent for 18 months has waived the claim.
 ===
 Seller knows the roof leaks badly and paints over the water stains on the ceilings before listing the house. The contract has an "as is" clause. Buyer's ordinary walk-through shows nothing wrong. After closing, the roof leaks into every room. Under the modern majority approach, which is correct?
 A*) Seller is liable for failing to disclose a known, material, hidden defect.
@@ -395,7 +395,7 @@ A covenant restricts every lot in a subdivision to residential use. Since then, 
 A) The covenant is unenforceable as to the edge lot, because the lot is now worth more as commercial property.
 = Incorrect. A higher value for a prohibited use isn't enough. The question is whether the covenant can still achieve its purpose.
 B*) The covenant stays enforceable, because it still substantially benefits the subdivision.
-= Correct. Changed conditions excuse a covenant only when changes are so radical that its purpose can no longer be achieved (*Western Land Co. v. Truskolaski*). Outside changes affecting border lots usually don't meet that test.
+= Correct. Changed conditions excuse a covenant only when the neighborhood has changed so much that the restriction can no longer achieve its purpose for the benefited lots. Changes inside the restricted area count for more than changes outside it.
 C) The covenant is unenforceable as to every lot, because the neighborhood's character has changed.
 = Incorrect. The interior still enjoys the residential character the covenant protects, so the subdivision as a whole hasn't changed radically.
 D) The covenant stays enforceable only if the original developer still owns a lot.
@@ -431,15 +431,15 @@ C*) Void entirely, because an afterborn child might reach 25 too remotely.
 D) Valid, because all of A's children are lives in being at the time of the conveyance.
 = Incorrect. A's future children aren't lives in being. That possibility is what breaks the gift.
 ===
-T has a month-to-month residential tenancy. T reports L to the city housing inspector for code violations, and the inspector cites L. Two weeks later, L gives proper 30-day notice ending the tenancy and gives no reason. What is the most likely result?
-A) L may terminate, because a month-to-month tenancy may be ended for any reason with proper notice.
-= Incorrect. That's the general rule, but most jurisdictions make an exception for termination in retaliation for a tenant's protected activity.
-B*) T may defend on the ground that the eviction is retaliatory.
-= Correct. Most jurisdictions bar retaliatory eviction (*Edwards v. Habib*), and many presume retaliation when termination soon follows a protected complaint.
-C) T may stay only by proving that the code violations were serious.
-= Incorrect. The defense protects the act of reporting. T doesn't have to prove the violations were serious.
-D) L may terminate, but must reimburse T's moving and relocation costs.
-= Incorrect. Retaliatory-eviction rules generally block the eviction. They don't simply attach a payment to it.
+T runs a restaurant in space leased from L. The lease lets L retake possession if T breaches. T remodels without the consent the lease requires and closes the restaurant temporarily to finish the work. While it's closed, L changes the locks. T sues for wrongful eviction. Under *Berg v. Wiley*, what is the most likely result?
+A) L wins, because the lease expressly allowed L to retake possession after a breach.
+= Incorrect. A re-entry clause doesn't authorize self-help. L had to enforce it through the courts.
+B*) T wins, because L had to use judicial process instead of self-help.
+= Correct. *Berg v. Wiley* holds that unless the tenant has abandoned or voluntarily surrendered the premises, the landlord must go to court to retake possession. The lockout was wrongful.
+C) L wins, because T abandoned the premises by closing the restaurant.
+= Incorrect. Closing temporarily to remodel isn't abandonment. T meant to come back.
+D) T wins only if L used force or breached the peace when changing the locks.
+= Incorrect. That was the older common law limit on self-help. *Berg* rejected self-help even when it's peaceable.
 ===
 O sells Brownacre to A, who doesn't record but moves in immediately and lives there openly. O later sells Brownacre to B, who pays value, never visits or inspects the property, and records. In a notice jurisdiction, who prevails?
 A*) A, because A's open possession put B on inquiry notice.
