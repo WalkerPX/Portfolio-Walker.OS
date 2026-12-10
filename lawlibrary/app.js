@@ -855,7 +855,9 @@
   // ---------------------------------------------------------------- practice exams
   // Exam notes (tools/lawlibrary-extras) render each question as .mcq with data-answer; a click locks in a choice,
   // colours it right or wrong, shows the answer and every explanation. Answers persist per exam in localStorage.
-  const QKEY = (id) => 'wll-exam:' + id;
+  // Exams whose questions were replaced get a new key, so answers saved for the old questions don't show up on the new ones.
+  const QREV = { 'property/practice-exam-1': 2, 'property/practice-exam-2': 2, 'property/practice-exam-3': 2 };
+  const QKEY = (id) => 'wll-exam:' + id + (QREV[id] ? ':r' + QREV[id] : '');
   function quizLoad(id) { try { return JSON.parse(localStorage.getItem(QKEY(id)) || '{}') || {}; } catch (_) { return {}; } }
   function quizSave(id, st) { try { localStorage.setItem(QKEY(id), JSON.stringify(st)); } catch (_) {} }
   function quizMark(q, i) {
