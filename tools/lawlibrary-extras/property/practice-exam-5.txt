@@ -7,7 +7,7 @@ A) Bello, because the ring was found on premises that Bello owns and controls.
 B) Bello, because the ring was mislaid property left in his shop.
 = Incorrect. Mislaid property is deliberately set down and then forgotten. A ring on the floor was almost certainly dropped by accident, which makes it lost.
 C*) Marcus, because a finder of lost property in a public area wins against all but the true owner.
-= Correct. Under *Bridges v. Hawkesworth*, lost property found in the public part of a shop goes to the finder, not the shopkeeper. Marcus's claim is good against everyone except the true owner.
+= Correct. A finder of lost property is entitled to it against everyone except the true owner. A ring on the floor of the waiting area was lost, not mislaid.
 D) Marcus, but only if Bello had no idea the ring was on his floor.
 = Incorrect. Bello's lack of knowledge doesn't create Marcus's right. Marcus wins because the ring was lost property in a public area, whatever Bello knew.
 ===
@@ -37,7 +37,7 @@ A) L wins, because the tenant's promise to pay rent is independent of L's duties
 B) L wins, because T stayed in the apartment instead of moving out.
 = Incorrect. This confuses habitability with constructive eviction. Constructive eviction requires leaving, but a tenant may stay and raise the warranty of habitability.
 C*) T may defend under the implied warranty of habitability and may get rent abated.
-= Correct. Under *Javins*, a residential lease carries an implied warranty of habitability. A tenant who loses heat in winter may stay, withhold rent, and use the breach as a defense to eviction.
+= Correct. Under *Hilder v. St. Peter*, every residential lease carries a non-waivable implied warranty of habitability. After notice and a reasonable time to repair, the tenant may stay, withhold rent, and use the breach as a defense.
 D) T wins only if the written lease expressly promises to provide heat.
 = Incorrect. The warranty is implied by law in residential leases and generally can't be waived. It doesn't depend on any express promise in the lease.
 ===
@@ -61,15 +61,15 @@ C) B, because a buried pipe can never be an apparent use of land.
 D) A, under an easement by necessity because the house needs a sewer.
 = Incorrect. Necessity requires strict necessity, usually a landlocked parcel. A sewer line is the kind of use covered by an easement implied from prior use, which needs only reasonable necessity.
 ===
-A large cement plant that employs 300 people emits dust and vibration that substantially damage nearby homes. The neighbors sue for an injunction. Following *Boomer v. Atlantic Cement*, what is the most likely remedy?
-A) An immediate injunction closing the plant until the dust and vibration stop.
-= Incorrect. New York's old rule called for an injunction once substantial damage was shown. *Boomer* departed from it because of the huge gap between the plant's value and the neighbors' damages.
-B) No relief at all, because the plant's economic value outweighs the neighbors' harm.
-= Incorrect. The court found a nuisance and gave the neighbors relief. Social utility affected the remedy, not whether there was liability.
-C) Past damages only, with the neighbors free to sue again for each new injury.
-= Incorrect. *Boomer* avoided repeated lawsuits. Permanent damages cover past and future harm in one award.
-D*) An injunction that ends once the plant pays the neighbors permanent damages.
-= Correct. The court granted an injunction that would be lifted when the plant paid permanent damages, which in effect gave the plant a servitude on the neighbors' land.
+A coal company sells the surface of a lot to a homeowner. The deed keeps the company's right to mine the coal underneath, and the buyer waives any claim for damage from mining. A later state statute forbids any mining that causes homes to subside, which makes the company's coal under the lot impossible to mine. Under *Pennsylvania Coal Co. v. Mahon*, the statute is most likely:
+A) Valid, because the public strongly wants homes protected from subsidence.
+= Incorrect. Holmes warned that a strong public desire to improve the public condition isn't enough to skip the constitutional route of paying for the change.
+B) Valid, because a regulation of how land is used can never amount to a taking.
+= Incorrect. *Mahon* is the case that first held a regulation can be a taking.
+C) A taking only if state officials physically entered the company's land.
+= Incorrect. Nothing was physically taken in *Mahon*. A regulation alone can be a taking.
+D*) A taking, because the regulation goes too far by making the coal rights worthless.
+= Correct. *Mahon* held that "if regulation goes too far it will be recognized as a taking." Wiping out the company's right to mine the coal it had kept went too far.
 ===
 Landowner hires Worker to dig a foundation. Three feet down, Worker uncovers a sealed clay jar of gold coins about 150 years old. The true owner can't be identified. The jurisdiction doesn't recognize treasure trove and treats articles buried in the soil as embedded property. Who has the better claim to the coins?
 A) Worker, because as the finder Worker has the best claim against anyone but the true owner.
@@ -107,9 +107,9 @@ A) T wins, because repeated flooding substantially interfered with T's use of th
 B) T wins, because every commercial lease carries an implied warranty of habitability.
 = Incorrect. Most jurisdictions limit the implied warranty of habitability to residential leases. Commercial tenants generally rely on constructive eviction.
 C) L wins, because constructive eviction is available only to residential tenants.
-= Incorrect. Constructive eviction applies to commercial leases too. *Reste Realty* was a commercial case.
+= Incorrect. Constructive eviction applies to commercial leases too. *Village Commons v. Marion County Prosecutor's Office* involved a commercial office lease.
 D*) L wins, because T stayed too long after the problem began and so waived the claim.
-= Correct. A tenant must leave within a reasonable time after the landlord fails to fix the problem. In *Reste Realty* a delay was excused because the landlord kept promising repairs, but L made no such promises.
+= Correct. Constructive eviction requires the tenant to leave within a reasonable time after the landlord fails to cure (*Village Commons*). A tenant who stays and pays rent for 18 months has waived the claim.
 ===
 Seller knows the roof leaks badly and paints over the water stains on the ceilings before listing the house. The contract has an "as is" clause. Buyer's ordinary walk-through shows nothing wrong. After closing, the roof leaks into every room. Under the modern majority approach, which is correct?
 A*) Seller is liable for failing to disclose a known, material, hidden defect.
@@ -131,15 +131,15 @@ C) It becomes a prescriptive easement, because A used it openly for more than 30
 D) It continues, but only if A has used it at some point within the past 10 years.
 = Incorrect. Nonuse isn't what ends an easement by necessity. The end of the necessity is.
 ===
-A cattle feedlot operates lawfully in a rural area. Developer then builds a retirement community nearby. As the development grows, the feedlot's odors and flies make the homes unpleasant to live in. Developer sues to enjoin the feedlot. Which result is most consistent with *Spur Industries v. Del Webb*?
-A) No injunction, because Developer came to the nuisance after the feedlot was established.
-= Incorrect. Coming to the nuisance didn't bar relief. The feedlot was a public nuisance to the many residents, so the court enjoined it.
-B) An unconditional injunction, because the feedlot is a public nuisance to the residents.
-= Incorrect. The court didn't stop there. Because Developer brought the people to the nuisance, it made Developer pay the feedlot's costs.
-C) Damages only, because the feedlot was there first and operated lawfully.
-= Incorrect. Priority in time didn't immunize the feedlot. The court protected the residents with an injunction.
-D*) An injunction, with Developer paying the feedlot's reasonable costs of moving or shutting down.
-= Correct. *Spur* enjoined the feedlot to protect the residents but required Developer, which came to the nuisance, to indemnify the feedlot.
+A city's zoning ordinance limits each home to a single "family," defined narrowly enough that a grandmother can't live with her son and two grandsons who are cousins rather than brothers. The city prosecutes her because one grandson lives with her. Which result is most consistent with the cases from class?
+A) The ordinance is valid under *Belle Terre*, because limits on who may share a home are rational.
+= Incorrect. *Belle Terre* involved unrelated people. *Moore* distinguished an ordinance that splits up members of an extended family.
+B) The ordinance is valid, because *Euclid* lets a city decide who counts as a family.
+= Incorrect. *Euclid* upheld zoning of land uses generally. It doesn't let a city reach into the makeup of an extended family.
+C) The ordinance is invalid, because any limit on a home's occupants violates due process.
+= Incorrect. *Belle Terre* upheld a limit on the number of unrelated occupants.
+D*) The ordinance is invalid, because it intrudes on an extended family's choice to live together.
+= Correct. *Moore v. City of East Cleveland* struck down the ordinance. Unlike *Belle Terre*, it regulated relatives' living together, so the city needed much stronger justification than it had.
 ===
 In 2012, Ann enters Olsen's vacant lot without permission, fences it, plants a garden, and uses it openly, exclusively, and continuously. In 2018 she moves out of state and leaves the lot. Two months later, Cole, who has no connection to Ann, moves onto the lot and uses it the same way until 2024, when Olsen sues to eject him. The adverse possession period is 10 years. Who is likely to prevail?
 A) Cole, because the lot was adversely possessed for about 12 years in total.
@@ -201,15 +201,15 @@ C*) It's misuse, though some courts award damages instead of an injunction.
 D) The misuse automatically terminates the easement, even as to Parcel B.
 = Incorrect. Misuse can support an injunction or damages, but it doesn't end the easement.
 ===
-A state statute requires apartment landlords to let cable companies install a junction box of about one cubic foot on their roofs, in exchange for a one-time payment of $1. Is the statute a taking?
-A*) Yes, because a permanent physical occupation is a per se taking, however small.
-= Correct. *Loretto* holds that a permanent physical occupation authorized by the government is a taking regardless of its size or the public interest. Size affects only the amount of compensation owed.
-B) No, because the economic impact on the landlord is too trivial to matter.
-= Incorrect. Economic impact is a *Penn Central* factor. A permanent physical occupation is a categorical taking that skips the balancing.
-C) No, because spreading cable access serves a legitimate public purpose.
-= Incorrect. A public purpose is required for any taking but doesn't excuse paying for one. The question is whether compensation is owed.
-D) Yes, but only if the box reduces the building's value by more than half.
-= Incorrect. No value threshold applies to physical occupations. Even a trivial occupation counts.
+A growing suburban township zones nearly all its land for single-family homes on large lots and bars apartments and townhouses, which keeps out low- and moderate-income families. Under *Southern Burlington County NAACP v. Township of Mount Laurel*, what must the township do?
+A*) Use its zoning to give a realistic opportunity for low- and moderate-income housing.
+= Correct. *Mount Laurel* held that a developing municipality has a presumptive obligation to plan and provide, through its land use regulations, a reasonable opportunity for a variety of housing, including low- and moderate-income housing.
+B) Nothing, because under *Euclid* zoning is valid unless it's clearly arbitrary.
+= Incorrect. *Mount Laurel* rested on the New Jersey Constitution's general welfare requirement, and deference didn't save exclusionary zoning.
+C) Build public housing with its own money for every family its zoning keeps out.
+= Incorrect. The obligation is to allow the housing through its land use rules, not to build it.
+D) Allow apartments only if the neighboring towns agree to share the burden.
+= Incorrect. Each developing municipality has its own obligation. It can't make that obligation depend on its neighbors.
 ===
 In 2005, Pratt begins adversely possessing Blackacre. The record owner, Olivia, is 8 years old. The statute provides: "An action to recover real property must be brought within 10 years after the cause of action accrues. If the owner is a minor when it accrues, the owner may sue within 5 years after reaching age 18." In what year does Pratt acquire title?
 A) 2015
@@ -271,15 +271,15 @@ C*) An injunction only, through an equitable servitude.
 D) Neither, because a height restriction doesn't touch and concern the land.
 = Incorrect. A restriction on building on the land touches and concerns it. That isn't the defect here.
 ===
-Owner pays $975,000 for two beachfront lots, intending to build homes. A new state statute then forbids any permanent habitable structure on the lots, which leaves them without economically beneficial use. What is the likely result?
-A) No taking, because the statute prevents serious harm to the public.
-= Incorrect. *Lucas* rejected the harm/benefit line as the test for a total wipeout. A total deprivation is a taking unless background principles already barred the use.
-B*) A per se taking, unless state nuisance or property law already barred the use.
-= Correct. *Lucas* holds that a regulation leaving land with no economically beneficial use is a categorical taking, except where "background principles" of state law already prohibited the use.
-C) A taking only if it fails the *Penn Central* balancing test.
-= Incorrect. *Penn Central* governs partial losses in value. A total loss of economic use triggers the *Lucas* per se rule.
-D) No taking, because Owner can still use the lots for recreation.
-= Incorrect. Residual uses like picnicking aren't economically beneficial use, so they don't avoid the *Lucas* rule.
+A village divides its land into use districts and keeps apartment buildings out of its single-family districts. An owner whose land would be worth far more for industrial use challenges the ordinance as a violation of due process. Under *Village of Euclid v. Ambler Realty Co.*, what is the most likely result?
+A) Invalid, because the ordinance sharply cuts the value of the owner's land.
+= Incorrect. Ambler's land also lost much of its value, and the Court still upheld the ordinance.
+B*) Valid, because regulating land uses falls within the state's police power.
+= Correct. *Euclid* held that the police power includes regulating land uses through zoning, including separating apartments from single-family homes.
+C) Invalid, because zoning may restrict only uses that amount to nuisances.
+= Incorrect. Apartments aren't nuisances, and *Euclid* still let the village keep them out of single-family districts.
+D) Valid, but only if the village compensates the owner for the lost value.
+= Incorrect. *Euclid* treated zoning as a police-power regulation, not a taking, so no compensation was required.
 ===
 In 2005, Pratt begins adversely possessing Whiteacre. The statute provides: "An action must be brought within 10 years after the cause of action accrues. If the owner is a minor or incompetent when it accrues, the owner may sue within 5 years after the disability ends." The owner, Quinn, is a competent adult in 2005. He is declared incompetent in 2009 and remains so until his death in 2017. When does Pratt acquire title?
 A*) 2015, because Quinn's later incompetence doesn't extend the period.
@@ -331,15 +331,15 @@ C) A, because C had actual notice of A's earlier deed when B gave C the land.
 D) C, because recording acts treat a gift the same as a purchase for value.
 = Incorrect. C wins, but not for this reason. Recording acts protect purchasers for value, and a donee isn't one.
 ===
-A developer divides a tract into 100 lots under a general plan for a single-family neighborhood. The deeds to the first 90 lots restrict them to single-family use. Through an oversight, the deed to Lot 91 has no restriction. Lot 91's current owner, who bought after the neighborhood was fully built with single-family homes, plans to build a gas station. May the neighbors enjoin it?
-A*) Yes, under an implied reciprocal negative servitude.
-= Correct. Under *Sanborn v. McLean*, sales under a common scheme impose the restriction on the lots the developer kept. The owner had inquiry notice from the neighborhood's uniform character.
-B) No, because nothing in Lot 91's own chain of title restricts its use.
-= Incorrect. The servitude arose when the developer sold the earlier restricted lots, and a buyer can be bound through inquiry notice.
-C) No, because a restriction on land must be in a signed writing to satisfy the Statute of Frauds.
-= Incorrect. The restrictions in the earlier deeds satisfy the writing requirement, and courts treat the implied servitude as arising from them.
-D) Yes, but only if the neighborhood has a homeowners' association to bring the suit.
-= Incorrect. Any lot owner who benefits from the common scheme may enforce it. No association is needed.
+A 530-unit condominium's recorded declaration bars all pets except fish and birds. An owner keeps three indoor cats that bother no one and argues the restriction is unreasonable as applied to her. Under *Nahrstedt v. Lakeside Village Condominium Ass'n*, is the restriction enforceable?
+A*) Yes, because a recorded restriction is presumed reasonable and judged by the whole community.
+= Correct. *Nahrstedt* held that restrictions in a recorded declaration are enforced unless they're arbitrary, their burdens substantially outweigh their benefits, or they violate public policy. Reasonableness is judged by the development as a whole.
+B) No, because her cats are quiet and do no harm to the other owners.
+= Incorrect. *Nahrstedt* refused to judge a recorded restriction case by case based on one owner's circumstances.
+C) No, because a restriction on pets doesn't touch and concern the land.
+= Incorrect. A rule about how owners may use their units concerns the land and binds every owner.
+D) Yes, but only against owners who personally signed the declaration.
+= Incorrect. A recorded declaration binds all later owners as servitudes, without any personal signature.
 ===
 A city's landmarks law designates a historic train station a landmark and denies the owner permission to build a 50-story office tower above it. The owner can still run the station profitably and has transferable development rights usable on nearby parcels. Is the denial likely a taking?
 A) Yes, because the owner has lost the entire value of the air rights above the station.
@@ -395,21 +395,21 @@ A covenant restricts every lot in a subdivision to residential use. Since then, 
 A) The covenant is unenforceable as to the edge lot, because the lot is now worth more as commercial property.
 = Incorrect. A higher value for a prohibited use isn't enough. The question is whether the covenant can still achieve its purpose.
 B*) The covenant stays enforceable, because it still substantially benefits the subdivision.
-= Correct. Changed conditions excuse a covenant only when changes are so radical that its purpose can no longer be achieved (*Western Land Co. v. Truskolaski*). Outside changes affecting border lots usually don't meet that test.
+= Correct. Changed conditions excuse a covenant only when the neighborhood has changed so much that the restriction can no longer achieve its purpose for the benefited lots. Changes inside the restricted area count for more than changes outside it.
 C) The covenant is unenforceable as to every lot, because the neighborhood's character has changed.
 = Incorrect. The interior still enjoys the residential character the covenant protects, so the subdivision as a whole hasn't changed radically.
 D) The covenant stays enforceable only if the original developer still owns a lot.
 = Incorrect. The lot owners hold the benefit, not just the developer. The developer's ownership doesn't matter.
 ===
-A bakery owner applies for a permit to double the size of her shop. The city will grant it only if she dedicates a strip of her land for a public bike path. The city says the path will offset increased traffic but makes no individualized finding about how much traffic the expansion will add. Is the condition likely constitutional?
-A*) No, because the city hasn't shown rough proportionality.
-= Correct. There's an essential nexus between the condition and traffic (*Nollan*), but *Dolan* also requires an individualized showing that the dedication is roughly proportional to the project's impact.
-B) Yes, because the owner chose to apply for a permit and could have declined the condition.
-= Incorrect. Under the unconstitutional conditions doctrine, the government can't require a property owner to give up the right to compensation as the price of a permit.
-C) Yes, because reducing traffic congestion is a legitimate public interest.
-= Incorrect. A legitimate interest satisfies only the nexus requirement. Rough proportionality is a separate requirement that the city hasn't met.
-D) No, because a city may never require a dedication of land as a permit condition.
-= Incorrect. Exactions are allowed if they meet the nexus and rough proportionality tests.
+A commercial lease says the tenant may not assign without the landlord's written consent and says nothing more. The tenant finds a financially solid assignee who will use the space the same way. The landlord refuses consent only to get higher rent. Under *Kendall v. Ernest Pestana, Inc.*, may the landlord refuse?
+A*) No, because the landlord may refuse only for a commercially reasonable reason.
+= Correct. *Kendall* held that when a commercial lease requires consent without saying more, the landlord may withhold it only for a commercially reasonable objection. Wanting higher rent isn't one.
+B) Yes, because when the lease is silent the landlord may refuse for any reason.
+= Incorrect. That was the old common law approach, which *Kendall* rejected.
+C) Yes, because the original tenant stays liable on privity of contract after the assignment.
+= Incorrect. The tenant's continuing liability doesn't give the landlord an unlimited veto over the transfer.
+D) No, because a clause requiring the landlord's consent to an assignment is void.
+= Incorrect. Consent clauses are valid. *Kendall* only requires the landlord to act reasonably under them.
 ===
 Farmer raises red foxes, which are native to the region, in a fenced pen. One escapes and lives in the nearby national forest for eight months with no tendency to return. Hunter, who has a valid license, kills it in the forest. Farmer sues Hunter for conversion. Who is likely to prevail?
 A*) Hunter, because the fox returned to its natural liberty.
@@ -431,15 +431,15 @@ C*) Void entirely, because an afterborn child might reach 25 too remotely.
 D) Valid, because all of A's children are lives in being at the time of the conveyance.
 = Incorrect. A's future children aren't lives in being. That possibility is what breaks the gift.
 ===
-T has a month-to-month residential tenancy. T reports L to the city housing inspector for code violations, and the inspector cites L. Two weeks later, L gives proper 30-day notice ending the tenancy and gives no reason. What is the most likely result?
-A) L may terminate, because a month-to-month tenancy may be ended for any reason with proper notice.
-= Incorrect. That's the general rule, but most jurisdictions make an exception for termination in retaliation for a tenant's protected activity.
-B*) T may defend on the ground that the eviction is retaliatory.
-= Correct. Most jurisdictions bar retaliatory eviction (*Edwards v. Habib*), and many presume retaliation when termination soon follows a protected complaint.
-C) T may stay only by proving that the code violations were serious.
-= Incorrect. The defense protects the act of reporting. T doesn't have to prove the violations were serious.
-D) L may terminate, but must reimburse T's moving and relocation costs.
-= Incorrect. Retaliatory-eviction rules generally block the eviction. They don't simply attach a payment to it.
+T runs a restaurant in space leased from L. The lease lets L retake possession if T breaches. T remodels without the consent the lease requires and closes the restaurant temporarily to finish the work. While it's closed, L changes the locks. T sues for wrongful eviction. Under *Berg v. Wiley*, what is the most likely result?
+A) L wins, because the lease expressly allowed L to retake possession after a breach.
+= Incorrect. A re-entry clause doesn't authorize self-help. L had to enforce it through the courts.
+B*) T wins, because L had to use judicial process instead of self-help.
+= Correct. *Berg v. Wiley* holds that unless the tenant has abandoned or voluntarily surrendered the premises, the landlord must go to court to retake possession. The lockout was wrongful.
+C) L wins, because T abandoned the premises by closing the restaurant.
+= Incorrect. Closing temporarily to remodel isn't abandonment. T meant to come back.
+D) T wins only if L used force or breached the peace when changing the locks.
+= Incorrect. That was the older common law limit on self-help. *Berg* rejected self-help even when it's peaceable.
 ===
 O sells Brownacre to A, who doesn't record but moves in immediately and lives there openly. O later sells Brownacre to B, who pays value, never visits or inspects the property, and records. In a notice jurisdiction, who prevails?
 A*) A, because A's open possession put B on inquiry notice.
@@ -511,15 +511,15 @@ C) An owner who divided her own conforming lot, leaving one piece undersized, an
 D) An owner who wants to run a business on a residential lot just like every other lot in the district.
 = Incorrect. That's a use variance with nothing unique about the lot. Relief would have to come through rezoning.
 ===
-L holds a life estate in a large Victorian house. The surrounding area has become entirely industrial, and the house is no longer usable as a residence. L tears it down and builds a warehouse, which greatly increases the property's market value. R, who holds the remainder, sues for waste. Which result is most consistent with modern law?
-A*) L wins, because conditions changed and the property's value went up.
-= Correct. This is ameliorative waste, as in *Melms v. Pabst Brewing*. Modern courts don't impose liability when conditions have changed substantially and the change doesn't reduce the property's value.
-B) R wins, because any material change to the property is waste, whatever its effect on value.
-= Incorrect. That was the strict old English view. Modern law looks at whether the remainder's value was harmed.
-C) R wins, because a life tenant may never demolish an existing structure.
-= Incorrect. No absolute rule forbids demolition. *Melms* allowed exactly that under changed conditions.
-D) L wins, because R consented by not objecting before the demolition.
-= Incorrect. L wins, but not because R stayed silent. L wins because the change was reasonable and didn't harm the remainder.
+A, who holds a life estate in the family farm, turns the farmhouse into a restaurant. The change increases the property's market value, but R, who holds the remainder, objects that the farm was meant to pass down as a farm. Using the types of waste from class, what has A committed?
+A*) Ameliorative waste, because A changed the property's character.
+= Correct. Ameliorative waste is changing the character of the property, even when the change increases its value.
+B) No waste, because waste requires a decrease in the property's value.
+= Incorrect. Ameliorative waste counts even when the value goes up.
+C) Voluntary waste, because A took affirmative steps to change the land.
+= Incorrect. Voluntary waste is an affirmative act that decreases future value, and here the value rose.
+D) Permissive waste, because A neglected the farm while running the restaurant.
+= Incorrect. Permissive waste is failing to preserve and protect the property. A made a deliberate change instead.
 ===
 In 2010, O conveys Greenacre to A by general warranty deed. In fact, X owned a 10-foot strip along the boundary that the deed included. In 2024, X sues and evicts A from the strip. The statute of limitations for contract claims is 10 years. A sues O for breach of the covenants of seisin and of warranty. Which is correct?
 A) Both claims are timely, because A didn't discover the defect until 2024.
@@ -567,7 +567,7 @@ A) No, because zoning ordinances never affect whether title is marketable.
 B) No, because Buyer could simply apply to the town for a variance.
 = Incorrect. A variance isn't guaranteed. Buyer doesn't have to buy into a lawsuit or a zoning proceeding.
 C*) Yes, because an existing zoning violation makes title unmarketable.
-= Correct. Under *Lohmeyer v. Bower*, a current violation exposes the buyer to litigation and renders title unmarketable.
+= Correct. Marketable title must be free of unwaived encumbrances and not subject to an unreasonable risk of litigation. A current violation exposes Buyer to an enforcement action.
 D) Yes, because the existence of any zoning restriction makes title unmarketable.
 = Incorrect. Zoning restrictions by themselves don't affect marketability. Only a violation does.
 ===
