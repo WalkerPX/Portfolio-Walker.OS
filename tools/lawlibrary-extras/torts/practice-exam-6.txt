@@ -1,0 +1,553 @@
+title: Practice Exam 6
+intro: The hardest set, written in midterm style. Most questions ask which fact matters most, which argument is strongest, or what changes the result, so you have to weigh the facts against each element rather than recall a rule. No case names; Indiana rules apply where the question says so.
+description: Practice Exam 6 for Torts: 50 midterm-style questions (best argument, which fact matters most, what changes the result) across all seven units, with no case names.
+===
+topic: Battery: proving intent
+A farmer sprayed a strong pesticide along his fence line, and the mist drifted onto children playing in the neighbor's yard. The children's parents sue for battery. Which fact most helps them prove intent?
+A) The pesticide was strong enough to make the children ill.
+= Incorrect. Harm goes to damages, not to whether he intended the contact.
+B) The farmer had argued with the neighbors the week before.
+= Incorrect. Ill will is weak evidence of intent without knowledge that the spray would reach them.
+C*) He saw the children and knew the wind was carrying the spray toward them.
+= Correct. Battery's intent can be knowledge that a contact is substantially certain. Spraying while knowing the wind would carry the mist onto the children supplies it.
+D) He used more pesticide than the label recommended.
+= Incorrect. Overuse suggests carelessness, which goes to negligence, not intent.
+===
+topic: Battery in Indiana: the manner of the touch
+In Indiana, a parent sues a school security guard for battery after he put his hand on her shoulder during pickup. Which fact best supports the claim under Indiana's instruction?
+A*) He shoved her shoulder while shouting insults at her.
+= Correct. Indiana's instruction requires a touching in a rude, insolent or angry manner. A shove accompanied by shouted insults fits; a guiding touch doesn't.
+B) She had a sore shoulder from an earlier injury.
+= Incorrect. Her sensitivity goes to damages, not to the manner of the touch.
+C) He touched her to steer her away from the bus lane as the buses pulled in to load children.
+= Incorrect. A protective, guiding touch isn't rude, insolent or angry.
+D) She hadn't given him permission to touch her.
+= Incorrect. Lack of permission alone doesn't make an ordinary touch a battery.
+===
+topic: Assault: what changes the result
+A man swung a baseball bat at his neighbor's head from behind and missed. The neighbor, facing away, never knew. Which added fact would most likely give the neighbor an assault claim?
+A) The bat was heavy enough to have killed him if the swing had connected.
+= Incorrect. The danger of the blow doesn't supply awareness.
+B) A witness told the neighbor about it an hour later, and he was terrified.
+= Incorrect. Later knowledge doesn't satisfy the apprehension element.
+C) The man intended only to scare the neighbor, not to hit him with the bat.
+= Incorrect. Intent to frighten is enough for assault, but the neighbor still must be aware.
+D*) The neighbor turned and saw the bat coming before it missed.
+= Correct. Assault requires the plaintiff's apprehension of an imminent contact, which requires awareness at the time.
+===
+topic: Assault: the defendant's best argument
+At midnight, a man texted his ex-roommate from across town: "I'm coming over right now to beat you senseless." The roommate was terrified and barricaded the door. The man never came. What is his best argument against an assault claim?
+A) He didn't actually intend to carry out the threat.
+= Incorrect. Intent to cause apprehension suffices, so this is weak.
+B*) He was miles away, so no contact was imminent.
+= Correct. Assault requires apprehension of an imminent contact. A threat from across town promises harm in the future, not imminently.
+C) The roommate's fear was unreasonable, since threats made by text message are never taken seriously.
+= Incorrect. Many people take texted threats seriously; the problem is imminence.
+D) Words alone, such as a text message, can never be an assault.
+= Incorrect. Words can contribute to an assault; the defect here is imminence.
+===
+topic: Transferred intent: the weakest claim
+Aiming to punch his rival, a man swung at him in a restaurant. The rival ducked, and the punch hit a waiter. The waiter's young daughter, watching from the kitchen, was badly upset. Which claim is weakest?
+A) The rival's assault claim.
+= Incorrect. The rival saw the punch coming, so assault is strong.
+B) The waiter's battery claim, by transferred intent.
+= Incorrect. Intent to batter the rival transfers to the waiter.
+C) The rival's claim for nominal damages for assault.
+= Incorrect. Assault supports at least nominal damages, and this one is strong.
+D*) The daughter's IIED claim, based on transferring the man's intent.
+= Correct. Transferred intent works among the five trespass torts, not IIED. The daughter's claim must stand on its own intent or recklessness and outrage, which the facts don't show.
+===
+topic: False imprisonment: which fact helps the store
+A store employee locked a suspected shoplifter in a stockroom for forty minutes. Which fact most helps the store defend against false imprisonment?
+A*) The stockroom had an unlocked door to the hallway, and she knew it.
+= Correct. Confinement isn't complete if the plaintiff knows of a reasonable means of escape. A known, unlocked door is one.
+B) She could have climbed out through a small second-floor window.
+= Incorrect. A dangerous or unreasonable exit doesn't defeat confinement.
+C) Forty minutes is less than an hour.
+= Incorrect. Confinement for any appreciable time can count.
+D) She had no other plans that afternoon and wasn't in any hurry to leave the store.
+= Incorrect. Missing nothing doesn't negate confinement.
+===
+topic: IIED: proving severity
+An employee sued her supervisor for IIED after months of degrading abuse. Which fact most helps prove severe emotional distress?
+A) She said she was upset and embarrassed.
+= Incorrect. Upset and embarrassment alone usually don't meet the severity element.
+B) Her coworkers agreed the supervisor was cruel.
+= Incorrect. That goes to outrageousness, not to the severity of her distress.
+C*) She was diagnosed with major depression and hospitalized.
+= Correct. Severe distress is the kind no reasonable person could be expected to endure; a diagnosis and hospitalization are strong evidence of it.
+D) She quit her job to get away from the supervisor and looked for new work for several months.
+= Incorrect. Quitting is some evidence, but much weaker than a diagnosis and hospitalization.
+===
+topic: IIED: the defendant's best argument
+A landlord, as the lease allowed, declined to renew a long-time tenant's lease so he could move his daughter in. He told her curtly by letter. She was devastated. What is the landlord's best argument?
+A) She suffered no physical injury from receiving the letter.
+= Incorrect. IIED doesn't require physical injury.
+B*) Lawfully declining to renew isn't extreme and outrageous.
+= Correct. IIED requires conduct beyond all bounds of decency. Exercising a legal right in an ordinary way, even curtly, doesn't qualify.
+C) He didn't intend to cause her any distress by sending the letter.
+= Incorrect. Intent or recklessness could be argued either way; outrageousness is the clearer defect.
+D) She could have found another apartment easily in the same neighborhood at a similar rent.
+= Incorrect. Ease of finding housing doesn't address outrage.
+===
+topic: IIED: what strengthens outrage
+A man repeatedly insulted his coworker about her accent. Which added fact most strengthens her argument that his conduct was extreme and outrageous?
+A*) He was her supervisor, and he did it daily for months in front of others.
+= Correct. Abuse of a position of power and a long pattern of conduct are key factors in finding outrageousness.
+B) The insults were vulgar.
+= Incorrect. Mere insults, even vulgar ones, usually aren't outrageous.
+C) She found the insults hurtful and offensive.
+= Incorrect. Her reaction goes to distress, not to the conduct.
+D) He apologized privately to her afterward and asked her not to report him to human resources.
+= Incorrect. That doesn't add to the outrageousness of the conduct itself.
+===
+topic: Vicarious liability: the key fact
+A delivery company's driver ran a red light and injured a cyclist. The company says the driver was an independent contractor. Which fact matters most to vicarious liability?
+A) The driver owned the truck and paid for its fuel and repairs himself.
+= Incorrect. Ownership of tools is one factor, but weaker than control.
+B) The driver was paid per delivery rather than by the hour or by salary.
+= Incorrect. Payment method is a minor factor.
+C) The company's logo was painted on the truck door, and the driver wore a company jacket on his route.
+= Incorrect. Branding matters to the public's view but less than actual control.
+D*) Whether the company controlled how he did the work.
+= Correct. The employee-versus-independent-contractor line turns mainly on the right to control the manner of the work. Employers are vicariously liable; hirers of independent contractors generally aren't.
+===
+topic: Trespass to land: an irrelevant fact
+A hiker crossed a posted private meadow without permission. The owner sues for trespass. Which of the hiker's points is irrelevant to liability?
+A) He intended to walk where he walked.
+= Incorrect. This is relevant: intent to enter is the core element.
+B*) He did no damage to the meadow.
+= Correct. Trespass to land requires no damage; the owner can recover nominal damages for the intrusion.
+C) He had the owner's permission.
+= Incorrect. Consent would be a complete defense, so it's highly relevant, though the facts say he had none.
+D) The owner was the actual possessor of the meadow and had been living on the land for years.
+= Incorrect. Possession matters because trespass protects the possessor.
+===
+topic: Chattel torts: what makes it conversion
+A neighbor borrowed a man's chainsaw without asking. Which added fact most strongly supports conversion rather than trespass to chattels?
+A) He used it for an afternoon.
+= Incorrect. Brief use points to trespass to chattels.
+B) He returned it slightly dull.
+= Incorrect. Minor harm points to trespass to chattels.
+C*) He sold it to a stranger at a yard sale.
+= Correct. Conversion is an interference so serious the defendant should pay full value. Selling the chattel to a third party is a classic example.
+D) He forgot to tell the man he had borrowed it, and the man spent an afternoon searching his garage and yard for it.
+= Incorrect. The inconvenience is minor and points to trespass to chattels.
+===
+topic: Consent in sports: the key fact
+During a recreational hockey game, a player was checked hard into the boards and broke his collarbone. He sues for battery. Which fact best supports the defense of consent?
+A*) Checking like this is a common, accepted part of the game as the league plays it.
+= Correct. Participants consent to contacts within the rules and usages of the game. If this kind of check is accepted play, it falls within his consent.
+B) The checking player didn't mean to break his collarbone.
+= Incorrect. Battery requires intent to make contact, not to injure, so this doesn't establish consent.
+C) The injured player had signed up for the league.
+= Incorrect. Joining shows consent only to contacts within the game's rules and usages.
+D) The injury was an accident.
+= Incorrect. That isn't a consent argument.
+===
+topic: Consent: exceeding the scope
+A volunteer youth-football coach demonstrated a tackle on a 13-year-old player. The player sued for battery. Which fact most supports his argument that the contact exceeded his consent?
+A) He was injured.
+= Incorrect. Injury alone doesn't show the contact exceeded consent.
+B) He'd been playing football for only a few weeks.
+= Incorrect. Inexperience isn't the strongest fact.
+C) His parents never signed a consent form.
+= Incorrect. A form isn't required for consent to ordinary contact in a sport.
+D*) The much larger adult coach slammed him down without warning, using force never used in practice.
+= Correct. Consent extends only to contacts within the scope of the activity. A large adult slamming a child to the ground without warning, using force beyond what practice involved, likely exceeds it.
+===
+topic: Self-defense: the fact that defeats it
+In a bar, a smaller, unarmed patron shoved a larger man, who then punched the patron hard and knocked him out. Which fact most undermines the larger man's self-defense claim?
+A) The patron was unarmed.
+= Incorrect. Unarmed attackers can still pose threats that justify reasonable force.
+B*) The patron had already turned to walk away when he was punched.
+= Correct. Self-defense permits reasonable force against an imminent threat. Once the attacker turns away, the threat is over, and force becomes retaliation.
+C) The larger man had been drinking.
+= Incorrect. Drinking doesn't by itself defeat the privilege.
+D) The bar was crowded with other customers, and the bartender had already called the police.
+= Incorrect. These facts matter less than whether the threat had ended.
+===
+topic: Defense of property: the intruder's best argument
+A homeowner rigged a shotgun to fire when the door of an unoccupied shed was opened. An intruder was hit in the leg. What is the intruder's best argument?
+A) He didn't know the shed was private property.
+= Incorrect. Ignorance of ownership is a weak argument and isn't the key flaw.
+B) He was only looking for shelter from the cold.
+= Incorrect. That might matter for necessity, but the facts don't develop it.
+C*) Deadly force can't protect property alone, even by a device.
+= Correct. Defense of property permits only reasonable, non-deadly force, and an owner can't use a device to inflict harm he couldn't inflict in person.
+D) The homeowner didn't post a sign warning that the shed was guarded by a spring gun.
+= Incorrect. A sign wouldn't make a spring gun lawful; this argument is too weak.
+===
+topic: Necessity: what changes compensation
+Firefighters intentionally destroyed a homeowner's garage. Which fact would most likely mean the homeowner gets no compensation from them?
+A*) They destroyed it to stop a fire that threatened the whole town.
+= Correct. Public necessity, destroying property to avert a public disaster, is a complete privilege, so the actors owe nothing.
+B) They destroyed it to save only the house next door.
+= Incorrect. Saving a single private property looks more like private necessity, which requires compensation.
+C) The garage was worth very little.
+= Incorrect. Value doesn't determine whether the privilege is complete.
+D) The firefighters acted carefully.
+= Incorrect. Care doesn't decide between private and public necessity.
+===
+topic: Private necessity: the shipowner's best argument
+During a storm, a ship stayed tied to a private dock to avoid being lost at sea. The dock owner sues for damage to the dock. Which is the shipowner's best argument?
+A) The crew acted reasonably in staying at the dock.
+= Incorrect. Reasonableness doesn't excuse paying for damage under private necessity.
+B*) The storm would have damaged the dock just as badly without the ship.
+= Correct. Private necessity requires the actor to pay for damage his use caused. If the storm alone would have caused the same damage, the ship didn't cause it.
+C) The storm was an act of God, which excuses all damage.
+= Incorrect. The storm doesn't excuse damage the ship caused by being there.
+D) The dock owner had let ships tie up there on calm days in the past, without objecting or charging any fee.
+= Incorrect. Past permission on calm days doesn't address storm damage.
+===
+topic: Duty to rescue: the best argument
+Two friends went drinking. One was beaten by strangers. The other drove him around for hours, then left him unconscious in a parked car overnight, and he died. What is the estate's best argument that the friend owed a duty?
+A) The friend could easily have called for help.
+= Incorrect. Ease of rescue doesn't create a duty by itself.
+B) The friend was present when the beating happened.
+= Incorrect. Presence alone doesn't create a duty.
+C*) By putting him in the car and driving him around, the friend undertook to help him.
+= Correct. One who undertakes to aid another must use reasonable care. The friend's conduct can be read as an undertaking, and the two were also companions on a joint social venture.
+D) The friend had been drinking and was impaired, which made his judgment about the injuries unreasonable.
+= Incorrect. Impairment doesn't create a duty.
+===
+topic: Duty: what creates one
+Teenage guests at a house used a shed to build a pipe bomb, which exploded and injured one of them. The homeowners saw them working but said nothing. Which added fact would most likely create a duty?
+A) The homeowners saw the teens through a window.
+= Incorrect. Merely seeing them doesn't create a duty to act.
+B) The homeowners owned the shed.
+= Incorrect. Ownership alone doesn't create a duty to stop guests' conduct.
+C) The homeowners were the parents of one of the boys.
+= Incorrect. A parent-child relationship might matter for their own child, but this fact alone is weaker.
+D*) The homeowners supplied the powder and helped build the device.
+= Correct. Participation is misfeasance: by helping build the bomb, the homeowners created the risk, so they owed a duty of reasonable care.
+===
+topic: Duty: risk creation
+A promoter's ad campaign offered a cash prize to the first driver to reach a moving van whose location was broadcast live. Two contestants raced and caused a crash. Which point most strongly supports a duty owed by the promoter?
+A*) Its own campaign created a foreseeable risk of dangerous driving.
+= Correct. Under Restatement (Third) § 7, an actor ordinarily owes reasonable care when its own conduct creates a risk of physical harm. The campaign foreseeably encouraged reckless driving.
+B) The promoter had a special relationship with the motorists.
+= Incorrect. The duty arises from risk creation, not a special relationship.
+C) The promoter profited from the campaign.
+= Incorrect. Profit alone doesn't create a duty.
+D) The contestants were adults.
+= Incorrect. That cuts against a duty, if anything.
+===
+topic: Duty to protect: what changes the result
+A patient told his therapist that he was angry at "people who have wronged him" and wished they would suffer. Weeks later, he attacked a former business partner. Which added fact would most likely mean the therapist owed the partner a duty?
+A) The therapist had treated the patient for years.
+= Incorrect. Length of treatment doesn't make a victim identifiable.
+B*) The patient had named the partner as the person he planned to kill.
+= Correct. A therapist's duty to protect arises when a patient poses a serious danger of violence to an identifiable victim. A named target makes the victim identifiable.
+C) The partner lived nearby.
+= Incorrect. Proximity doesn't make him identifiable.
+D) The therapist didn't keep detailed notes of the session.
+= Incorrect. Poor notes don't create a duty.
+===
+topic: Premises in Indiana: what changes the duty
+In Indiana, a visitor slipped on a loose, hidden floor tile at a hardware store office that the owner didn't know about. Which fact would most likely make the owner liable?
+A) The visitor was a close friend of the owner.
+= Incorrect. A social visit makes him a licensee, owed only warning of known dangers.
+B) The visitor came after the store had closed for the day, to drop off a borrowed tool he owed the owner.
+= Incorrect. That suggests a licensee, which doesn't help.
+C) The visitor had been there many times.
+= Incorrect. Frequency of visits doesn't make one an invitee.
+D*) He came to the store to buy goods.
+= Correct. Under Indiana's categories, a customer is an invitee, owed reasonable care including inspection. A reasonable inspection might have found the tile.
+===
+topic: Premises in Indiana: trespassers
+In Indiana, trespassers often cut across a farmer's field on a dirt path. Which fact would most likely make the farmer liable to an injured trespasser?
+A*) He stretched a wire across the path at neck height to stop them.
+= Correct. Owners owe trespassers a duty to refrain from willful or wanton injury. Deliberately setting a hidden wire at neck height is willful.
+B) He knew trespassers used the path.
+= Incorrect. Knowledge alone doesn't raise the duty under Indiana's traditional rule.
+C) He failed to fill a pothole on the path.
+= Incorrect. Negligent maintenance doesn't breach the duty owed to trespassers.
+D) He hadn't posted any no-trespassing signs along the path or at the edges of the field.
+= Incorrect. Signs don't affect the duty owed to trespassers.
+===
+topic: Breach: what triggers the adult standard
+A 14-year-old injured a swimmer. Which added fact would most likely mean he is held to the adult standard of care?
+A*) He was operating a jet ski in a crowded swimming area.
+= Correct. A child engaged in an inherently dangerous activity normally undertaken by adults, such as operating a motorized watercraft, is held to the adult standard.
+B) He was tall and strong for his age, and looked like an adult.
+= Incorrect. Physical size doesn't trigger the adult standard.
+C) He was an unusually bright student with grades well above those of his classmates.
+= Incorrect. Intelligence affects the child standard, not whether the adult standard applies.
+D) He had been warned to be careful.
+= Incorrect. Warnings don't change the applicable standard.
+===
+topic: Emergency doctrine: the plaintiff's best argument
+A driver going 20 mph over the limit crested a hill, found a stalled car in his lane, and swerved into a pedestrian on the shoulder. He asks for an emergency-doctrine instruction. What is the pedestrian's best argument against it?
+A) The emergency lasted only seconds.
+= Incorrect. Sudden, brief emergencies are exactly what the doctrine addresses.
+B*) His own speeding helped create the emergency.
+= Correct. The emergency doctrine doesn't help an actor whose own negligence created the emergency. Speeding over a blind hill helped create it.
+C) In hindsight, a reasonable driver would have steered toward the stalled car instead of toward the pedestrian walking on the shoulder.
+= Incorrect. The doctrine rejects judging emergency choices by hindsight.
+D) The pedestrian wasn't negligent.
+= Incorrect. The pedestrian's conduct doesn't decide whether the instruction is available.
+===
+topic: Negligence per se: the defendant's best argument
+A statute requires parked trucks to display reflective tape so other drivers can see them at night. A company's truck, parked in daylight without tape, was climbed by a child, who fell. In a negligence per se claim, what is the company's best argument?
+A) The child was trespassing on the truck.
+= Incorrect. Trespass might matter elsewhere, but it isn't the best answer to negligence per se.
+B) The truck was otherwise lawfully parked.
+= Incorrect. Lawful parking doesn't excuse the violation.
+C) The statute is enforced only through fines, which the company has already paid in full.
+= Incorrect. Paying a fine doesn't prevent the statute from setting the standard of care.
+D*) The fall isn't the harm the statute was meant to prevent.
+= Correct. Negligence per se applies only when the harm is the kind, and from the hazard, the statute targets. A visibility rule for night driving doesn't address children climbing trucks.
+===
+topic: Negligence per se: the decisive fact
+A cyclist riding at night without the light a statute requires was hit by a car. The driver argues the cyclist's violation is negligence per se. In a state that treats statutory violations by minors differently, which fact matters most?
+A) The statute carries a fine.
+= Incorrect. The penalty doesn't change the effect of the violation.
+B) The car was speeding at the time.
+= Incorrect. That goes to the driver's fault, not the effect of the cyclist's violation.
+C*) The cyclist was fourteen.
+= Correct. In such states, a minor's statutory violation isn't negligence per se; it is only evidence of negligence, judged against the reasonable-child standard.
+D) The cyclist knew about the statute from a bicycle-safety class taught at his school the year before.
+= Incorrect. Knowledge of the statute isn't the decisive fact.
+===
+topic: Res ipsa loquitur: defeating the inference
+A restaurant chair collapsed under a diner, who sues using res ipsa loquitur. Which fact most helps the restaurant defeat the inference?
+A*) Minutes earlier, another customer was seen rocking violently on that chair.
+= Correct. Res ipsa requires that the harm likely resulted from negligence attributable to the defendant. Evidence that another customer may have broken the chair undercuts both that inference and the restaurant's control.
+B) The restaurant bought its chairs from a reputable maker.
+= Incorrect. A reputable supplier doesn't rule out negligent maintenance.
+C) The diner was heavier than average.
+= Incorrect. A chair should hold an ordinary adult, so this is weak.
+D) The restaurant inspected its chairs once a year and had never had a chair collapse in twenty years of business.
+= Incorrect. A good history helps somewhat, but less than evidence of another cause.
+===
+topic: Factual causation: the doctor's best argument
+A doctor negligently failed to diagnose a patient's cancer at a checkup, and the patient died a year later. What is the doctor's best argument on causation?
+A) The doctor followed the clinic's routine for checkups of that kind.
+= Incorrect. That goes to breach, not causation.
+B*) The cancer was already untreatable at the checkup.
+= Correct. Under the but-for test, if the cancer was untreatable when the doctor saw the patient, a correct diagnosis wouldn't have changed the outcome.
+C) The patient missed a follow-up appointment that the doctor had scheduled.
+= Incorrect. That raises comparative fault, not the doctor's causation of the death.
+D) Cancer is a common disease that many doctors fail to diagnose early, especially during routine checkups.
+= Incorrect. How common misdiagnosis is doesn't answer causation.
+===
+topic: Sufficient causes: the weakest defense
+Two companies each negligently started a fire. The fires merged and burned a house; each alone would have destroyed it. Which argument by one company is weakest?
+A) Its fire never reached the house.
+= Incorrect. If true, this defeats causation; it's a factual dispute worth making.
+B) It wasn't negligent in starting its fire.
+= Incorrect. If true, this defeats breach.
+C) The homeowner's own negligence contributed to the loss of the house.
+= Incorrect. If true, this could reduce or bar recovery.
+D*) The other fire alone would have destroyed the house.
+= Correct. When two sufficient causes combine, each is a factual cause. Pointing to the other fire doesn't excuse either defendant.
+===
+topic: Alternative liability: what undermines it
+Two hunters fired negligently toward a hiker, and one pellet struck his eye. The hiker sued both. Which added fact would most undermine shifting the burden of proof to the defendants?
+A) Both hunters used the same kind of shotgun.
+= Incorrect. Identical guns are why the burden shifts in the first place.
+B) The hunters were friends.
+= Incorrect. Their friendship doesn't affect the doctrine.
+C*) A third hunter, also firing, wasn't sued.
+= Correct. Alternative liability rests on all the possible wrongdoers being before the court. If a third possible shooter is absent, the one who caused the harm may not be a defendant.
+D) The hiker was wearing a brown jacket that made him hard to see against the trees in the early-morning light.
+= Incorrect. That might raise comparative fault, but it doesn't undermine the burden shift.
+===
+topic: Proximate cause: the defendant's best argument
+A janitor negligently left an unlabeled can of rat poison on a shelf next to a restaurant's coffee burner. Heat from the burner made the can explode, injuring a cook. What is the restaurant's best proximate-cause argument?
+A*) The risk that made storing poison careless was poisoning, not an explosion.
+= Correct. Liability is limited to harms within the risks that made the conduct negligent. Leaving poison unlabeled near food risks someone ingesting it, so an explosion is a different kind of harm.
+B) The janitor didn't know the poison could explode.
+= Incorrect. That restates the argument less precisely; the question is the scope of the risk.
+C) The cook should have noticed the can.
+= Incorrect. That's a comparative-fault point, not proximate cause.
+D) The explosion was a superseding cause because no one intended the can to explode near the cook.
+= Incorrect. A lack of intent doesn't make an event superseding.
+===
+topic: Superseding cause: the best fact
+A city negligently left a construction trench unfenced on a quiet street, and a pedestrian ended up in the trench and was hurt. Which added fact best supports the city's superseding-cause argument?
+A) A pedestrian walking at night didn't see the trench and fell in.
+= Incorrect. That's the very risk an unfenced trench creates.
+B*) An earthquake toppled a wall onto her, throwing her into the trench.
+= Correct. An intervening force is superseding when it is extraordinary and operates independently of the risk the defendant created. An earthquake toppling a wall is both.
+C) A driver swerved to avoid a dog and knocked her into the trench.
+= Incorrect. Ordinary negligent driving near an open trench is foreseeable.
+D) She was a child chasing a ball.
+= Incorrect. Children running into hazards are foreseeable.
+===
+topic: Eggshell plaintiff: the best response
+A driver negligently bumped a car at low speed. The other driver, who had a rare bone disease, suffered multiple fractures. The negligent driver argues he should pay only for what a healthy person would have suffered. What is the best response?
+A) The bone disease was a superseding cause.
+= Incorrect. A preexisting condition isn't an intervening cause.
+B) He should have known about the disease.
+= Incorrect. Knowledge of the condition isn't required.
+C) Even low-speed collisions are abnormally dangerous, so strict liability applies to the full harm.
+= Incorrect. Driving isn't an abnormally dangerous activity.
+D*) A negligent defendant takes the plaintiff as he finds her.
+= Correct. Under the eggshell plaintiff rule, a defendant who causes a foreseeable type of harm is liable for its full extent, even if a preexisting condition makes it worse than expected.
+===
+topic: Comparative fault in Indiana: what changes the result
+In an Indiana negligence trial, the jury found the plaintiff 55% at fault and the defendant 45%. On retrial with a nonparty added to the verdict form, which allocation would let the plaintiff recover?
+A) Plaintiff 51%, defendant 49%.
+= Incorrect. 51% is greater than 49%, so she's still barred.
+B) Plaintiff 60%, defendant 20%, nonparty 20%.
+= Incorrect. 60% is greater than the combined 40%.
+C*) Plaintiff 45%, defendant 30%, nonparty 25%.
+= Correct. Indiana bars a plaintiff only if her fault is greater than the combined fault of all others. 45% is less than 55%, so she recovers, reduced by her share, and the defendant pays its 30%.
+D) Plaintiff 55%, defendant 45%, with damages doubled.
+= Incorrect. The size of the damages doesn't affect the bar.
+===
+topic: Indiana: the decisive fact
+In Indiana, a parent fell during a school event. The jury found her 10% at fault and the defendant 90%. Which fact matters most to whether she recovers anything?
+A) The fall happened on stairs.
+= Incorrect. The location doesn't affect which fault rule applies.
+B*) The defendant is a public school district.
+= Correct. Indiana's Comparative Fault Act doesn't apply to governmental entities. Against them, common-law contributory negligence can bar a plaintiff who is even slightly at fault.
+C) She was a volunteer at the event.
+= Incorrect. Her status as a volunteer doesn't change the fault rule.
+D) The school's insurer had offered her a settlement before trial, which she turned down.
+= Incorrect. A rejected settlement offer doesn't affect liability.
+===
+topic: Express assumption of risk: defeating a release
+A skydiving company's clear, conspicuous release covered its own negligence. Which added fact would most likely let an injured customer avoid the release?
+A) The customer didn't read the release.
+= Incorrect. Failing to read a clear release usually doesn't avoid it.
+B) The customer paid in cash.
+= Incorrect. Payment method is irrelevant.
+C*) The company knowingly packed his chute with a torn canopy.
+= Correct. Releases generally don't cover gross negligence, and knowingly using torn safety equipment can qualify.
+D) The customer was a first-time jumper who had never been in an airplane before that day.
+= Incorrect. Inexperience doesn't defeat a clear release.
+===
+topic: Primary assumption of risk: what changes the result
+A skier was hurt on a groomed intermediate trail. Which added fact would most likely defeat the resort's primary assumption of risk defense?
+A*) A snowmaking hose was left buried under fresh snow on the trail.
+= Correct. Skiers accept the inherent risks of skiing, not hazards the operator could have removed with reasonable care. A buried hose is a removable hazard.
+B) The skier was a beginner who had taken only one lesson before trying the intermediate trail.
+= Incorrect. Inexperience doesn't make an inherent risk removable.
+C) The trail was icy that morning.
+= Incorrect. Ice is an inherent risk of skiing.
+D) The skier had paid for a season pass.
+= Incorrect. Paying doesn't change which risks are inherent.
+===
+topic: Releases: who is covered
+A scuba student signed a release naming only the university that ran the course. He sued the instructor, a university employee, for ordinary negligence. What is the instructor's best argument?
+A) The student assumed all the risks of scuba diving simply by enrolling in the course.
+= Incorrect. Enrolling doesn't assume every risk; the release is the better argument.
+B) Instructors owe their students no duty of care during a supervised dive.
+= Incorrect. Instructors owe students reasonable care.
+C) Scuba diving is abnormally dangerous, so the student must sue under strict liability.
+= Incorrect. That wouldn't help the instructor, and scuba instruction isn't treated that way.
+D*) A release of the employer also releases its employee.
+= Correct. Releases are strictly construed, but a pre-injury release of an employer generally also covers the employee whose conduct is at issue.
+===
+topic: Limitations in Indiana: the discovery rule
+In Indiana, a patient had surgery in 2023 and sued in 2026 after an X-ray revealed a clamp left inside her. Which fact most helps the surgeon argue the claim is time-barred?
+A) The surgery took place in 2023.
+= Incorrect. Under the discovery rule, the date of surgery alone doesn't start the clock.
+B) She felt some soreness after surgery.
+= Incorrect. Ordinary soreness wouldn't alert a reasonable patient to a retained clamp.
+C*) In 2023, a second doctor told her an object might have been left inside her.
+= Correct. Under the discovery rule, the two-year period starts when she knew or should have known of the injury and its cause. Being told in 2023 starts the clock then, so it ran out in 2025.
+D) She didn't get an X-ray until 2026, although her insurance would have covered one at any time.
+= Incorrect. Coverage for an X-ray isn't notice of the injury.
+===
+topic: Parental immunity in Indiana: what changes the result
+In Indiana, a minor child sues a parent for injuries. Which fact would most likely let the claim proceed despite parental immunity?
+A) The parent was negligent in supervising the child.
+= Incorrect. Negligent supervision is the classic claim the immunity bars.
+B*) The parent's conduct was felonious abuse.
+= Correct. Indiana's parental immunity bars negligence claims by unemancipated minors but has an exception for felonious conduct.
+C) The parent has liability insurance.
+= Incorrect. Insurance doesn't remove the immunity.
+D) The injury happened at a family picnic in a public park, not at home.
+= Incorrect. Location doesn't affect the immunity.
+===
+topic: Discretionary function: what undermines the defense
+Under the Federal Tort Claims Act, a park visitor was hurt where a guardrail was missing. Which fact most undermines the government's discretionary-function defense?
+A) The guardrail project was expensive.
+= Incorrect. Cost tradeoffs support the defense.
+B) Park officials discussed the guardrail at a meeting.
+= Incorrect. Deliberation suggests a policy choice, which supports the defense.
+C*) A mandatory regulation required the guardrail, and an employee just didn't install it.
+= Correct. The exception protects choices grounded in policy. When a mandatory rule leaves no choice, there's no discretion to protect.
+D) The visitor was a citizen of another country visiting on a tourist visa at the time of the accident.
+= Incorrect. Citizenship doesn't affect the discretionary-function analysis.
+===
+topic: Punitive damages in Indiana: applying the cap
+In Indiana, a jury awards $10,000 in compensatory damages and $200,000 in punitive damages for willful conduct. What is the most the plaintiff can receive in punitive damages?
+A) $30,000.
+= Incorrect. Three times compensatory is $30,000, but the cap is the greater of that or $50,000.
+B) $200,000.
+= Incorrect. The cap limits the jury's award.
+C) $10,000.
+= Incorrect. The cap isn't tied one-to-one to compensatory damages.
+D*) $50,000.
+= Correct. Indiana caps punitive damages at the greater of three times compensatory damages or $50,000. Three times $10,000 is $30,000, so $50,000 controls.
+===
+topic: Damages: the defendant's best argument
+A trial court awarded thirty plaintiffs one lump sum for pain and suffering and divided it equally among them. What is the defendant's best argument on appeal?
+A*) Damages must be based on each plaintiff's own proven loss.
+= Correct. Compensatory damages must be determined for each plaintiff on the evidence of his own loss, not divided arbitrarily.
+B) Pain and suffering can't be awarded in any case involving property.
+= Incorrect. Plaintiffs can recover for their own pain and suffering where proved.
+C) The award should have been divided according to each plaintiff's economic loss.
+= Incorrect. Economic loss isn't the measure of pain and suffering.
+D) Plaintiffs suing together must accept a single shared award.
+= Incorrect. That argument supports the trial court, not the defendant.
+===
+topic: Damages for pets: the defendant's best argument
+A state statute limits damages for tortious injury to a pet to its fair market value and veterinary bills, up to a cap. A jury awarded a family $100,000, mostly for grief. What is the defendant's best argument?
+A) Pets have no market value that a jury could measure in money.
+= Incorrect. Pets have market value; the statute measures damages by it.
+B*) The statute sets the exclusive measure and excludes grief.
+= Correct. When a pet-damages statute is the exclusive measure, it caps compensatory damages and excludes noneconomic damages such as grief.
+C) The defendant's conduct wasn't grossly negligent, only careless.
+= Incorrect. The level of fault doesn't escape the statute's measure.
+D) Grief damages are allowed only when a family member is physically injured in the same incident.
+= Incorrect. That isn't the rule; the statute is the stronger argument.
+===
+topic: Domestic animals: what changes the result
+A dog bit a neighbor. Under the traditional rule, which fact would most likely make the owner strictly liable?
+A) The dog was a large breed.
+= Incorrect. Size isn't a known vicious propensity.
+B) The bite was severe.
+= Incorrect. Severity goes to damages.
+C) The owner left the gate open, though she knew the neighbor's children often played nearby.
+= Incorrect. That supports negligence, not strict liability.
+D*) The owner knew the dog had bitten two people before.
+= Correct. Under the traditional rule, owners of domestic animals are strictly liable only for harm from known vicious propensities. Two prior bites the owner knew about establish them.
+===
+topic: Abnormally dangerous activities: undercutting strict liability
+A town's fireworks display injured a spectator. Which fact most undercuts strict liability under the Restatement (Second) § 520 factors?
+A) The display was large.
+= Incorrect. Size supports, rather than undercuts, the risk of harm.
+B) The fireworks were set off in a field next to a row of homes and a busy road.
+= Incorrect. An inappropriate location supports strict liability.
+C*) Licensed operators using reasonable care can control nearly all the risk.
+= Correct. One § 520 factor is whether reasonable care can eliminate the risk. If careful operators can control it, the activity looks less abnormally dangerous.
+D) Fireworks can cause serious injuries.
+= Incorrect. Severity of potential harm supports strict liability.
+===
+topic: Products liability: proving a manufacturing defect
+A new coffee maker caught fire three days after purchase and was destroyed, so it can't be examined. Which fact most helps the buyer prove a manufacturing defect?
+A*) It failed in normal use, and other causes like the house wiring were ruled out.
+= Correct. A defect may be proved circumstantially: a product that fails in normal use shortly after purchase, with other causes ruled out, supports an inference of a defect.
+B) The maker had recalled a different model.
+= Incorrect. A recall of a different model says little about this unit.
+C) The buyer read the manual.
+= Incorrect. That shows proper use, but not a defect.
+D) The fire caused serious damage to the kitchen and the rest of the house before firefighters arrived.
+= Incorrect. Damage goes to the amount of harm, not to a defect.
+===
+topic: Products liability: inadequate warnings
+A drain cleaner's label said "Use in a ventilated area" but said nothing about mixing it with bleach, which creates toxic gas. A user mixed them and was hurt. Which fact most supports an inadequate-warning claim?
+A) The user hadn't read the label.
+= Incorrect. That cuts against the claim, because a better warning might not have been read either.
+B*) Mixing cleaners with bleach was a foreseeable use the label didn't address.
+= Correct. A warning is inadequate when it fails to address foreseeable risks of use, including foreseeable misuse. Silence about a known, foreseeable danger supports the claim.
+C) The product worked as intended.
+= Incorrect. That cuts against a defect.
+D) The toxic gas caused the user serious lung damage that required weeks of hospital treatment.
+= Incorrect. Harm goes to damages, not to the adequacy of the warning.

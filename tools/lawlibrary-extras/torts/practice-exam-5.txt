@@ -1,0 +1,553 @@
+title: Practice Exam 5
+intro: A second full-course rule-application set with new fact patterns. No question asks you to name a case or recall how a particular court ruled; each one asks what happens under the governing rule. Indiana rules apply where the question says so.
+description: Practice Exam 5 for Torts: 50 new rule-application questions across all seven units, with no case names; the explanations state the rule and apply it.
+===
+topic: Battery: offensive contact
+During a heated parking-lot argument, a driver spat in another driver's face. There was no injury. Is the spitting a battery?
+A) No, because battery requires a physical injury.
+= Incorrect. Battery protects against offensive contacts as well as harmful ones.
+B) No, because spit isn't a part of the defendant's body.
+= Incorrect. Contact can be made through a substance the defendant sets in motion.
+C*) Yes; spitting in someone's face is an offensive contact.
+= Correct. Battery requires an intended harmful or offensive contact. A contact offends a reasonable sense of personal dignity, and spitting in a person's face plainly does.
+D) Yes, but only if the other driver saw it coming before it struck him in the face.
+= Incorrect. Awareness beforehand matters for assault, not battery.
+===
+topic: Battery: children's intent
+As an adult began to sit down, a six-year-old pulled her chair away, and she fell and broke her hip. The child's parents argue that a six-year-old can't commit a battery. What is the key question?
+A*) Whether the child knew to a substantial certainty she'd sit there.
+= Correct. Children can be liable for intentional torts. The question is whether this child had the required intent: purpose, or knowledge that a contact was substantially certain.
+B) Whether a reasonable adult in the same position would have pulled the chair away.
+= Incorrect. That's a negligence standard; battery turns on the child's intent.
+C) Whether the child meant to hurt her.
+= Incorrect. Battery requires intent to make the contact, not to injure.
+D) Nothing; children under seven can never be liable in tort.
+= Incorrect. Infancy isn't a defense to an intentional tort.
+===
+topic: Battery in Indiana
+In Indiana, during an argument at a school board meeting, the principal angrily jabbed a parent in the chest with his finger. The parent wasn't hurt. Does this satisfy Indiana's battery instruction?
+A) No, because a finger jab causes no physical injury.
+= Incorrect. Injury isn't required.
+B) No, because the principal was acting within his job.
+= Incorrect. Acting on the job doesn't make an angry touch lawful.
+C) Yes, but only if the parent had told him not to touch her before the meeting began that evening.
+= Incorrect. No prior objection is needed.
+D*) Yes; an angry jab is a touching in a rude, insolent or angry manner.
+= Correct. Indiana's pattern instruction defines battery as a knowing or intentional touching in a rude, insolent or angry manner. An angry jab during an argument fits.
+===
+topic: Assault: a demand with a weapon
+A robber pointed a gun at a clerk and said, "Open the register or I'll shoot." The clerk opened it and wasn't harmed. Was the clerk assaulted?
+A) No, because the threat was conditional on her refusal to open it.
+= Incorrect. A condition the defendant has no right to impose doesn't excuse an assault.
+B*) Yes; the robber had no right to impose the condition.
+= Correct. Assault requires intent and reasonable apprehension of an imminent harmful or offensive contact. A gun pointed at her with a demand created that apprehension.
+C) No, because she was never touched and suffered no injury.
+= Incorrect. Assault doesn't require contact.
+D) Yes, but only if the gun was actually loaded at the time.
+= Incorrect. Apparent ability is enough for a reasonable apprehension.
+===
+topic: Assault and battery together
+A boy threw a rock at a classmate across the playground. The classmate saw it coming, tried to dodge, and was hit in the shoulder. Which torts did the boy commit?
+A*) Both: the classmate apprehended the rock and then was hit.
+= Correct. Assault occurs when the plaintiff apprehends an imminent contact, and battery when the contact happens. A plaintiff who sees the blow coming and is then struck suffers both.
+B) Only battery, because the contact absorbs the assault.
+= Incorrect. Assault and battery are separate torts and can both occur.
+C) Only assault, because the classmate saw the rock coming.
+= Incorrect. Seeing it coming doesn't prevent a battery when it hits.
+D) Neither, because children throwing rocks on a playground are engaged in ordinary play that everyone accepts.
+= Incorrect. Throwing a rock at someone isn't an accepted contact of play.
+===
+topic: Transferred intent: from assault to battery
+To scare his roommate, a man threw a book toward the wall beside the roommate's head, intending only to frighten him. The book hit the roommate in the ear. Is the man liable for battery?
+A) No, because he intended only to frighten.
+= Incorrect. Intent to commit one trespass tort transfers to another.
+B) No, because he didn't aim at the roommate.
+= Incorrect. Transferred intent covers this; aim isn't required.
+C*) Yes; his intent to cause apprehension transfers to the battery.
+= Correct. Under transferred intent, intent to commit any of the five trespass torts, including assault, supplies the intent for another that actually results, such as a battery.
+D) Yes, but only if he was negligent in throwing the book so close to his roommate's head.
+= Incorrect. Battery is an intentional tort, and the intent transfers.
+===
+topic: False imprisonment: a moving car
+A passenger asked a driver several times to let her out of his car. He refused and sped up, keeping her inside for twenty minutes. Is this false imprisonment?
+A) No, because she wasn't locked in a room.
+= Incorrect. Confinement can occur in any space with boundaries the defendant fixes.
+B) No, because she voluntarily got into the car.
+= Incorrect. Her earlier consent ended when she asked to get out.
+C) Yes, but only if the doors were locked.
+= Incorrect. A moving car confines its passenger whether or not the doors are locked.
+D*) Yes; the moving car confined her.
+= Correct. False imprisonment requires an intent to confine and a confinement the plaintiff is aware of or harmed by. A moving car the driver won't stop leaves no reasonable means of escape.
+===
+topic: False imprisonment: consent
+A passenger on a cruise ship asked to be let off at sea after a fight with her travel companion. The ship refused, and she stayed aboard until the next scheduled port two days later. Is the ship liable for false imprisonment?
+A) Yes, because she asked to leave and was refused.
+= Incorrect. She consented to confinement within the scope of the voyage.
+B*) No; by boarding, she consented to stay aboard until the next scheduled port.
+= Correct. Consent defeats false imprisonment, and a passenger who boards a vessel consents to remain within the limits of the voyage's ordinary course.
+C) Yes, because two days is an unreasonable time.
+= Incorrect. The time was within the scope of her consent.
+D) No, because ships at sea are exempt from all tort claims.
+= Incorrect. There's no such exemption; the claim fails on consent.
+===
+topic: IIED: recklessness
+As a "prank," a man told his neighbor that her husband had been badly hurt in a car crash. It wasn't true. She collapsed and needed weeks of treatment for shock. He says he only meant it as a joke. Is the intent element met?
+A) No, because he meant it as a joke.
+= Incorrect. A joke motive doesn't negate intent or recklessness.
+B*) Yes; he was at least reckless.
+= Correct. IIED requires intent or recklessness. Falsely telling someone her husband was badly hurt carries an obvious, high risk of severe distress.
+C) No, because he didn't intend any physical harm.
+= Incorrect. IIED concerns emotional harm, not physical harm.
+D) Yes, but only if he wanted her to suffer severe distress.
+= Incorrect. Recklessness is enough; purpose isn't required.
+===
+topic: IIED: known vulnerability
+A debt collector learned that a debtor had a severe anxiety disorder and began calling her ten times a day, threatening that her children would be taken away. She was hospitalized. Which fact most strengthens the outrageousness element?
+A) The debt was real and overdue.
+= Incorrect. A valid debt doesn't excuse outrageous collection methods.
+B) The collector never touched her.
+= Incorrect. IIED doesn't require any contact.
+C) The calls were made from out of state.
+= Incorrect. Where the calls came from doesn't bear on outrageousness.
+D*) He knew of her anxiety disorder and exploited it.
+= Correct. Outrageousness often rests on the defendant's power, a pattern of conduct, threats, and knowledge of the plaintiff's particular vulnerability. Exploiting a known disorder is a strong fact.
+===
+topic: Respondeat superior: scope of employment
+A bar's bouncer, told to remove a rowdy patron, dragged him out and broke his arm with far more force than needed. The patron sues the bar. Is the bar vicariously liable?
+A*) Yes; removing patrons was his job.
+= Correct. Employers are vicariously liable for employees' torts within the scope of employment. Excessive force while removing a patron is the kind of risk the job creates.
+B) No, because the bar never authorized excessive force.
+= Incorrect. Scope of employment doesn't require authorization of the specific tortious act.
+C) No, because battery is an intentional tort.
+= Incorrect. Employers can be vicariously liable for intentional torts within the scope of employment.
+D) Only if the bar knew the bouncer had used excessive force before.
+= Incorrect. Prior knowledge goes to direct negligence, not vicarious liability.
+===
+topic: Trespass to land: objects
+Angry at his neighbor, a man threw a bag of trash over the fence into the neighbor's yard. He never set foot on the property. Has he committed trespass to land?
+A) No, because he never entered the land himself.
+= Incorrect. Intentionally causing a thing to enter the land is a trespass.
+B) No, because the trash caused no lasting harm.
+= Incorrect. Trespass to land doesn't require harm.
+C*) Yes; intentionally sending an object onto the land is a trespass.
+= Correct. Trespass to land includes intentionally causing a thing to enter another's land. No harm is required.
+D) Yes, but only if the neighbor had posted a sign forbidding littering or dumping of trash on the property.
+= Incorrect. No sign is required.
+===
+topic: Trespass to land: possession
+A landlord let himself into a tenant's apartment while the tenant was away, without notice or any right of entry under the lease, to look around. Who has a trespass claim?
+A) No one, because the landlord owns the apartment.
+= Incorrect. Ownership doesn't give a right to enter land leased to someone else.
+B*) The tenant; trespass protects the right of possession.
+= Correct. Trespass to land protects the possessor's right to exclusive possession. A tenant in possession can sue even the owner who enters without a right to do so.
+C) The tenant, but only if the landlord damaged something.
+= Incorrect. Trespass to land doesn't require damage.
+D) The landlord's insurer.
+= Incorrect. Insurers have no trespass claim here.
+===
+topic: Trespass to chattels: harm required
+At a car show, a spectator leaned on a stranger's classic car for a moment to take a picture. The car wasn't scratched, moved or affected in any way. Is the spectator liable for trespass to chattels?
+A) Yes, because he touched the car without permission.
+= Incorrect. Mere touching isn't enough for trespass to chattels.
+B) Yes, nominal damages, as with trespass to land.
+= Incorrect. Trespass to chattels, unlike trespass to land, requires actual harm or dispossession.
+C) No, because cars are fixtures, not chattels.
+= Incorrect. A car is a chattel.
+D*) No; an intermeddling without harm or dispossession isn't actionable.
+= Correct. Trespass to chattels requires dispossession or an intermeddling that causes actual harm, such as damage, impairment or loss of use. A harmless touch isn't enough.
+===
+topic: Conversion: refusal to return
+A woman lent a coworker her laptop for a weekend. For a year afterward the coworker refused her repeated demands to return it and kept using it. What claim fits best?
+A*) Conversion; keeping it for a year over her demands is serious dominion.
+= Correct. Conversion is an interference so serious that the defendant should pay full value. Refusing to return the laptop for a year despite demands is serious, like a forced sale.
+B) Trespass to chattels only, because the coworker got it with permission.
+= Incorrect. A lawful start doesn't prevent later conversion.
+C) Breach of contract only, because the loan was a contract.
+= Incorrect. A tort claim exists for serious interference with a chattel.
+D) No claim, because she lent it voluntarily in the first place and never set a firm return date.
+= Incorrect. Her consent ended with her demands for its return.
+===
+topic: Consent: conduct
+At a clinic, a nurse announced she would give flu shots to everyone in line. A patient stepped up, rolled up her sleeve, and held out her arm. She later claimed battery because she never said "yes." What result?
+A) Battery, because consent must be spoken.
+= Incorrect. Consent can be shown by conduct.
+B) Battery, because medical consent must always be in writing before any procedure, even a routine shot.
+= Incorrect. No writing is required for a routine shot.
+C*) No battery; her conduct showed consent.
+= Correct. Consent may be express or implied from conduct. Rolling up a sleeve and holding out an arm manifests consent to the shot.
+D) No battery, because flu shots are beneficial.
+= Incorrect. Benefit isn't the basis; her consent is.
+===
+topic: Consent: contact outside the game
+During a pickup basketball game, after a hard foul, one player turned and punched another in the face. The puncher argues the victim consented to physical contact by playing. What result?
+A) No battery, because basketball involves contact.
+= Incorrect. Consent covers only contact within the game's rules and usages.
+B*) Battery; a punch is outside the game.
+= Correct. A participant consents to contacts within the rules and usages of the game. A punch thrown after a foul is outside that scope.
+C) No battery, because the victim had committed the hard foul.
+= Incorrect. A prior foul doesn't justify a punch.
+D) Battery, but only if the punch caused serious injury.
+= Incorrect. Battery doesn't require serious injury.
+===
+topic: Defense of others
+A man saw what looked like a mugging: a stranger grabbing a woman's purse as she screamed. He tackled the stranger. It turned out the two were siblings arguing over the purse. Is the tackle privileged?
+A*) Yes, if he reasonably believed she was being attacked and used reasonable force.
+= Correct. A person may use reasonable force to defend another who reasonably appears to be in imminent danger. A reasonable mistake about the threat doesn't defeat the privilege.
+B) No, because there was no actual attack.
+= Incorrect. The privilege rests on reasonable appearances.
+C) No, because only family members may defend others.
+= Incorrect. Anyone may defend another person.
+D) Yes, because anyone may use any amount of force to stop a crime they see in progress.
+= Incorrect. Only reasonable force is permitted.
+===
+topic: Self-defense: the threat has ended
+A man punched a neighbor, then turned and walked away toward his own house. The neighbor followed him and hit him on the back of the head. Is the neighbor's blow privileged?
+A) Yes, because the man struck first.
+= Incorrect. Self-defense doesn't permit retaliation after the threat ends.
+B) Yes, because the man might have come back.
+= Incorrect. A speculative future attack isn't an imminent threat.
+C) No, because the neighbor should have called the police instead.
+= Incorrect. The problem isn't failing to call police; it's that no threat remained.
+D*) No; once the threat ended, the blow was retaliation.
+= Correct. Self-defense permits reasonable force against an imminent threat. When the attacker walks away, the threat is over, and a later blow is retaliation, not defense.
+===
+topic: Defense of property: request and reasonable force
+A store owner asked a loiterer to leave three times. When he refused, she took his arm and walked him firmly to the door without hurting him. Is she liable for battery?
+A) Yes, because she touched him without his consent.
+= Incorrect. Her touch was privileged.
+B) Yes, because she should have called the police first.
+= Incorrect. She may use reasonable force herself after a request.
+C*) No; after a request to leave, she may use reasonable, non-deadly force.
+= Correct. Defense of property allows reasonable, non-deadly force to remove a trespasser, ordinarily after a request to leave. She asked three times and used minimal force.
+D) No, because a store owner may use any force needed to remove a trespasser.
+= Incorrect. Only reasonable, non-deadly force is permitted.
+===
+topic: Private necessity: the owner's resistance
+During a sudden storm, a family moored their sailboat to a private dock to avoid capsizing. The dock owner's employee untied the boat, which was wrecked; the family was hurt. Who is liable?
+A*) The dock owner; he couldn't resist.
+= Correct. Under private necessity, a person may use another's property to avoid serious harm, and the owner may not resist that use. The dock owner is liable for the harm caused by untying the boat.
+B) No one, because the storm caused the harm.
+= Incorrect. The employee's act caused the boat to be cast adrift.
+C) The family, because they trespassed on the dock.
+= Incorrect. Necessity privileged their entry.
+D) The family must pay for the dock, but the owner owes nothing for the wreck.
+= Incorrect. The owner who resists a privileged entry is liable.
+===
+topic: Common carriers
+On a city bus, a passenger began threatening another rider and throwing things. The driver saw it, did nothing, and kept driving. A thrown bottle injured the targeted rider. What duty did the transit agency owe?
+A) Only ordinary care, because the driver didn't throw the bottle.
+= Incorrect. Common carriers owe a heightened duty to passengers.
+B*) A heightened duty of utmost care to protect passengers from foreseeable harm.
+= Correct. Common carriers owe their passengers a high degree of care, including protection from foreseeable harm by other passengers. A driver who sees escalating threats and does nothing may breach it.
+C) No duty, because there is no duty to protect against third parties' crimes.
+= Incorrect. A special relationship like carrier and passenger creates such a duty.
+D) A duty to insure the passenger's safety completely.
+= Incorrect. Carriers aren't insurers of passenger safety.
+===
+topic: Duty to protect third parties
+During therapy, a patient told his therapist that he planned to kill his former business partner, whom he named. The therapist believed him but did nothing. The patient later attacked the partner. Did the therapist owe the partner a duty?
+A) No, because the partner wasn't the therapist's patient and had no relationship with him.
+= Incorrect. The special relationship with the patient can create a duty to protect others.
+B) No, because therapy communications are confidential.
+= Incorrect. Confidentiality yields when disclosure is needed to protect an identifiable victim.
+C) Yes, but only to warn the police, not the victim.
+= Incorrect. The duty is to take reasonable steps, which can include warning the victim.
+D*) Yes; he must take reasonable steps to protect an identifiable victim.
+= Correct. When a therapist determines, or reasonably should determine, that a patient poses a serious danger of violence to an identifiable person, the therapist must use reasonable care to protect that person.
+===
+topic: Premises: invitees in Indiana
+In Indiana, ice formed overnight on a supermarket's parking lot. The store opened without inspecting it, and two hours later a customer slipped and fell. A quick check would have revealed the ice. Is the store liable?
+A) No, because the store didn't know about the ice.
+= Incorrect. A store must reasonably inspect for dangers to invitees.
+B) No, because ice is an obvious, natural condition.
+= Incorrect. The facts suggest it could be found only on inspection.
+C*) Yes, if a reasonable inspection would have found and addressed the ice.
+= Correct. Businesses owe invitees reasonable care, including a reasonable inspection for dangerous conditions. A quick check would have revealed the ice.
+D) Yes, because businesses are strictly liable for injuries that occur anywhere on their premises, including parking lots.
+= Incorrect. The duty is reasonable care, not strict liability.
+===
+topic: Premises: abolishing the categories
+In a state that has abolished the invitee-licensee-trespasser categories, a trespasser cutting through a yard was hurt by a hidden, broken sprinkler head the owner knew about. How is the owner's duty determined?
+A*) Reasonable care under all the circumstances.
+= Correct. States that abolish the categories apply a general duty of reasonable care. The entrant's status may bear on foreseeability, but doesn't decide the duty.
+B) The owner owes no duty, because the entrant was a trespasser.
+= Incorrect. That's the traditional rule, which this state has abandoned.
+C) The owner is strictly liable for injuries from any hidden condition he knew about.
+= Incorrect. The duty is reasonable care, not strict liability.
+D) The owner owes only a duty to refrain from willful or wanton injury.
+= Incorrect. That's the traditional trespasser rule.
+===
+topic: Breach: extraordinary events
+A store's roof, built to code and well maintained, collapsed under a once-in-a-century snowfall, injuring a customer. Nothing suggested the roof was weak. Was the store negligent?
+A) Yes, because the roof collapsed on a customer.
+= Incorrect. An accident alone doesn't prove unreasonable conduct.
+B) Yes, because a business must guard against every possible weather event, however rare.
+= Incorrect. Reasonable care doesn't require guarding against extraordinary events.
+C) No, because building to code always satisfies the duty of care.
+= Incorrect. Code compliance is evidence of care but not always conclusive.
+D*) No; a reasonable person wouldn't guard against so extraordinary a snowfall.
+= Correct. Negligence is the failure to do what a reasonable person would do. Precautions adequate for ordinary conditions aren't unreasonable because an extraordinary event overwhelms them.
+===
+topic: Breach: a gifted child
+A gifted ten-year-old, far more mature and intelligent than most children his age, carelessly pushed a swing into a toddler. How is his conduct measured?
+A) Against an average ten-year-old, ignoring his gifts.
+= Incorrect. The child standard accounts for the child's own intelligence and experience.
+B*) Against a reasonable child of like age, intelligence and experience.
+= Correct. The child standard is a reasonable child of like age, intelligence and experience, so his greater maturity and intelligence count.
+C) Against a reasonable adult, because he is as intelligent as one.
+= Incorrect. The adult standard applies to adult activities, not to gifted children.
+D) He can't be negligent, because he is under twelve.
+= Incorrect. Children can be negligent under the child standard.
+===
+topic: Negligence per se: protected class
+A statute requires factory owners to fence dangerous machinery to protect their employees. A burglar broke into a factory at night and was injured by unfenced machinery. Is the factory owner negligent per se?
+A) Yes, because the owner violated the statute.
+= Incorrect. A violation counts only for the class the statute protects.
+B) Yes, because the harm was the kind the statute addresses.
+= Incorrect. The plaintiff must also be in the protected class.
+C*) No; the statute protects employees, not burglars.
+= Correct. A statute supplies the standard of care only for plaintiffs within the class it was meant to protect. This one protects employees.
+D) No, because statutes about machinery can never set the standard of care in a negligence case brought by an injured person.
+= Incorrect. Such statutes can set the standard for the right plaintiffs.
+===
+topic: Res ipsa loquitur: a retained sponge
+Months after abdominal surgery, during which she was unconscious, a patient learned from an X-ray that a surgical sponge had been left inside her. She can't say who left it. Can she rely on res ipsa loquitur?
+A*) Yes; sponges aren't left behind without negligence, and the team had control.
+= Correct. Res ipsa applies when the event ordinarily doesn't occur without negligence, the defendants controlled what caused it, and the plaintiff didn't contribute. An unconscious patient couldn't have.
+B) No, because she can't identify which member of the team was negligent.
+= Incorrect. Res ipsa exists for plaintiffs who can't identify the specific negligent act.
+C) No, because medical cases always require expert testimony on the standard of care.
+= Incorrect. When negligence is within common knowledge, expert testimony may be unnecessary.
+D) Yes, because surgeons are strictly liable.
+= Incorrect. Res ipsa allows an inference of negligence; it isn't strict liability.
+===
+topic: Res ipsa loquitur: the jury's role
+A plaintiff establishes every condition for res ipsa loquitur, and the defendant offers no evidence. In most courts, must the jury find the defendant negligent?
+A) Yes, because the defendant didn't rebut the inference.
+= Incorrect. Res ipsa permits, but doesn't require, a finding of negligence.
+B*) No; the jury may, but need not, infer negligence.
+= Correct. In most jurisdictions, res ipsa creates a permissible inference. Even without rebuttal evidence, the jury may decline to draw it.
+C) Yes, because res ipsa shifts the burden of persuasion.
+= Incorrect. Most courts treat it as an inference, not a burden shift.
+D) No, because the judge decides negligence in res ipsa cases.
+= Incorrect. The jury decides whether to draw the inference.
+===
+topic: Factual causation: the knowing plaintiff
+A pool owner negligently failed to post a "No Diving: Shallow Water" sign. A longtime member who knew the pool was only three feet deep dove in anyway and was injured. Is the missing sign a factual cause of the injury?
+A) Yes, because a sign is required by law.
+= Incorrect. A violation still must cause the harm.
+B) Yes, because signs prevent accidents.
+= Incorrect. The question is whether a sign would have prevented this accident.
+C) No, because diving is always the diver's own fault.
+= Incorrect. The issue is causation, not a blanket rule about diving.
+D*) No; a warning would have told him nothing he didn't already know.
+= Correct. Under the but-for test, a missing warning isn't a cause when the plaintiff already knew the danger. The warning wouldn't have changed his conduct.
+===
+topic: Factual causation: increased risk
+A hospital negligently left a frail patient's bed rails down, which was negligent precisely because it raised the risk of a fall. She was later found on the floor with a broken hip; no one saw how it happened. Can a factfinder conclude the missing rails caused her fall?
+A) No, because no one saw the fall.
+= Incorrect. Causation can be proved circumstantially.
+B) No, because she might have fallen even with the rails up.
+= Incorrect. That possibility is for the defendant to argue in rebuttal.
+C*) Yes; the factfinder may infer causation.
+= Correct. When an act was negligent because it increased the chance of a particular harm, and that harm occurs, the factfinder may infer causation; the defendant may then try to rebut it.
+D) Yes, because the hospital is presumed liable for falls.
+= Incorrect. There's no presumption of liability; there's a permissible inference of causation.
+===
+topic: Factual causation: market share
+Dozens of companies made an identical, fungible drug that caused cancer years later. The plaintiff can't identify which company made the pills her mother took. In a state that has adopted market-share liability, how is liability allocated?
+A*) Each defendant pays in proportion to its share of the market.
+= Correct. Market-share liability allows recovery when the product is fungible and the maker can't be identified, with each defendant liable in proportion to its share of the relevant market.
+B) Any one defendant pays all the damages.
+= Incorrect. Market share apportions liability; it isn't joint liability.
+C) No defendant pays, because she can't identify the maker.
+= Incorrect. Market-share liability exists for exactly this problem.
+D) The largest maker pays everything and seeks contribution from the others.
+= Incorrect. Each defendant is liable for its own share.
+===
+topic: Proximate cause: the foreseeable plaintiff
+A delivery driver negligently left a gas canister on a sidewalk. It was kicked into the street, rolled down a long hill, and through a freak chain of events injured a man a mile away, who was in no zone of foreseeable danger. Under the foreseeable-plaintiff approach, did the driver owe the man a duty?
+A) Yes, because the driver was negligent toward people near the canister.
+= Incorrect. Under this approach, negligence toward some doesn't create a duty to all.
+B*) No; the duty runs only to those within the zone of foreseeable risk.
+= Correct. Under the foreseeable-plaintiff approach, a defendant owes a duty only to those foreseeably endangered by the negligent conduct. A man a mile away, outside any zone of danger, isn't among them.
+C) Yes, because everyone owes a duty to the world at large.
+= Incorrect. That's the competing approach, not the foreseeable-plaintiff approach.
+D) No, because the canister was kicked by someone else.
+= Incorrect. The answer turns on the man's position, not the kick.
+===
+topic: Superseding cause: extraordinary events
+A contractor negligently left a stack of bricks near a sidewalk. A small plane with engine failure crashed into the stack, scattering bricks that injured a pedestrian. Is the plane crash a superseding cause?
+A) No, because the bricks would not have scattered if they hadn't been there.
+= Incorrect. But-for causation doesn't resolve whether the intervening event supersedes.
+B) No, because intervening events never relieve a negligent defendant.
+= Incorrect. Extraordinary, independent events can be superseding.
+C) Yes, because any intervening event breaks the chain.
+= Incorrect. Foreseeable intervening events don't break the chain.
+D*) Yes; the crash was extraordinary and independent of the risk the bricks created.
+= Correct. An intervening event is superseding when it is extraordinary and operates independently of the risk the defendant created. A plane crash isn't the risk of loose bricks near a sidewalk.
+===
+topic: Proximate cause in Indiana
+In Indiana, a driver ran a stop sign and hit a car, which was pushed into a fire hydrant. Water from the broken hydrant flooded a nearby store's basement. How does an Indiana court test whether the driver's negligence proximately caused the flooding?
+A) By whether the flooding was the last event in the chain.
+= Incorrect. Proximate cause isn't about which event came last.
+B) By whether the driver intended the collision.
+= Incorrect. Negligence doesn't require intent.
+C*) By whether it was a natural and probable consequence.
+= Correct. Indiana asks whether the injury was a natural and probable consequence of the negligent act which, in light of the circumstances, should have been foreseen or anticipated.
+D) By whether the flooding would have happened without the collision.
+= Incorrect. That's factual causation.
+===
+topic: Intervening crime: the very risk
+For months, a landlord ignored tenants' complaints that the building's front-door lock was broken. An intruder walked in and assaulted a tenant. The landlord argues the crime is a superseding cause. What result?
+A*) Not superseding; the crime was the very risk that made the broken lock dangerous.
+= Correct. An intervening act, even a crime, doesn't supersede when it is the foreseeable risk that made the defendant's conduct negligent. A broken lock is negligent because intruders can enter.
+B) Superseding, because criminal acts always break the chain.
+= Incorrect. Foreseeable crimes don't break the chain.
+C) Superseding, because the landlord didn't commit the assault.
+= Incorrect. A third party's act can be foreseeable and not superseding.
+D) Not superseding, because landlords are strictly liable for crimes in their buildings.
+= Incorrect. The landlord's liability is in negligence.
+===
+topic: Contributory negligence
+In a state that still follows contributory negligence, a jury finds a pedestrian 1% at fault and a driver 99% at fault. No other doctrine applies. What does the pedestrian recover?
+A) 99% of her damages.
+= Incorrect. That's the result under comparative fault.
+B*) Nothing; any contributory negligence bars recovery.
+= Correct. Under traditional contributory negligence, a plaintiff whose own negligence contributed to her injury, however slightly, recovers nothing.
+C) Full damages, because her share was trivial.
+= Incorrect. Contributory negligence has no exception for small fault.
+D) Half her damages, because both were negligent.
+= Incorrect. Contributory negligence doesn't split damages.
+===
+topic: Last clear chance
+In a contributory negligence state, a cyclist negligently rode at night without a light and fell in the road. A truck driver saw her from a quarter mile away but, distracted by his phone, didn't brake. Which doctrine lets her recover?
+A) Comparative fault, which applies whenever both parties are negligent.
+= Incorrect. A contributory negligence state doesn't use comparative fault.
+B) Assumption of risk, because the driver accepted the risk of hitting her.
+= Incorrect. Assumption of risk is a defense, not a basis for recovery.
+C) Res ipsa loquitur, because the accident speaks for itself.
+= Incorrect. Res ipsa is about proving negligence, not overcoming the plaintiff's fault.
+D*) Last clear chance: the driver could have avoided her with ordinary care.
+= Correct. Under last clear chance, a negligent plaintiff can recover if the defendant had the last clear opportunity to avoid the harm and failed to use ordinary care.
+===
+topic: Comparative fault in Indiana: two defendants
+In an Indiana negligence case, the jury finds the plaintiff 60% at fault and two defendants 20% each, with damages of $100,000. What does the plaintiff recover?
+A) $40,000, the defendants' combined share.
+= Incorrect. Her fault exceeds the others' combined fault.
+B) $20,000 from each defendant, because each is only 20% at fault.
+= Incorrect. She's barred entirely.
+C*) Nothing; her 60% exceeds everyone else's combined 40%.
+= Correct. Indiana bars a claimant whose fault is greater than the fault of all others whose fault contributed. Her 60% is greater than 40%.
+D) $100,000, because the defendants are jointly liable.
+= Incorrect. She's barred, and Indiana defendants generally pay only their own shares.
+===
+topic: Express assumption of risk: public interest
+A public school district required parents to sign a release of all district negligence before their children could join interscholastic sports. A student was injured through a coach's negligence. Is the release enforceable?
+A*) No; it affects the public interest, so it's void.
+= Correct. Releases are invalid when they affect the public interest: an essential service, regulated and open to all, with superior bargaining power, an adhesion contract, and the person under the provider's control. School sports fit.
+B) Yes, because parents signed it voluntarily.
+= Incorrect. Voluntary signature doesn't save a release that affects the public interest.
+C) Yes, because sports are optional, not essential.
+= Incorrect. Courts have treated school sports as part of the public education the district provides.
+D) No, because a minor can never be bound by any release signed by a parent or guardian.
+= Incorrect. The release fails because of the public interest, not because of the student's age.
+===
+topic: Statutory assumption of risk
+A state's equine activity statute provides that stables aren't liable for injuries resulting from the inherent risks of equine activities, including a horse's unpredictable reactions. A rider was thrown when her horse spooked at a deer. Can she recover from the stable?
+A) Yes, because the stable owed her reasonable care.
+= Incorrect. The statute limits the stable's liability for inherent risks.
+B*) No; a horse spooking at a deer is an inherent risk under the statute.
+= Correct. Statutes covering activities like skiing and horseback riding bar claims for the activity's inherent risks. A horse's unpredictable reaction to a deer is one.
+C) Yes, because the statute applies only to professional riders.
+= Incorrect. Nothing in the statute limits it to professionals.
+D) No, because riders are trespassers on stable property.
+= Incorrect. A paying rider isn't a trespasser.
+===
+topic: Statute of repose
+A state's statute of repose bars product-liability claims brought more than ten years after a product is first delivered to a user. A man was injured in 2026 by a machine first sold in 2012. He sued promptly. Is his claim barred?
+A) No, because he sued within the limitations period.
+= Incorrect. A statute of repose can bar a claim even when the limitations period hasn't run.
+B) No, because the injury happened recently.
+= Incorrect. A statute of repose runs from a fixed event, not from the injury.
+C*) Yes; more than ten years passed after the first delivery.
+= Correct. A statute of repose runs from a fixed event, here the first delivery, and can bar a claim before the injury even occurs.
+D) Yes, because product claims must be brought within two years of sale.
+= Incorrect. The bar comes from the ten-year repose period, not a two-year rule.
+===
+topic: Judicial immunity
+A judge, angry at a litigant during a pending case, issued a legally erroneous order holding him in contempt. The litigant spent a night in jail and sued the judge. What result?
+A) The judge is liable, because the order was erroneous.
+= Incorrect. Immunity covers erroneous judicial acts.
+B) The judge is liable, because she acted out of anger.
+= Incorrect. Malice doesn't defeat judicial immunity.
+C) The judge is liable only for the night in jail.
+= Incorrect. Absolute immunity bars the damages claim entirely.
+D*) The judge is immune; issuing orders in a pending case is a judicial act.
+= Correct. Judges have absolute immunity for judicial acts, even ones that are erroneous or malicious. Ruling in a pending case is a judicial act.
+===
+topic: Sovereign immunity: discretionary function
+After weighing budget and safety priorities, a federal agency decided not to install guardrails on a remote park road. A driver went off the road and was hurt. He sues the United States under the Federal Tort Claims Act. What is the government's best defense?
+A*) The discretionary function exception, because the decision involved policy judgment.
+= Correct. The FTCA waives sovereign immunity for many torts but keeps it for decisions involving policy judgment, like weighing budget and safety priorities.
+B) Absolute sovereign immunity, because the FTCA never allows claims against the United States.
+= Incorrect. The FTCA permits many claims; the issue is the exception.
+C) Contributory negligence, because federal law requires it.
+= Incorrect. There's no federal contributory negligence rule for FTCA claims.
+D) The statute of limitations.
+= Incorrect. Nothing suggests the claim was late.
+===
+topic: Damages: noneconomic caps
+A state caps noneconomic damages at $500,000 per plaintiff. A jury awards $300,000 for medical bills and lost wages and $2 million for pain and suffering. What is the judgment?
+A) $500,000, the cap on total damages.
+= Incorrect. The cap applies only to noneconomic damages.
+B*) $800,000: full economic damages plus the capped $500,000.
+= Correct. Economic damages (medical bills, lost wages) aren't affected by a noneconomic cap. Pain and suffering is noneconomic, so it's reduced to $500,000, for a total of $800,000.
+C) $2.3 million, because caps apply only to punitive damages.
+= Incorrect. This cap applies to noneconomic damages.
+D) $300,000, because pain and suffering isn't recoverable.
+= Incorrect. Pain and suffering is recoverable, up to the cap.
+===
+topic: Abnormally dangerous activities: location
+A company stored large quantities of dynamite in a warehouse in a densely populated city neighborhood, using every precaution. It exploded from an unknown cause, damaging nearby homes. Is the company liable without proof of negligence?
+A) No, because it used every precaution.
+= Incorrect. Care doesn't defeat strict liability for abnormally dangerous activities.
+B) No, because the cause is unknown.
+= Incorrect. Strict liability doesn't require identifying a negligent cause.
+C*) Yes; storing explosives in a crowded area is abnormally dangerous.
+= Correct. Under the Restatement (Second) § 520 factors, storing large quantities of explosives in a densely populated area carries a high risk of great harm that care can't eliminate, in an inappropriate place.
+D) Yes, but only if storing dynamite was illegal there.
+= Incorrect. Strict liability doesn't depend on illegality.
+===
+topic: Wild animals: the plaintiff's conduct
+In Indiana, a visitor to a private tiger facility ignored posted warnings and the owner's instructions, climbed a fence, and reached into a tiger's enclosure. He was mauled. The owner is strictly liable for the tiger. What defense may the owner raise?
+A) That the owner took every reasonable precaution.
+= Incorrect. Care doesn't defeat strict liability.
+B) That tigers are domestic animals.
+= Incorrect. Tigers are wild animals.
+C) That the visitor had no right to sue for injuries caused by a lawfully kept animal of any kind.
+= Incorrect. Lawfully kept wild animals still carry strict liability.
+D*) That the visitor knowingly and unreasonably exposed himself to the danger.
+= Correct. A plaintiff who knowingly and unreasonably subjects himself to the danger of a wild animal can be barred, even though the owner's liability is strict.
+===
+topic: Products liability: retailers
+A hardware store sold a ladder with a manufacturing defect that the store couldn't have discovered. The ladder collapsed under the buyer. Under the general rule of strict products liability, is the store liable?
+A*) Yes; a commercial seller in the chain of distribution is strictly liable for a defect.
+= Correct. Strict products liability reaches commercial sellers, including retailers, who sell a defective product, whether or not they could have found the defect.
+B) No, because the store didn't manufacture the ladder.
+= Incorrect. Retailers in the chain of distribution are liable too.
+C) No, because the store couldn't have discovered the defect.
+= Incorrect. Strict liability doesn't require fault.
+D) Yes, but only if the store was negligent in inspecting the ladder before putting it on sale.
+= Incorrect. Liability is strict.
+===
+topic: Products liability: design defect
+A table saw maker could have added a widely available $50 sensor that stops the blade on contact with skin. Its saw had none, and a user lost a finger. Under a risk-utility test, what makes the saw defective?
+A) The saw caused an injury.
+= Incorrect. An injury alone doesn't prove a defect.
+B*) A reasonable alternative design would have reduced the risk at modest cost.
+= Correct. Under risk-utility analysis, a design is defective when a reasonable alternative design would have reduced the foreseeable risk of harm at an acceptable cost.
+C) The saw differed from others in its production line.
+= Incorrect. That describes a manufacturing defect, not a design defect.
+D) The saw lacked a warning that its blades are sharp and can cut a user's fingers.
+= Incorrect. An obvious danger needs no warning; the claim is about design.

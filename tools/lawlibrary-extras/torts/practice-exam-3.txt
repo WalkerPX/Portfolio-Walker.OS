@@ -1,0 +1,553 @@
+title: Practice Exam 3
+intro: The hardest of the three case-based sets. More questions ask for the element that isn't required, the fact that matters most, what a dissent argued, what the procedural posture means, or what fact would change the result, the way Prof. Bishop's study questions do. Every answer is based on the rules and cases from class; Indiana rules apply where the question says so.
+description: Practice Exam 3 for Torts: 50 harder multiple-choice questions (missing elements, decisive facts, dissents and procedure) across all seven units, with explanations.
+===
+topic: Battery: what isn't required
+Residents sued a chemical company for battery, alleging that (1) the company discharged chemicals into a river, (2) it knew the chemicals would reach residents' drinking water and bodies, (3) the chemicals did enter their bodies, and (4) the residents became sick. Which allegation is NOT required for the battery claim to survive a motion to dismiss?
+A) That the company knew the chemicals would reach the residents' bodies.
+= Incorrect. Knowledge that contact was substantially certain supplies the intent element.
+B) That the chemicals actually entered the residents' bodies.
+= Incorrect. Battery requires a contact; the chemicals entering their bodies is the contact.
+C*) That the residents became sick.
+= Correct. *WMEL Water & Sewer Authority v. 3M*: battery requires neither physical injury nor intent to injure. An offensive contact is enough.
+D) That the company itself set the chemicals in motion by discharging them.
+= Incorrect. The defendant's act is an element; it may be indirect, but it must be the defendant's.
+===
+topic: Battery in Indiana: the missing evidence
+In the Indiana fire-drill case, the trial court refused the parent's tendered battery instruction, and the Court of Appeals affirmed. What was missing from the evidence?
+A) Evidence that the teacher touched the parent at all.
+= Incorrect. A touch on the back was undisputed in substance.
+B*) Evidence the touch was rude, insolent or angry.
+= Correct. *Wallace v. Rosen*: Indiana's instruction requires a touching in a rude, insolent or angry manner, and the evidence didn't support an inference that the teacher intended to invade the parent's interests in a forbidden way.
+C) Evidence that the parent suffered a physical injury from the fall down the stairs.
+= Incorrect. She claimed injury; the missing piece was the manner of the touch.
+D) Evidence that the teacher acted within the scope of her employment.
+= Incorrect. Scope of employment concerns the school's vicarious liability, not whether there was a battery.
+===
+topic: Battery: punitive damages against a corporation
+In the hotel plate-snatching case, the court upheld punitive damages against the hotel corporation for its club manager's act. What made the corporation answerable for punitive damages?
+A) Any employee's malicious act makes the employer liable for punitive damages.
+= Incorrect. The court focused on the manager's position, not just employment.
+B) The plaintiff proved that the hotel's board of directors had approved the manager's discriminatory conduct.
+= Incorrect. There was no such finding; the manager's role was enough.
+C) Punitive damages are automatic whenever a battery causes humiliation.
+= Incorrect. Punitive damages require malice and, for a corporation, a basis to attribute it.
+D*) The manager acted in a managerial capacity.
+= Correct. *Fisher v. Carrousel Motor Hotel*: the corporation was liable for punitive damages because the club manager was acting in a managerial capacity when he committed the battery.
+===
+topic: Assault and battery: the disposition
+In the $10-bill case, the trial court dismissed both the assault and battery claims. What did the Utah Court of Appeals do?
+A*) Affirmed on assault; reversed on battery.
+= Correct. *Reynolds v. MacFarlane*: no assault, because the plaintiff wasn't aware of the threat before it ended; but snatching a bill from his hand was a sufficient contact, so the battery dismissal was reversed.
+B) Reversed on both claims, because any sudden grab is both a threat and a contact.
+= Incorrect. Assault failed for lack of awareness.
+C) Affirmed on both, because the defendant never touched the plaintiff's skin or clothing.
+= Incorrect. Contact with a held object counts as contact with the person.
+D) Reversed on assault, affirmed on battery.
+= Incorrect. That reverses the actual holdings.
+===
+topic: Intent: why the label mattered
+In the welding-torch case, why did it matter so much to the injured worker that the coworker's act be classified as a battery rather than negligence?
+A) Negligence claims can't be brought in Louisiana courts.
+= Incorrect. Negligence claims are common in Louisiana; the issue was workers' compensation.
+B*) Only an intentional tort escaped workers' comp, reaching the coworker's insurance.
+= Correct. *Villa v. Derouen*: workers' compensation bars most tort suits between coworkers, with an exception for intentional torts. Proving battery let Villa recover from the coworker and his homeowner's insurer.
+C) Battery allows punitive damages, which were the bulk of the award in the case.
+= Incorrect. The judgment was for special and general damages.
+D) A battery finding let the jury's verdict stand without appeal.
+= Incorrect. The jury found no intentional tort; the appellate court reversed.
+===
+topic: Intent: whose facts?
+In the case where a law professor sued a colleague over a hand on the shoulder, why is the court's description of the touch more reliable than the facts in a motion-to-dismiss case?
+A) Because the colleague's version is always presumed correct in battery cases.
+= Incorrect. Neither side's version is presumed correct.
+B) Because appellate courts find facts by reviewing the briefs.
+= Incorrect. The facts came from the trial judge, not an appellate court.
+C*) They are findings after a bench trial, not allegations taken as true.
+= Correct. *Gerber v. Veltri* was decided after a five-day bench trial, so the judge weighed evidence and credibility. On a motion to dismiss, a court simply assumes the complaint's allegations are true.
+D) Because battery cases are always tried by judges rather than juries.
+= Incorrect. Battery cases are often tried to juries; this one happened to be a bench trial.
+===
+topic: Intent: the spectrum
+In the case where a passenger fell from a moving car, Prof. Bishop maps the driver's conduct on a spectrum: he purposely kept her from leaving; knowingly drove with the door open; recklessly endangered her; and negligently caused her to hit the ground. Which mental states support false imprisonment?
+A*) Purpose or knowledge about the confinement.
+= Correct. False imprisonment is an intentional tort, so it requires purpose or knowledge (substantial certainty) that confinement will result. In *Noguchi v. Nakamura*, the driver purposely kept her in the car.
+B) Recklessness or negligence about her safety.
+= Incorrect. Those support negligence-based claims, not false imprisonment.
+C) Only negligence, because she was physically hurt in the fall from the car.
+= Incorrect. Physical injury doesn't convert false imprisonment into a negligence tort.
+D) Any of the four, because false imprisonment needs only a causal connection to the confinement.
+= Incorrect. Intent is an element of false imprisonment.
+===
+topic: False imprisonment: what changes the result
+In the ballpark case, the fan was held over an hour by special police who blocked the main gates. Which additional fact would most likely have defeated his false imprisonment claim?
+A) The game was sold out, so the fan had no ticket.
+= Incorrect. He had a right to leave whether or not he held a ticket.
+B) The police were employed by the club rather than by the city.
+= Incorrect. Their employment by the club made the club liable; it didn't defeat the claim.
+C) Thousands of people were pushing through the gates at the time.
+= Incorrect. The crowd could justify blocking those gates, but not holding him without directing him elsewhere.
+D*) He knew of the open vehicle gates and could safely use them.
+= Correct. Confinement isn't complete if the plaintiff knows of a reasonable means of escape (Restatement (Second) § 36). The fan in *Talcott* testified he didn't know of the vehicle gates.
+===
+topic: IIED: majority and dissent
+In the case of the neighbor who frightened a piano teacher and her students after losing in court, one judge dissented. What was the disagreement?
+A) Whether the teacher's distress was severe enough to be compensable.
+= Incorrect. Mental-health evidence established severity.
+B) Whether the neighbor intended to harass the teacher.
+= Incorrect. His purpose to stop the lessons was clear.
+C*) Whether the conduct was "outrageous" or merely harassment.
+= Correct. *Spicer v. Patnode*: one judge insisted the conduct was not outrageous; three judges and the jury disagreed. Outrageousness is a judgment call on which reasonable people differ.
+D) Whether Washington recognizes the tort of outrage at all, given that its courts call it by a different name.
+= Incorrect. Washington recognizes the tort and calls it "outrage."
+===
+topic: IIED: which element the facts prove
+In the case where neighbors erected mock graves after two years of harassment, Prof. Bishop matches facts to elements. The graves display most directly helped prove which element?
+A) Severe emotional distress.
+= Incorrect. Severity came from mental-health providers' evidence.
+B*) Extreme and outrageous conduct.
+= Correct. *Mitchell v. Giambruno*: the "graves" display helped establish outrageousness, on top of the two-year pattern.
+C) Causation of the distress.
+= Incorrect. Causation rested on medical testimony and records, which supported the link without proving it conclusively.
+D) That the plaintiffs had suffered a physical impact or injury from the neighbors' conduct over the two years.
+= Incorrect. IIED requires no physical impact.
+===
+topic: IIED: the employment line
+Courts say ordinary employment decisions such as firing, demotion and criticism are not outrageous. In the case of the executive assigned to janitorial work, what took the employer's conduct over the line?
+A) The executive was fired after his demotion.
+= Incorrect. Firing alone is an ordinary employment decision.
+B) The company violated age-discrimination law.
+= Incorrect. Unlawful discrimination isn't automatically outrageous; the IIED analysis focused on the humiliation.
+C) The executive's salary was cut substantially when he was moved to the warehouse position.
+= Incorrect. Pay cuts are part of ordinary employment disputes.
+D*) A deliberate, degrading campaign of humiliation meant to force him out.
+= Correct. *Wilson v. Monarch Paper Co.*: assigning an executive menial janitorial work in front of former subordinates, calculated to force him out, was extreme and outrageous.
+===
+topic: Trespass to land: the remedy
+The family whose private road was photographed by a mapping company's camera car won reinstatement of their trespass claim on appeal. How did the case end, and what does that show?
+A*) A $1 judgment, showing trespass vindicates the right to exclude.
+= Correct. *Boring v. Google* ended with a $1 judgment, "one sweet dollar of vindication." Trespass to land needs no proof of damage.
+B) A large privacy award, showing trespass protects informational privacy above all.
+= Incorrect. The privacy claims were dismissed; trespass survived with nominal damages.
+C) Dismissal on remand, showing the court of appeals had been wrong.
+= Incorrect. The case ended with a judgment for the family.
+D) An injunction ordering the photos removed, showing courts prefer equitable relief.
+= Incorrect. The case ended in a nominal-damages judgment.
+===
+topic: Chattel torts: posture
+In the case of tenants whose landlord's manager removed their furnace and cut utilities, what did the federal court actually decide?
+A) After trial, that the owners were liable for conversion.
+= Incorrect. There was no trial yet.
+B) On summary judgment, that the tenants had no conversion claim against the owners.
+= Incorrect. The court allowed the chattel claims to go forward.
+C*) On a motion to dismiss, that the claims could proceed.
+= Correct. *Luis v. Smith Partners & Associates*: the motion to dismiss was denied on most counts. The FHA claim and the trespass to chattels and conversion claims survived, with possible vicarious liability for the owners.
+D) On appeal, that landlords may use self-help against tenants who don't pay rent.
+= Incorrect. The decision was a trial-court ruling, and it didn't endorse self-help.
+===
+topic: Consent: the dissent
+In the case of the coach who tackled a 13-year-old player, the majority found consent a jury question. What did the dissent argue?
+A) That the coach intended to harm the player, so consent was irrelevant to the outcome of the case.
+= Incorrect. The dissent argued for the coach, not the player.
+B*) That joining the game shows consent to contacts within its rules and usages.
+= Correct. *Koffman v. Garnett* (Kinser, J., dissenting in part): taking part in a game manifests consent to contacts permitted by its rules or usages, and teaching players to take hits is part of coaching.
+C) That a minor's consent is never valid without a parent's written permission.
+= Incorrect. The dissent didn't rest on parental consent.
+D) That the assault claim should have survived.
+= Incorrect. The assault claim failed for lack of warning; the dissent addressed battery and consent.
+===
+topic: Defense of property: the spring gun
+In the spring-gun case, the jury awarded actual and punitive damages to the injured intruder. Which principle best explains the result?
+A*) An owner can't do by a device what he couldn't do in person, and deadly force can't protect property alone.
+= Correct. *Katko v. Briney*: the law values life and limb over property, so the owners were liable, including for punitive damages, for setting a gun designed to injure intruders.
+B) Owners must post specific warnings before using any force.
+= Incorrect. Warnings wouldn't make deadly force for property lawful.
+C) Trespassers are owed the same duty of care as invitees.
+= Incorrect. Trespassers are owed less, but at least freedom from traps.
+D) Punitive damages are available whenever a plaintiff is badly hurt.
+= Incorrect. Punitive damages rest on the defendant's willful conduct, not the severity of harm.
+===
+topic: Private necessity: the dissent
+In the case of the ship that stayed at a dock through a storm, the majority made the shipowner pay for the dock. What did the dissent argue?
+A) That the crew was negligent in failing to leave before the storm.
+= Incorrect. Everyone agreed the crew acted prudently.
+B) That the dock owner had assumed the risk of storm damage by letting ships tie up there.
+= Incorrect. The dissent didn't rest on assumption of risk.
+C) That public necessity applied, because ships serve the public.
+= Incorrect. The dissent didn't characterize the case as public necessity.
+D*) That the damage was an inevitable accident no one should pay for.
+= Correct. In *Vincent v. Lake Erie Transportation Co.*, the dissent viewed the damage as an inevitable accident from a storm. The majority said the shipowner, who chose to preserve his ship at the dock owner's expense, must pay.
+===
+topic: Public necessity: an irrelevant fact
+In the San Francisco fire case, the owners said they could have saved more goods if the official hadn't blown up the house when he did. Why didn't that fact help them?
+A) Because the owners had no right to remove their goods during the fire.
+= Incorrect. They could remove their goods; the point is the official's privilege.
+B*) Public necessity is a complete privilege, so the actor owes nothing.
+= Correct. *Surocco v. Geary*: property is held subject to the public necessity of stopping a conflagration, and a rule of liability would make officials hesitate when hesitation could destroy a city.
+C) Because they failed to sue the city, the only proper defendant in a claim about public necessity.
+= Incorrect. The court reached the merits against the official.
+D) Because the goods were worth less than the house.
+= Incorrect. Relative value wasn't the basis of the decision.
+===
+topic: No duty to act: the plaintiff's best fact
+In the pipe-bomb case, the injured teen's strongest fact against the homeowners was that the father saw the hammering and told the boys to get away from the shed. Why didn't that create a duty?
+A) Because the father's statement was itself a warning, satisfying any duty.
+= Incorrect. The court didn't find a duty satisfied; it found no duty.
+B) Because the father was not the owner of the house.
+= Incorrect. Both parents were defendants as homeowners and parents.
+C*) No special relationship, participation, or dangerous land condition required them to act.
+= Correct. *Sidwell v. McVay*: the teen was hurt by his own acts with a dangerous instrumentality he helped bring; nothing about the parents' knowledge created a duty to stop or warn him.
+D) Because the injured teen was a trespasser in the garage.
+= Incorrect. He was a guest; the case turned on the absence of a duty to act.
+===
+topic: Duty to rescue: the dissent
+In the case where a teenager left his beaten friend in a parked car overnight, the majority reinstated the verdict. What did the dissent argue?
+A*) There is no general duty to rescue, and duty is for the court alone.
+= Correct. *Farwell v. Keaton*: the dissent restated the traditional rule that there's no general duty to aid another, and that whether a duty exists is a question of law.
+B) That the companion's ice and driving were a reasonable rescue.
+= Incorrect. The dissent didn't defend the rescue as reasonable; it denied any duty.
+C) That the beating, not the companion, caused the death.
+= Incorrect. The dissent's disagreement was about duty, not causation.
+D) That the verdict of $15,000 was excessive and should have been reduced by the trial court on remittitur.
+= Incorrect. The dissent didn't address the amount of the verdict.
+===
+topic: Duty: the free speech argument
+In the radio-contest case, the station argued that imposing liability for its broadcast would violate the First Amendment. How did the court respond?
+A) It agreed, but held the station liable for negligent driving by its DJ.
+= Incorrect. The DJ didn't cause the crash; the teenagers did.
+B) It agreed and reversed the verdict.
+= Incorrect. The court affirmed.
+C) It didn't reach the issue because it decided the case on proximate cause.
+= Incorrect. The court addressed and rejected the argument.
+D*) The First Amendment doesn't shield a broadcast that foreseeably incites dangerous conduct.
+= Correct. *Weirum v. RKO General*: the station's contest foreseeably encouraged dangerous driving, and the First Amendment didn't bar liability for it.
+===
+topic: Duty to protect: who was liable
+In the case of the patient who killed a young woman after telling his therapist he would, which defendants could be held to a duty?
+A) Both the therapists and the campus police who briefly detained him.
+= Incorrect. The police were immune by statute.
+B) Neither, because the woman was never a patient.
+= Incorrect. The special relationship with the patient created a duty to protect her.
+C*) The therapists, but not the police, who were immune by statute.
+= Correct. *Tarasoff v. Regents of the University of California*: the therapists owed a duty to protect the identifiable victim; the campus police were statutorily immune.
+D) Only the university, under respondeat superior, since the therapists were its employees.
+= Incorrect. The duty ran from the therapists themselves; the university's liability was derivative.
+===
+topic: Common carriers: allocation of fault
+In the bus case, the jury awarded $1.8 million against the transit agency and its driver. The New Jersey Supreme Court affirmed, but with one modification. What was it?
+A*) The jury could allocate fault to the unidentified bottle thrower.
+= Correct. *Maison v. New Jersey Transit*: the court affirmed the heightened carrier duty (4-3), and fault could be allocated to the bottle thrower, which in practice reduces what the defendants pay.
+B) The verdict was reduced because a public agency owes only ordinary care to its passengers.
+= Incorrect. The court held the heightened duty applies to the public carrier.
+C) The driver was dismissed because only the agency can be liable.
+= Incorrect. The driver remained a defendant.
+D) The award was converted into punitive damages.
+= Incorrect. Nothing in the decision converted the award.
+===
+topic: Premises: the Rowland factors
+Which of these is NOT one of the factors the California Supreme Court listed for deciding whether to depart from the general duty of reasonable care?
+A) The foreseeability of harm to the plaintiff.
+= Incorrect. Foreseeability is a Rowland factor.
+B*) The entrant's status as invitee, licensee or trespasser.
+= Correct. *Rowland v. Christian* rejected status as determinative of duty. The factors include foreseeability, certainty of injury, closeness of connection, moral blame, prevention, burden and consequences, and insurance.
+C) The moral blame attached to the defendant's conduct.
+= Incorrect. Moral blame is a Rowland factor.
+D) The availability, cost and prevalence of insurance for the risk involved.
+= Incorrect. Insurance is a Rowland factor.
+===
+topic: Premises: why the customer was an invitee
+The lunch-counter customer who fell through a trapdoor on the way to the restroom had bought nothing that day. Which reason best explains why he was still an invitee?
+A) Anyone who enters a business during open hours is an invitee for all purposes.
+= Incorrect. Status depends on the purpose of the visit and the area entered.
+B) The owner was negligent in leaving the trapdoor open in a dark hallway.
+= Incorrect. Negligence goes to breach, not status.
+C) The customer had been injured on the premises before and had complained to the owner.
+= Incorrect. Nothing like that was in the facts; status turned on his purpose.
+D*) Using facilities the owner provided for customers was connected with the business.
+= Correct. *Campbell v. Weathers*: stores invite people to come in, look around and use facilities as part of doing business, so a customer doesn't lose invitee status by not buying.
+===
+topic: Children: the rationale for the adult standard
+Why does the court in the snowmobile case hold a 13-year-old driver to the adult standard?
+A) Because children over 12 understand risk as well as adults.
+= Incorrect. The rule turns on the activity, not on a finding about the child's maturity.
+B*) Others can't protect themselves by anticipating childish conduct in adult activities.
+= Correct. *Robinson v. Lindsay*: when a child engages in an inherently dangerous activity normally undertaken by adults, fairness to the public requires the adult standard.
+C) Because the plaintiff was younger than the defendant.
+= Incorrect. The parties' relative ages don't determine the standard.
+D) Because snowmobiles are always used on public roads, where traffic laws set an adult standard for every driver.
+= Incorrect. The rationale wasn't about public roads or traffic laws.
+===
+topic: Negligence per se: the rationale for minors
+In the bicycle-headlight case, why did the court refuse to treat a 14-year-old's statutory violation as negligence per se?
+A) Because the ordinance was a city ordinance rather than a state statute.
+= Incorrect. A state statute also required the headlight; the issue was the plaintiff's age.
+B) Because the driver, not the boy, was the one who violated a traffic law.
+= Incorrect. The boy violated the headlight requirement.
+C) Because Washington has abolished negligence per se for all parties, adults and children alike.
+= Incorrect. The court limited the doctrine for minors, not for everyone.
+D*) It would impose an adult standard through the back door, bypassing the child standard.
+= Correct. *Bauman v. Crawford*: children are judged by the reasonable-child standard; statutes are written for the general public, so a minor's violation is only evidence of negligence.
+===
+topic: Negligence per se: the right defendant
+In the contaminated tattoo-ink case, the court held the artist and shop owed no duty to use sterile ink. Where did the opinion point a plaintiff with this kind of injury?
+A*) Toward those in the product's chain of distribution, under products liability.
+= Correct. *Chester v. Deep Roots Alderwood*: the claim about a contaminated product belongs against those in its chain under product liability law; the slides revisit *Chester* in the products unit.
+B) Toward the county health department for failing to inspect the ink.
+= Incorrect. The court didn't suggest a claim against the health department.
+C) Toward the artist under strict liability for services.
+= Incorrect. The court didn't impose strict liability on the artist.
+D) Nowhere, because contaminated ink is an unavoidable risk that every tattoo customer accepts.
+= Incorrect. The court pointed to products liability, not to assumption of risk.
+===
+topic: Res ipsa loquitur: the rationale for multiple defendants
+Why did the court in the appendectomy case let an unconscious patient use res ipsa loquitur against several doctors and nurses at once?
+A) Because surgeons are strictly liable for all injuries during surgery.
+= Incorrect. Res ipsa is an inference of negligence, not strict liability.
+B) Because all the defendants were employed by the same hospital.
+= Incorrect. They weren't all employees of one entity; the point was their control and duty.
+C*) Each controlled his body and owed him a duty, and they're best placed to explain.
+= Correct. *Ybarra v. Spangard*: it would be unjust to deny recovery because the patient was unconscious; those who had control are the ones who can say what happened.
+D) Because one of the nurses admitted fault in her deposition and named the others as responsible too.
+= Incorrect. There was no admission; that's why res ipsa was needed.
+===
+topic: Res ipsa loquitur: procedure
+The nursery-school case reached the California Supreme Court after the trial court granted a nonsuit. What does reversing a nonsuit on res ipsa grounds mean for the plaintiff?
+A) She wins the case without a trial.
+= Incorrect. Reversing a nonsuit sends the case back for the jury to decide.
+B*) Her evidence was enough to go to a jury, which may infer negligence.
+= Correct. *Fowler v. Seaton*: the evidence, with the res ipsa inference, was enough to reach the jury; the jury may still accept or reject the inference.
+C) The school must now prove it was not negligent beyond a reasonable doubt.
+= Incorrect. Res ipsa doesn't impose a criminal-style burden on the defendant.
+D) The case is dismissed with prejudice.
+= Incorrect. A reversal of a nonsuit revives the case.
+===
+topic: Factual causation: matching the breach
+In the dump-platform case, the plaintiffs alleged both negligent design (no barrier) and failure to warn. Why did the but-for analysis defeat only the warning claim on summary judgment?
+A) Because design claims are never subject to a causation requirement.
+= Incorrect. Every negligence theory requires causation.
+B) Because the county was immune from claims about warnings but not design.
+= Incorrect. The court decided the warning claim on causation, not immunity.
+C) Because warning claims against public bodies are always decided by judges, never by juries.
+= Incorrect. Nothing about the defendant being public decided the issue.
+D*) Their knowledge made a warning pointless, but a barrier might have stopped the fall.
+= Correct. *Garrison v. Deschutes County*: causation must be matched to each breach. A warning would have told them nothing new; the design theories raised different counterfactuals.
+===
+topic: Factual causation: shifting the burden
+In the overdose case, Judge Calabresi held that once the plaintiff showed (a) the negligent act was wrongful because it increased the chance of a particular harm and (b) that very harm occurred, the factfinder could infer causation. What then?
+A*) The burden shifts to the defendant to show its negligence didn't cause the harm.
+= Correct. *Zuchowicz v. United States*: the plaintiff's showing supports an inference of causation, and the negligent party may then try to rebut it.
+B) The plaintiff wins automatically, with no further evidence.
+= Incorrect. The defendant may still rebut the inference.
+C) The plaintiff must then produce epidemiological studies confirming the inference.
+= Incorrect. The point of the rule is that such studies weren't available.
+D) The case must be tried to a jury.
+= Incorrect. FTCA cases are tried to a judge; this was a bench trial.
+===
+topic: Market share vs. alternative liability
+In the hemophiliac case, the Hawaii court rejected alternative liability from the hunters' case. What's the key difference between the two situations?
+A) In the hunters' case, the plaintiff was partly at fault.
+= Incorrect. The plaintiff's fault wasn't the distinction.
+B*) The two hunters were all the possible wrongdoers; the many makers weren't all before the court.
+= Correct. Alternative liability (*Summers v. Tice*) works when every possible wrongdoer is a defendant. In *Smith v. Cutter Biological*, the court instead adopted market-share liability for a fungible product.
+C) Alternative liability applies only to intentional torts.
+= Incorrect. *Summers* was a negligence case.
+D) The blood products were not defective.
+= Incorrect. The case assumed contamination; the issue was identifying the maker.
+===
+topic: Merged fires: the railroad's escape route
+Two fires merged and destroyed a farm, one set by a railroad's sparks, the other of unknown origin. What could the railroad prove to avoid liability for the whole loss?
+A) That its own fire reached the farm second.
+= Incorrect. Timing within merged fires doesn't relieve it.
+B) That the farm owner failed to fight the fire.
+= Incorrect. That's a mitigation or comparative-fault argument, not the court's escape route.
+C*) That the other fire had a natural origin, not a responsible person.
+= Correct. *Kingston v. Chicago & Northwestern Railway*: the burden is on the railroad to show the other fire's origin relieves it, for example that it came from natural causes.
+D) That the other fire alone was large enough to have destroyed the entire farm.
+= Incorrect. That's true of both fires and doesn't help; each was sufficient.
+===
+topic: Proximate cause: the Palsgraf dissent
+In the platform-explosion case, Judge Andrews dissented from Cardozo's opinion. What was his view?
+A*) Everyone owes a duty to the world, and proximate cause limits liability.
+= Correct. *Palsgraf* (Andrews, J., dissenting): if negligence occurred, the question is proximate cause, decided by fairness, expediency, directness and the natural sequence of events.
+B) No one owes a duty to strangers on a train platform.
+= Incorrect. That's closer to the majority's result, and Andrews rejected it.
+C) The passenger with the package, not the railroad, should be liable.
+= Incorrect. Andrews would have upheld liability against the railroad.
+D) Strict liability should apply because the package held fireworks, which are abnormally dangerous.
+= Incorrect. Andrews didn't rely on strict liability.
+===
+topic: Proximate cause: one word
+In the oil-change case, Professor Said's note asks why the court cared so much that the jury instruction used "the" rather than "a." What's the answer?
+A) "The" signals a jury question, while "a" signals a question for the judge.
+= Incorrect. The articles don't allocate questions between judge and jury.
+B) "A" is the standard in contract cases, so it can't be used in tort.
+= Incorrect. The issue is purely about tort causation.
+C) Because "the" would let the jury award damages against only one defendant.
+= Incorrect. The problem was the effect on the plaintiff's burden, not the number of defendants.
+D*) "The" implies one cause, so any other cause would defeat recovery.
+= Correct. *Camp v. Jiffy Lube*: the plaintiff need only show the shop's negligence was a proximate cause; "the" wrongly suggested another contributing cause defeated him.
+===
+topic: Superseding cause: the § 442 factors
+Under Restatement (Second) § 442, which fact best supports treating an intervening event as a superseding cause?
+A) The intervening event was the act of a third person.
+= Incorrect. A third person's act is a factor, but many foreseeable third-party acts don't supersede.
+B*) It was extraordinary and operated independently of the risk the defendant created.
+= Correct. In *Chacko v. Department of Transportation*, the driver's loss of consciousness was extraordinary and independent of any situation the government created, so it superseded.
+C) The intervening event caused the most severe part of the plaintiff's injuries.
+= Incorrect. Severity isn't a § 442 factor.
+D) The intervening actor was negligent rather than intentional.
+= Incorrect. Negligent intervening acts are usually foreseeable and don't supersede.
+===
+topic: Proximate cause: the defense's framing
+In the hog case, the farmer demurred on the ground that "a collision between a hog and an automobile on a public highway" wasn't something he could anticipate. Why might that framing have seemed promising, and why did it fail?
+A) It framed the event broadly; it failed because the court framed it narrowly.
+= Incorrect. It's the other way around.
+B) It relied on strict liability; it failed because the claim was in negligence.
+= Incorrect. The demurrer argued unforeseeability, not strict liability.
+C*) It framed the event too narrowly; a crash caused by loose livestock is foreseeable.
+= Correct. *Stewart v. Wild*: describing the event narrowly made it sound freakish, but a collision with a hog unlawfully at large couldn't be called too remote as a matter of law.
+D) It relied on the plaintiff's contributory negligence; it failed because there was none.
+= Incorrect. The demurrer was about proximate cause.
+===
+topic: Contributory negligence: institutional roles
+Maryland's high court kept contributory negligence in the soccer-goal case. What was the majority's main reason?
+A) Contributory negligence produces fairer results than comparative fault.
+= Incorrect. The majority didn't defend the rule as fairer.
+B) The plaintiff wasn't negligent, so the issue didn't matter.
+= Incorrect. The jury found him contributorily negligent, so the issue was decisive.
+C) Federal law requires states to use contributory negligence.
+= Incorrect. No federal law does.
+D*) The legislature had repeatedly declined to change the rule, so the court deferred.
+= Correct. *Coleman v. Soccer Association of Columbia*: the General Assembly had repeatedly considered and declined comparative negligence, and the majority deferred. The dissent said the court made the rule and could change it.
+===
+topic: Contributory negligence: the decisive fact
+In the 1809 case of the rider who hit a pole left across the road, which fact most decided the outcome?
+A*) The pole was visible from 100 yards, and he would have seen it at a normal pace.
+= Correct. *Butterfield v. Forrester*: with ordinary care the rider could have seen and avoided the pole, so his own negligence barred recovery.
+B) The defendant had put the pole across the road while making repairs to his own house.
+= Incorrect. His purpose didn't change the outcome; the rider's lack of care did.
+C) The rider had just left a public house.
+= Incorrect. The case turned on his riding, not on where he had been.
+D) A free passage was left by another branch of the street.
+= Incorrect. That fact was in the record, but the court focused on the rider's ordinary care.
+===
+topic: Express assumption: who the release covers
+In the scuba case, the student's first-semester waiver released the dive shop and a certification agency; the second-semester waiver released the agency and the university. The instructor wasn't named. Why did the release still protect him?
+A) Because instructors are covered by every release signed for a course.
+= Incorrect. Releases are strictly construed; coverage comes from a specific rule.
+B) Because the instructor was a third-party beneficiary of the dive shop's insurance policy.
+= Incorrect. Insurance wasn't the basis.
+C*) A pre-injury release of the employer also releases its employee.
+= Correct. *Boyce v. West*: releases are strictly construed, but a release of the employer (the university) also released the employee instructor.
+D) Because gross negligence was proved, which overrides the naming requirement.
+= Incorrect. Gross negligence would defeat a release, and none was shown.
+===
+topic: Primary assumption: what changes the result
+The young man who broke his kneecap on "The Flopper" lost because he accepted its obvious risk. Which additional fact would most likely have changed the result?
+A) He was the first rider of the day.
+= Incorrect. Being first wouldn't change the obviousness of the risk.
+B*) A hidden defect in the belt, not obvious to riders, caused the fall.
+= Correct. *Murphy v. Steeplechase Amusement Co.*: riders accept dangers that are obvious and necessary; hidden dangers or defects would be different.
+C) He had never been on an amusement ride before.
+= Incorrect. He watched others fall before boarding, so the risk was obvious to him.
+D) He paid an extra fee to ride.
+= Incorrect. Paying doesn't change what risks he accepted.
+===
+topic: Judicial immunity: the functional factors
+Which fact would most weaken a judge's claim to absolute immunity under the four-factor test from the deaf-litigant case?
+A) The act was a ruling on a motion made in a pending case.
+= Incorrect. That's a classic judicial act.
+B) The act occurred in the courtroom, while court was in session and the parties were present.
+= Incorrect. Location in the courtroom supports immunity.
+C) The judge's ruling was legally mistaken.
+= Incorrect. Immunity applies even to erroneous judicial acts.
+D*) The act was an administrative decision, such as firing a court employee.
+= Correct. *Duvall v. County of Kitsap*: absolute immunity covers judicial acts, not administrative, legislative or executive functions a judge may perform.
+===
+topic: Parental immunity: precedent and exception
+In the drain-cleaner case, the Indiana Court of Appeals relied on an earlier case in which parent-child immunity barred a child's claim when a falling tombstone hit him at a cemetery. What did that precedent and the court's exception show?
+A*) Immunity covers negligent supervision; the exception is felonious conduct.
+= Correct. *Cooley v. Hosier*, relying on *Vaughan* and *Barnes*: parental immunity bars negligence claims like negligent supervision; *Barnes* created an exception only for felonious acts.
+B) Immunity covers all claims, including intentional abuse.
+= Incorrect. *Barnes* carved out felonious conduct such as abuse.
+C) Immunity applies only when the parent is a defendant in a property-damage case.
+= Incorrect. Both precedents involved personal injury to a child.
+D) Immunity was abolished, but the tombstone case survived as an exception.
+= Incorrect. The court applied immunity; it wasn't abolished.
+===
+topic: Damages: the district court's error
+In the case of the Navajo stock owners whose horses were destroyed by federal agents, the Supreme Court sent the damages back. What was wrong with the original award?
+A) It was too large, because animals have only market value.
+= Incorrect. The Court allowed loss of use and consequential harms beyond market value.
+B) It included damages against the federal agents personally, which the FTCA does not allow.
+= Incorrect. The issue was how damages were computed.
+C*) It split pain-and-suffering money equally instead of by each plaintiff's loss.
+= Correct. *Hatahley v. United States*: damages must be determined for each plaintiff on the evidence of his own loss, not divided arbitrarily.
+D) It awarded punitive damages, which the FTCA does not permit.
+= Incorrect. The problem was the method, not a punitive award.
+===
+topic: Damages: the unresolved cap question
+In the case of the pregnant woman who died after a clinic doctor refused to treat her, the court assessed $5.45 million in noneconomic damages and ordered more briefing on Mississippi's $500,000 noneconomic cap. Which question did the briefing have to answer?
+A) Whether the economic damages of $1.8 million were too speculative.
+= Incorrect. The briefing concerned the noneconomic cap.
+B*) Whether the cap applies per decedent or per case, and per beneficiary.
+= Correct. *Clemons v. United States*: with two decedents and several beneficiaries, it was unclear whether the cap applied once per case, per death or per beneficiary, and whether it was constitutional.
+C) Whether punitive damages could be added to the award against the United States.
+= Incorrect. Punitive damages aren't available against the United States under the FTCA.
+D) Whether the FTCA permits a jury trial.
+= Incorrect. FTCA cases are bench trials; that wasn't in question.
+===
+topic: Domestic animals: what both sides agreed on
+In the case of the carpenter attacked by a farm's breeding bull, the majority and dissent disagreed sharply. What did they agree on?
+A*) The farmer wasn't strictly liable, because the bull had no known vicious propensities.
+= Correct. *Bard v. Jahnke*: both agreed strict liability failed without known vicious propensities. They disagreed about whether a negligence claim should go to the jury.
+B) The farmer was negligent for letting the bull roam the barn.
+= Incorrect. The majority held no negligence claim was available.
+C) The carpenter assumed the risk by working in a dairy barn.
+= Incorrect. Assumption of risk wasn't the basis of either opinion.
+D) Bulls are wild animals subject to strict liability.
+= Incorrect. Bulls are domestic animals.
+===
+topic: Wild animals: facts on both sides
+In the Indiana tiger case, the court sent the knowing-and-unreasonable-exposure defense to a jury. Which pair of facts best shows why it was a jury question?
+A) The tiger was large; the fence was tall.
+= Incorrect. Neither fact speaks to the plaintiff's knowing and unreasonable conduct.
+B) The owner kept the tigers for profit; the plaintiff was a paying customer.
+= Incorrect. The owner kept them for personal enjoyment, and the plaintiff was an invited friend.
+C) The plaintiff had been drinking earlier; the owner was asleep inside when the tiger attacked.
+= Incorrect. The owner knew the plaintiff was visiting that night.
+D*) Petting through the fence was common practice, yet the plaintiff knew tigers are dangerous.
+= Correct. *Irvine v. Rare Feline Breeding Center*: facts cut both ways (common practice and the owner's permission on one side; knowledge of danger and prior warnings on the other), so the defense was for the jury.
+===
+topic: Fireworks: the court's reasoning
+Maryland's high court held a permitted church fireworks display wasn't abnormally dangerous, though most states treat fireworks as ultrahazardous. Which point best captures its reasoning?
+A) Noise is never a compensable harm.
+= Incorrect. The court applied the § 520 factors; it didn't hold noise non-compensable.
+B) Churches are immune from strict liability.
+= Incorrect. Immunity wasn't the basis.
+C*) Reasonable care (permits, licensed operators, supervision) can control the risk, and displays are common and valued.
+= Correct. *Toms v. Calvary Assembly of God*: applying the § 520 factors, the court found the risks controllable by care and the activity of common usage and community value.
+D) The farmer's cows were trespassers.
+= Incorrect. The cows were on the farmer's own land.
+===
+topic: Products liability: the purpose
+In the power-tool case that launched strict products liability, what did Justice Traynor say was the purpose of the rule?
+A) To punish careless manufacturers.
+= Incorrect. Strict liability doesn't depend on carelessness.
+B*) To put injury costs on manufacturers, not powerless injured people.
+= Correct. *Greenman v. Yuba Power Products*: the purpose is to ensure that the costs of injuries from defective products are borne by the manufacturers that put them on the market.
+C) To enforce the express warranties printed in the brochure that came with the power tool.
+= Incorrect. The court held liability is in tort, not warranty.
+D) To require consumers to inspect products for defects before use.
+= Incorrect. The rule protects users who rely on products without inspection.
+===
+topic: Products liability: proving a defect
+Compare the launderette case, where a washer restarted on a child's arm, with the space-heater case, where the manufacturing-defect claim was dismissed. What explains the different outcomes on defect?
+A*) The washer claim had ample circumstantial proof; the heater claim rested on speculation.
+= Correct. *Garcia v. Halsett* held a defect may be proved circumstantially and the evidence was ample. In *Shinedling v. Sunbeam Products*, even the plaintiffs' expert couldn't confirm a defect, and the clothes likely ignited.
+B) Children get more protection under products liability law than adults who use the same products.
+= Incorrect. The plaintiff's age wasn't the distinction.
+C) Washers are abnormally dangerous; heaters are not.
+= Incorrect. Neither case turned on abnormally dangerous activities.
+D) The heater's warnings defeated every theory against Sunbeam.
+= Incorrect. The warnings claim went to the jury.
