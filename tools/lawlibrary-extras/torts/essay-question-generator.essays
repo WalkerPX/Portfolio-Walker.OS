@@ -1,0 +1,512 @@
+title: Essay Question Generator
+intro: Practice hypos built from the seven Torts units: a realistic dispute, a call of the question, and a list of every issue a strong answer should hit, with the arguments on both sides. Case names are never needed. Use them to practise sorting a long fact pattern into claims and defenses; Indiana law applies wherever the facts say so.
+description: Torts essay practice: generate one of 16 hypos across all seven units and check your answer against every issue a strong answer should hit, with Indiana rules flagged.
+sub: Each one is a 30-to-45-minute Torts hypo: a realistic dispute, a call of the question, and an answer key that takes each plaintiff against each defendant, claim by claim.
+always: State each rule before you apply it; Take each plaintiff against each defendant, claim by claim; Put each defense right after the claim it answers; Use Indiana's rule wherever the facts name Indiana; Argue both sides of every close element; Discuss comparative fault in every products claim; End with who recovers what, from whom
+===
+name: The Office Party
+time: 30 minutes
+areas: Battery; Assault; Transferred intent; Consent; Eggshell plaintiff; Respondeat superior
+Brightline Sales, an Indiana company, required all employees to attend its holiday party in a rented hall. Gina, a sales manager, had been feuding with a coworker, Hal, since she took over one of his accounts.
+
+At the party, Hal shouted, "This is for the Miller account!" and hurled a full glass of punch at Gina from ten feet away. Gina saw it coming and ducked. The glass struck Ivy, a temporary receptionist standing behind Gina with her back turned, and cut her cheek.
+
+An hour later, during the gift exchange, Hal came up behind Gina, said "No hard feelings!" and lifted her off her feet in a bear hug. Gina had broken a rib two weeks earlier, which Hal didn't know. The rib broke again. Several guests laughed; Gina left in tears.
+? Discuss the claims Gina and Ivy may bring against Hal and Brightline.
+---
+# Ivy v. Hal: battery by transferred intent
+- Battery needs intent to cause a harmful or offensive contact, and that contact. Hal threw the glass intending to hit Gina.
+- Transferred intent: intent to batter one person supplies the intent for a battery on the person actually hit. The glass struck Ivy and cut her: a harmful contact.
+- Ivy has no assault claim. Her back was turned, so she never apprehended the glass before it hit her.
+- Indiana's instruction (rude, insolent or angry manner) is easily met by a glass thrown in anger.
+# Gina v. Hal: assault from the glass
+- Assault: intent plus reasonable apprehension of an imminent harmful or offensive contact. Gina saw the glass coming and ducked.
+- The shout shows Hal's intent to hit her or at least frighten her. Either is enough.
+- Fear isn't required, and the assault is complete although the glass missed her.
+# Gina v. Hal: the bear hug
+- Intent: Hal meant to lift her, which is intent to make the contact. Intent to harm isn't required, and his friendly words don't change that.
+- Offensive contact: Hal's argument is that hugs are ordinary at a party, so consent is implied. Gina's response: implied consent covers customary contacts like a pat on the shoulder, not being lifted off her feet from behind, without warning, by a coworker she was feuding with.
+- (IN) Rude, insolent or angry manner: Hal will say it was playful. Gina will say an unwanted, public lifting by a rival, an hour after he threw a glass at her, was insolent. This is the closest element and a jury question.
+- Eggshell plaintiff: if it's a battery, Hal is liable for the re-broken rib even though he didn't know about the earlier fracture.
+# Workers' compensation and the intentional-tort exception
+- Workers' compensation usually bars tort suits between coworkers for workplace injuries, but intentional torts fall outside the bar. Gina's claims against Hal are for battery and assault, so they can proceed in tort.
+# Brightline: respondeat superior
+- Vicarious liability needs an underlying tort by an employee. Hal committed one (at least against Ivy).
+- Scope of employment: Gina and Ivy will stress that attendance was mandatory and the dispute was about a work account. Brightline will say throwing a glass and lifting a coworker served only Hal's personal grudge, not the employer.
+- Close; a jury could go either way. Hal remains personally liable either way.
+! Ivy recovers from Hal for battery by transferred intent. Gina has a strong assault claim for the glass and a likely battery claim for the hug, with full damages for the re-broken rib if the jury finds the touch rude or insolent. Brightline is liable only if the jury finds Hal acted within the scope of his employment.
+===
+name: The Locked Fitting Rooms
+time: 30 minutes
+areas: False imprisonment; Reasonable means of escape; Assault; IIED; Respondeat superior
+Nora, 17, was shopping at Trendline, a clothing store. Vic, a security guard employed by Trendline, wrongly suspected she had hidden a scarf in her bag. When she went into the fitting-room corridor, Vic padlocked its door from the outside and called through it: "You're not going anywhere until the police get here. Try that window and you'll regret it."
+
+The corridor had a small window that opened onto a 15-foot drop into an alley. At the far end was a door marked "Emergency Exit: Alarm Will Sound." It was unlocked. Nora saw the sign but believed she would be arrested if she used it, so she stayed.
+
+The police arrived 50 minutes later. The scarf in Nora's bag was one she had bought the week before, and she had the receipt. Nora had a panic attack while she waited and saw a school counselor twice afterward.
+? Discuss Nora's claims against Vic and Trendline.
+---
+# False imprisonment: the elements
+- Intent to confine: Vic padlocked the door on purpose to hold her until the police came.
+- Awareness or harm: Nora knew she was locked in, and she also suffered a panic attack.
+- Duration: 50 minutes is more than enough; any appreciable time counts.
+# Was the confinement complete?
+- The window: a 15-foot drop isn't a reasonable means of escape, and Vic threatened her if she used it.
+- The emergency exit is Trendline's best argument: it was unlocked, and Nora knew about it. A known, reasonable exit defeats confinement.
+- Nora's response: an exit isn't reasonable if using it means real risk. She was a minor who had just been told by a guard that she couldn't leave, and she reasonably believed leaving would get her arrested. An exit that requires defying an assertion of authority isn't a reasonable one.
+- Argue both sides, then decide. The better view is probably that Vic's assertion of authority made the alarmed door an unreasonable exit for her.
+# Assault
+- Vic's words threatened future harm if she tried the window, and he was on the other side of a locked door.
+- No imminent contact was threatened, so there's no assault. A conditional threat of later consequences isn't enough.
+# IIED
+- Outrageousness: a guard's power over a minor, a padlock and a threat point toward outrage. But a mistaken shoplifting stop lasting under an hour is close to ordinary store security, which courts rarely find outrageous.
+- Severity: a panic attack and two counseling sessions are real but modest.
+- Likely fails, mainly on outrageousness. Say so briefly, then move on.
+# Trendline: respondeat superior
+- Vic is an employee, and detaining suspected shoplifters is the job he was hired to do, so his conduct was within the scope of his employment, even if he did it badly.
+- Trendline is vicariously liable for any tort Vic committed. Vic is personally liable too.
+! Nora's strongest claim is false imprisonment against Vic and, vicariously, Trendline; the case turns on whether the alarmed exit was a reasonable means of escape for her. The assault and IIED claims are weak.
+===
+name: The Boundary Feud
+time: 45 minutes
+areas: IIED (Indiana); Trespass to land; Trespass to chattels; Conversion; Nominal and punitive damages (Indiana cap)
+In Indiana, Rosa, 70, won a lawsuit against her neighbor Carl over the line between their farms. Carl knew Rosa lived alone and had a heart condition. Over the next 18 months he:
+
+1. Drove his riding mower across Rosa's front yard every Saturday. It did no damage.
+2. Left dead rodents on her porch a dozen times.
+3. While Rosa was away for a month, took her garden tractor from her shed and used it on his own farm. He returned it with a cracked hood.
+4. Put up two mock headstones on his side of the line, facing Rosa's kitchen window, carved with her name and the date of the court's judgment.
+
+Rosa was diagnosed with an anxiety disorder, lost 20 pounds, and is now in weekly counseling. She has $8,000 in medical and counseling bills. The tractor's hood costs $600 to replace.
+? Advise Rosa on her claims against Carl and the damages she can seek.
+---
+# IIED
+- Extreme and outrageous: judge the whole course of conduct, not each act alone. An 18-month campaign after Rosa used the courts, with threats (the headstones), aimed at a woman Carl knew was elderly, alone and ill, combines pattern, threats and known vulnerability.
+- Carl's argument: each act (mowing, rodents, a sculpture on his own land) is petty or lawful by itself. Response: outrage is assessed in context, and the headstones turn harassment into intimidation.
+- Intent or recklessness: purpose to distress her is evident from the timing and the headstones' inscription.
+- Severe distress and causation: a diagnosed anxiety disorder, weight loss and ongoing counseling, all beginning with the campaign. (IN) Indiana's requirements are rigorous, but this evidence is strong.
+# Trespass to land
+- Mowing across her yard is an intentional entry each time. No damage is required, so she recovers at least nominal damages and can seek an injunction.
+- Leaving rodents on her porch required either entering or throwing things onto her land. Either is a trespass.
+- Taking the tractor from her shed was also an entry.
+- The headstones were on Carl's land, so they aren't a trespass, but they matter greatly to IIED.
+# The tractor: trespass to chattels or conversion
+- Trespass to chattels: dispossession for a month, plus actual damage. That's clearly met.
+- Conversion is a matter of degree: a month of use for his own benefit, in bad faith, causing damage, while she was away. Rosa will argue that's serious enough to make Carl pay its full value. Carl will say he returned it and the damage was a $600 hood.
+- Likely trespass to chattels (loss of use plus repair), with conversion arguable. Say which you'd pick and why.
+# Damages
+- Compensatory: $8,000 in medical and counseling bills, emotional-distress damages for IIED, $600 for the hood plus loss of use, and nominal damages for the trespasses.
+- Punitive: a malicious, deliberate campaign supports punitive damages. (IN) They're capped at the greater of three times compensatory damages or $50,000.
+! Rosa has a strong IIED claim, a trespass claim for each entry, and at least a trespass-to-chattels claim for the tractor. She can recover her bills, distress damages and the repair cost, plus punitive damages up to Indiana's cap.
+===
+name: The Hunting Cabin
+time: 30 minutes
+areas: Defense of property; Mechanical devices; Private necessity; Trespass to land; Punitive damages
+Owen owns a remote hunting cabin that was broken into three times last year. He mounted a shotgun inside, aimed at knee height at the front door and wired to fire when the door opened. He posted no warning.
+
+In January, Lena was snowmobiling nearby when a sudden whiteout made it impossible to see or travel. Freezing, she found the cabin, forced the door latch, and was shot in the leg as she stepped in. She bandaged herself, burned a stack of Owen's firewood to stay warm, ate four cans of his soup, and called for rescue when the storm cleared the next morning.
+
+Lena needed two surgeries. Owen spent $300 to fix the latch and replace the wood and food.
+? Owen sues Lena for the damage to his cabin and supplies. Lena sues Owen for her injuries. Discuss both claims.
+---
+# Owen v. Lena: trespass and private necessity
+- Lena intentionally entered Owen's land and cabin, so she trespassed unless a privilege applies.
+- Private necessity: a person may enter or use another's property to avoid serious harm. A whiteout in freezing weather threatened her life, so the entry and her use of the firewood and food were privileged.
+- Private necessity is incomplete: the actor pays for actual damage. Lena owes Owen the $300 for the latch, wood and food.
+- The owner may not resist a privileged entry. That matters for Lena's claim.
+# Lena v. Owen: battery by a device
+- Setting a gun to fire at whoever opens the door is intent to cause a harmful contact with an intruder, so the shooting is a battery unless privileged.
+- Defense of property allows only reasonable, non-deadly force, ordinarily after a request to leave. A shotgun is deadly force, and deadly force can't be used to protect property alone.
+- An owner can't do by a device what he couldn't do in person. Owen couldn't have shot an intruder standing in front of him merely to protect an empty cabin.
+- Owen's arguments: three prior break-ins, a remote cabin, aiming low to wound rather than kill. Response: the law values life and limb over property, and a leg wound from a shotgun is serious bodily harm.
+- Even against a burglar Owen would be liable. Against Lena, whose entry was privileged by necessity, his position is weaker still: he had no right to resist her entry at all.
+# Damages
+- Lena recovers compensatory damages for two surgeries, pain and suffering, and lost income.
+- Punitive damages: setting a hidden gun to injure whoever opens the door is willful and wanton conduct.
+- Lena's $300 debt to Owen may be offset against her judgment.
+! Lena owes Owen $300 under private necessity, but Owen is liable to Lena for battery by the spring gun. His defense-of-property privilege fails, and punitive damages are likely.
+===
+name: The Harbor Storm
+time: 30 minutes
+areas: Private necessity; The owner's resistance; Public necessity; Vicarious liability
+A sudden gale struck Bay Harbor. Skip, sailing his family's boat, couldn't reach the public marina, so he tied up at a private dock owned by Dock Co. The pounding boat cracked several of the dock's pilings, causing $12,000 in damage.
+
+Dock Co.'s night manager, Wes, ordered Skip to leave. When Skip refused, Wes cut the lines. The boat was driven onto rocks and wrecked, and Skip broke his arm.
+
+That same night a fire broke out on the waterfront. To keep it from reaching a fuel depot and the downtown beyond, the city fire chief ordered a boathouse owned by Tara bulldozed to create a firebreak. The fire never reached the depot.
+? Discuss the claims of Dock Co. against Skip, of Skip against Wes and Dock Co., and of Tara against the fire chief.
+---
+# Dock Co. v. Skip: private necessity
+- Skip intentionally used the dock without permission, but private necessity privileged it: he faced serious harm from the gale.
+- Private necessity is incomplete. Skip must pay for the actual damage his use caused: the $12,000 in cracked pilings.
+- Skip's best argument is causation: if the storm would have cracked the pilings anyway, his boat didn't cause the damage. The facts say the pounding boat cracked them, so this likely fails.
+# Skip v. Wes and Dock Co.: resisting a privileged entry
+- Because Skip's use was privileged, the owner couldn't resist it. Cutting the lines was an intentional interference with Skip's boat that caused its destruction and Skip's injury.
+- Wes is liable for the wreck and the broken arm. The boat's destruction is serious enough for conversion, and the injuries follow from casting a boat adrift in a gale.
+- Dock Co. is vicariously liable: Wes was its manager, acting to protect its dock, within the scope of his employment.
+- Dock Co. can't use its own damage claim as a justification. Its remedy was to collect the $12,000, not to cut the lines.
+# Tara v. the fire chief: public necessity
+- Destroying property to avert a public disaster is privileged under public necessity, and the privilege is complete: the actor owes nothing.
+- A fire threatening a fuel depot and downtown is a public disaster. The decision is judged when it was made, so it doesn't matter that the fire never reached the depot.
+- Tara's argument: the chief could have chosen another building. Courts don't second-guess reasonable emergency judgments; a rule of liability would make officials hesitate in a crisis.
+- Any compensation for Tara would have to come from a statute, not tort.
+! Skip owes Dock Co. $12,000. Dock Co. and Wes are liable to Skip for the wrecked boat and his broken arm, because an owner can't resist a privileged entry. Tara has no tort claim against the fire chief.
+===
+name: The Pool Party
+time: 45 minutes
+areas: Premises liability (Indiana categories); No duty to rescue; Undertaking; Battery by a child; Child standard; Parental immunity
+In Indiana, Dana threw a pool party at her home for her son Eli's twelfth birthday.
+
+1. Dana knew the diving board's bolts had worked loose. She meant to tell the guests but forgot. Eli's friend Gabe, 12, was hurt when the board shifted under him.
+2. Frank, an adult neighbor who wasn't invited, climbed the back fence after dark to swim. A fuse had blown that afternoon, and Dana didn't know the pool lights were out. Frank dove into the shallow end and was badly hurt.
+3. As a joke, Eli shoved his classmate Hana into the deep end. Hana couldn't swim. Ivan, the father of another guest, was reading on a lounge chair and kept reading. Dana's nephew Jake, 16, jumped in, pulled Hana to the pool steps, then left her there to answer his phone. She slipped back in and nearly drowned.
+4. Eli cut his foot on a broken glass Dana had left on the pool deck.
+? Discuss the claims of Gabe, Frank, Hana and Eli.
+---
+# Gabe v. Dana: a licensee
+- Indiana keeps the traditional categories. A social guest, even a child at a birthday party, is a licensee.
+- A host owes licensees a warning of hidden dangers she knows about. Dana knew the bolts were loose and gave no warning, so she breached.
+- Factual and proximate cause: the shifting board is the very danger she knew about.
+- If Gabe was careless on the board, he's judged as a reasonable 12-year-old, and Indiana's comparative fault rules apply.
+# Frank v. Dana: a trespasser
+- Frank climbed the fence uninvited, so he was a trespasser, owed only freedom from willful or wanton injury.
+- Dana didn't know about the blown fuse, so the dark pool wasn't willful or wanton conduct. No liability.
+- Even if he had a claim, diving into the shallow end in the dark is substantial fault under Indiana's comparative fault rules.
+# Hana v. Eli: battery
+- Eli intended the shove, which is intent to make a harmful or offensive contact. Children can be liable for intentional torts if they have the intent.
+- He didn't need to intend harm, so "it was a joke" is no defense.
+- He's liable for the full harm, including the near-drowning, though he may not have known she couldn't swim.
+# Hana v. Ivan: no duty to rescue
+- There's no general duty to rescue. Ivan wasn't her parent or the host and didn't create the danger.
+- However easy a rescue would have been, he isn't liable.
+# Hana v. Jake: undertaking
+- Jake had no duty to act, but once he began a rescue, he had to use reasonable care and not leave her worse off.
+- Hana's argument: leaving a nonswimmer on wet steps at the deep end, alone, made it likely she'd slip back in. Jake's argument: he left her better off than he found her, in the water and drowning.
+- Standard: Jake is 16, and rescuing a friend isn't an adult activity, so he's judged as a reasonable 16-year-old.
+- Jury question; argue both sides.
+# Hana v. Dana
+- As a licensee, Hana was owed a warning of known hidden dangers. Deep water isn't hidden, and Dana didn't push her.
+- A duty to supervise guests' children isn't one of the listed special relationships, so this claim is weak.
+# Eli v. Dana: parental immunity
+- Leaving broken glass on the deck is ordinary negligence. In Indiana, an unemancipated child can't sue a parent for negligence.
+- The exception for felonious conduct doesn't apply, so Eli's claim is barred.
+! Gabe has a strong licensee claim against Dana. Frank has none. Hana recovers from Eli for battery and has a jury question against Jake on his undertaking, but no claim against Ivan. Eli's claim against his mother is barred by parental immunity.
+===
+name: Chase the Cash Van
+time: 45 minutes
+areas: Duty from risk creation; Breach; Proximate cause; Foreseeable intervening acts; Comparative fault (Indiana; nonparties)
+WXRK, an Indiana radio station, ran a contest called "Chase the Cash Van." A DJ drove a marked van around the county and announced its location on the air every 15 minutes. The first listener to touch the van won $1,000.
+
+Two teenagers, Lou and Max, heard a location announcement and raced each other down a two-lane highway at 85 mph to reach the van. Max swerved into the oncoming lane to pass Lou and forced Pat's car into a ditch. Pat was seriously hurt. Max drove off and was never identified; Lou stopped and called 911.
+
+Pat was reading a text message when the cars came over the hill. She sues WXRK and Lou. Her damages are $200,000.
+? Discuss Pat's claims and how fault will be allocated.
+---
+# WXRK: duty
+- Restatement (Third) § 7: an actor ordinarily owes reasonable care when its own conduct creates a risk of physical harm.
+- WXRK will argue nonfeasance: it had no duty to control listeners' driving. Response: this is misfeasance. Its contest, with timed announcements and a prize for arriving first, created the risk of racing to the van.
+- No policy reason supports a no-duty rule for this category of conduct.
+# WXRK: breach
+- A reasonable broadcaster would foresee that rewarding the fastest arrival would make young drivers speed.
+- Cheap alternatives existed: a random drawing, no live locations, or a prize not tied to speed.
+# Causation
+- But-for: without the contest, Lou and Max wouldn't have been racing on that road.
+- Proximate cause: WXRK will call the teens' reckless driving a superseding cause. Response: reckless driving to win the prize is the very risk that made the contest negligent, so it doesn't break the chain.
+- (IN) A crash is a natural and probable consequence that should have been foreseen.
+# Lou
+- Lou drove 85 mph in a race. That breaches the duty every driver owes.
+- Factual cause: Lou will say Max, not he, forced Pat off the road. Pat will say the race was a joint activity and Max passed in order to beat Lou; without the race, Max wouldn't have swerved. A jury could find Lou a factual cause.
+# Comparative fault in Indiana
+- Pat's texting is fault that reduces her recovery.
+- Indiana lets the jury assign fault to a nonparty, so Max can be included on the verdict form even though he wasn't sued.
+- Example: Pat 15%, Max 45%, WXRK 25%, Lou 15%. Pat isn't barred (15% is not greater than 85%). WXRK pays 25% of $200,000 ($50,000) and Lou pays 15% ($30,000). Max's 45% is uncollected unless he's found.
+! WXRK owed Pat a duty because its contest created the risk, and the teens' racing was a foreseeable consequence, not a superseding cause. Pat recovers from WXRK and Lou in proportion to their shares of fault; her texting reduces her recovery, and Max's share stays with the nonparty.
+===
+name: The Campus Clinic
+time: 30 minutes
+areas: Duty to protect third parties; Special relationships; Proximate cause; Statutory immunity; Respondeat superior
+Sam, a student at a private university, saw Dr. Quinn, a psychologist employed by the university's counseling clinic. In their third session, Sam said his roommate, Theo, had humiliated him in front of friends and that he would "make Theo pay in blood before finals." Dr. Quinn believed him and wrote the threat in her notes, but warned no one.
+
+Dr. Quinn's supervisor, worried about the notes, asked campus police to talk to Sam. Officers questioned him for an hour and released him after he said he'd calmed down. A state statute provides:
+
+> No law enforcement officer is liable for a decision to release a person questioned or detained in connection with a threat of violence.
+
+Two weeks later Sam attacked Theo with a knife.
+? Discuss Theo's claims against Dr. Quinn, the university and the campus police.
+---
+# Theo v. Dr. Quinn: duty
+- There's no general duty to protect others from a third party. The exception is a special relationship, and the therapist-patient relationship is one.
+- When a therapist determines, or reasonably should determine, that a patient poses a serious danger of violence to an identifiable victim, she must use reasonable care to protect that person.
+- Sam named Theo and made a specific, violent threat, and Dr. Quinn believed him. Theo was identifiable.
+- Dr. Quinn's argument: confidentiality. Response: confidentiality yields when disclosure is necessary to avert danger to an identifiable person.
+# Breach and causation
+- Breach: she warned no one: not Theo, not the police. Reasonable steps could include warning Theo, notifying police, or seeking hospitalization.
+- Factual cause: Dr. Quinn will argue the police questioning shows a warning wouldn't have helped. Theo will argue a direct warning would have let him move out or avoid Sam during the two weeks.
+- Proximate cause: Sam's attack is the very risk the duty exists to address, so it isn't superseding.
+# Theo v. the university
+- Respondeat superior: Dr. Quinn is a university employee acting within the scope of her employment as a clinic psychologist. The university is vicariously liable for her negligence.
+- The supervisor's call to police may count as some care, but it doesn't satisfy Dr. Quinn's duty to protect.
+# Theo v. the campus police
+- The statute's text covers exactly this: a decision to release a person questioned in connection with a threat of violence.
+- Apply its words: the officers questioned Sam about a threat and decided to release him. They're immune.
+- Even without the statute, Theo would need a special relationship between the police and himself or Sam, which a single interview doesn't create.
+! Dr. Quinn owed Theo a duty to protect him as the identifiable target of Sam's threat, likely breached it, and the university is vicariously liable. The campus police are immune under the statute.
+===
+name: The Charter Bus
+time: 30 minutes
+areas: Common carriers; Harm from other passengers; Proximate cause; Respondeat superior; Comparative fault (Indiana; nonparties)
+In Indiana, Ana rode a charter bus run by Roadway Tours, a private company, to a concert two hours away. Soon after the trip began, a group at the back began shouting threats at Ana and throwing empty cans at her.
+
+Ana walked up the aisle to tell the driver, Bert, a Roadway employee. A posted sign said: "Passengers must remain seated while the bus is moving." Bert said, "Sit down, I'm driving," and did nothing. The threats and cans continued for twenty more minutes. When Ana stood up again to go back to the driver, someone in the group threw a glass bottle that struck her head. The thrower was never identified.
+
+Ana's damages are $300,000.
+? Discuss Ana's claims against Roadway and Bert, and how fault will be allocated.
+---
+# Duty: a common carrier
+- Common carriers owe passengers a heightened duty of care, including protection against foreseeable harm from other passengers.
+- A charter bus carrying paying passengers is a common carrier for this purpose. Bert, as its driver, carried out that duty.
+# Breach
+- The harm was foreseeable: twenty minutes of threats and thrown objects, reported directly to the driver.
+- Reasonable steps were available: pulling over, calling police, moving Ana to the front, or warning the group.
+- Roadway's argument: a carrier isn't an insurer, and a sudden bottle from an unknown passenger can't always be prevented. Response: the attack wasn't sudden; it followed a long, reported escalation.
+# Causation
+- But-for: a jury could find that stopping the bus or calling police would have ended the attack before the bottle was thrown.
+- Proximate cause: a passenger's violence is the very risk the carrier's duty protects against, so the thrower's crime isn't a superseding cause.
+- (IN) An injury from a thrown object is a natural and probable consequence of ignoring escalating threats.
+# Roadway and Bert
+- Bert is personally liable for his own negligence.
+- Roadway is vicariously liable: Bert was driving its bus and responding to a passenger complaint, within the scope of his employment. Their fault is assessed together as one share.
+# Comparative fault in Indiana
+- Ana's fault: standing while the bus moved, against a posted rule. Roadway will argue this contributed. Ana will say she stood only to seek help from the driver and that the bottle would have hit her seated.
+- Indiana lets the jury assign fault to the unidentified thrower as a nonparty, which can sharply reduce what Roadway pays.
+- Example: Ana 10%, thrower 60%, Roadway and Bert 30%. Ana isn't barred (10% isn't greater than 90%). Roadway pays $90,000; the thrower's 60% is uncollectable.
+! Roadway and Bert breached the carrier's heightened duty by ignoring a long, reported escalation, and the thrown bottle was the foreseeable result. Ana recovers, reduced by any fault for standing, but the nonparty thrower's share will likely be the largest and won't be paid by Roadway.
+===
+name: The Night Ride
+time: 45 minutes
+areas: Negligence per se; Statutory violations by minors; Child standard; Sudden emergency (Indiana); Comparative fault (Indiana)
+In Indiana, Kit, 12, was riding his bicycle home after sunset without a headlight. A city ordinance provides:
+
+> Every bicycle operated between sunset and sunrise shall be equipped with a front lamp visible from 500 feet, to protect bicyclists and other users of the road from collisions.
+
+Dee was driving 15 mph over the speed limit while looking at the map on her phone. A deer jumped into the road. Dee swerved right and struck Kit, who was riding near the edge. She says she never saw him. Kit suffered a fractured hip.
+
+Kit's mother sues Dee on his behalf. Dee asks the court to instruct the jury (1) that Kit's violation of the ordinance was negligence per se, and (2) that Dee should be judged as a reasonable person facing a sudden emergency.
+? Discuss Kit's claim and how the court should rule on both requested instructions.
+---
+# Dee's negligence
+- Duty: every driver owes reasonable care to others on the road.
+- Breach: driving 15 mph over the limit while looking at a phone is careless. The speed limit can also supply the standard: it protects road users like Kit from collisions, the harm that occurred.
+- Causation: at a lawful speed and with her eyes on the road, Dee would have had more time to react and might have seen Kit.
+# Instruction 2: the sudden emergency
+- (IN) The doctrine applies only if the actor didn't create the emergency through her own negligence, the danger left no time to deliberate, and her perception of the peril was reasonable.
+- Dee's argument: she didn't put the deer in the road, and she had only a second to react.
+- Kit's response: her speed and distraction helped create the emergency by shrinking her reaction time and keeping her from seeing what was beside the road.
+- The court should likely refuse the instruction, or at least tell the jury it doesn't apply if they find her own negligence contributed to the emergency.
+# Instruction 1: Kit's violation as negligence per se
+- Run each requirement: the ordinance requires the conduct (a front lamp after sunset); it protects bicyclists and other road users, so Kit is within the class; the harm (a collision after dark) and the hazard (an unseen cyclist) are what it targets.
+- But Kit is twelve. In courts that treat minors differently, a child's statutory violation isn't negligence per se; it is only evidence of negligence, weighed under the reasonable-child standard.
+- Riding a bicycle isn't an adult activity, so the child standard applies: a reasonable 12-year-old of like age, intelligence and experience.
+- The court should refuse the per se instruction and instruct that the violation is evidence the jury may consider.
+# Causation of Kit's own fault
+- Dee was looking at her phone and swerving for a deer, so she might not have seen a lamp anyway. Kit will argue this; Dee will say a lamp is visible from 500 feet by design.
+- Jury question.
+# Comparative fault in Indiana
+- If the jury finds Kit at fault under the child standard, his recovery is reduced by his share.
+- He's barred only if his fault is greater than Dee's. On these facts (speeding, distraction), that's unlikely.
+! Dee was negligent, and the court should refuse both instructions: her own speeding and distraction helped create the emergency, and a 12-year-old's ordinance violation is only evidence of negligence under the child standard. Kit recovers, reduced by any share of fault the jury assigns him.
+===
+name: The Surgery
+time: 45 minutes
+areas: Releases and the public interest; Res ipsa loquitur with several defendants; Increased-risk causation; Discovery rule; Vicarious liability
+In March 2023, Mia had knee surgery at Riverside Hospital. When she was admitted, she had to sign a form that read:
+
+> Patient releases Riverside Hospital, its physicians, nurses and employees from all liability for negligence in the course of treatment.
+
+During the operation, Mia was unconscious and attended by the surgeon, Dr. Ash; the anesthesiologist, Dr. Bell; and two hospital nurses. She woke with a numb, partly paralyzed right hand, far from the knee. No one could explain it.
+
+After surgery, a nurse, Cole, gave Mia twice the maximum approved dose of a pain drug. Its label warned of kidney damage at high doses. Mia developed kidney damage; no studies exist on doses that high.
+
+Mia's knee stayed painful. In May 2023 her family doctor told her it was normal healing. In September 2025 a new X-ray showed a surgical sponge in her knee. She sued in November 2025. The state's limitations period for personal injury is two years, with a discovery rule. Dr. Ash and Dr. Bell are independent physicians with privileges at Riverside; the nurses are its employees.
+? Discuss Mia's claims and the defenses.
+---
+# The release
+- A release is invalid if it affects the public interest: a service that is regulated, essential and open to the public, where the provider has decisive bargaining power, uses an adhesion contract, and takes the person under its control.
+- Hospital care fits every factor. Mia had to sign to be admitted, and she was then under the hospital's control.
+- The release is void, so it bars none of her claims against anyone it names.
+# The hand injury: res ipsa loquitur
+- A hand injury during knee surgery doesn't ordinarily happen without negligence.
+- Control: Mia was unconscious, and several people controlled her body and the instruments. Each one owed her a duty, and they're the ones who can explain what happened.
+- She didn't contribute. A jury may infer negligence against the surgical team, and each defendant can try to rebut it.
+# The kidney damage: causation
+- Breach: twice the maximum dose is plainly negligent.
+- Causation: no studies exist, but the dose was negligent precisely because it raised the risk of kidney damage, and that harm followed. The factfinder may infer causation, and the hospital may rebut, for example with evidence of another cause.
+# The sponge: res ipsa and limitations
+- Sponges aren't left in patients without negligence, and the surgical team controlled them: res ipsa supports breach.
+- Limitations: the injury happened in March 2023, more than two years before suit. Under the discovery rule, the claim accrues when she knew or should have known of the injury and its cause.
+- Hospital's argument: persistent pain should have led her to investigate in 2023. Mia's response: she did, and her doctor told her it was normal healing, so she had no reason to suspect a sponge until September 2025. Suit in November 2025 is timely.
+# Who pays
+- The hospital is vicariously liable for its nurses (Cole, and the two in surgery).
+- Dr. Ash and Dr. Bell are independent physicians, so the hospital generally isn't vicariously liable for them; they're personally liable for their own negligence.
+! The release is void as against the public interest. Res ipsa lets a jury infer negligence for the hand injury and the sponge, the overdose supports an inference that it caused the kidney damage, and the sponge claim is timely under the discovery rule. The hospital answers for its nurses; the doctors answer for themselves.
+===
+name: The Merged Fires
+time: 30 minutes
+areas: Sufficient causes; Proximate cause; Eggshell plaintiff; Scope of the risk; Discretionary function
+A welding crew from Spark Co. negligently started a grass fire near the edge of town. At the same time, careless campers who were never identified started a second fire in a national forest nearby. The two fires merged and destroyed Glen's warehouse. Either fire alone would have destroyed it.
+
+Years earlier, the U.S. Forest Service had decided, after weighing its budget and environmental priorities, not to cut a firebreak along the forest's edge.
+
+Smoke from the fire drifted over town. Hope, who has severe asthma, suffered a respiratory collapse; for most people the smoke would have caused only mild irritation. A mile away, sirens and smoke spooked a herd of cattle, which broke through a fence and trampled Ivan's parked car.
+? Discuss the claims of Glen, Hope and Ivan against Spark Co., and Glen's claim against the United States.
+---
+# Glen v. Spark Co.: factual cause
+- But-for fails on its own: Spark will say the campers' fire would have destroyed the warehouse anyway.
+- When two sufficient causes combine, each is a factual cause. Otherwise both wrongdoers could escape by pointing at the other.
+- To escape, Spark would have to show the other fire had a natural origin, such as lightning, rather than a responsible person. The campers' fire was set by people, so Spark remains liable.
+# Hope v. Spark Co.: the eggshell plaintiff
+- Proximate cause: respiratory harm from smoke is a foreseeable type of harm from a negligently started fire.
+- Eggshell plaintiff: Spark takes Hope as it finds her and pays the full extent of her injury, though most people would have suffered only irritation.
+# Ivan v. Spark Co.: scope of the risk
+- Spark's argument: the risk that made careless welding negligent was fire and smoke damage, not livestock stampeding a mile away from sirens. The harm is outside the scope of the risk.
+- Ivan's argument: a large fire foreseeably causes panic, sirens and fleeing animals, so the type of harm is within the risk at a sensible level of generality.
+- Close; it's ordinarily a jury question unless reasonable minds couldn't differ. Pick a side and explain.
+# Glen v. the United States: discretionary function
+- The FTCA waives sovereign immunity for many torts, but not for decisions grounded in policy judgment.
+- Deciding not to cut a firebreak after weighing budget and environmental priorities is a classic discretionary function, so the claim is barred.
+- If a mandatory regulation had required the firebreak, there would be no discretion to protect, and the exception wouldn't apply.
+! Spark Co. is a factual cause of Glen's loss under the sufficient-causes rule and is liable for the full extent of Hope's injury. Ivan's claim turns on whether a stampede is within the scope of the fire risk. Glen's claim against the United States is barred by the discretionary-function exception.
+===
+name: The Ski Trip
+time: 45 minutes
+areas: Express releases; Gross negligence; Primary assumption of risk; Statutory assumption of risk; Releases and employees
+Every skier at Peak Resort signs a lift-ticket form:
+
+> I release Peak Resort, Inc. from all claims for injury arising from my use of the ski area, including claims caused by Peak Resort's own negligence.
+
+A state statute provides:
+
+> A skier assumes the inherent risks of skiing, including changing weather, variations in terrain, moguls, and collisions with other skiers. A ski area operator is not liable for an injury resulting from an inherent risk of skiing.
+
+Three skiers were hurt in one weekend:
+1. Jo lost control on a mogul on a groomed intermediate run and tore a knee ligament.
+2. Kai hit a metal snowmaking hydrant that was left uncovered and unmarked just below a ridge on a groomed run. A ski patroller had reported it the day before; no one acted.
+3. In a lesson, Lia's instructor, Max, a Peak Resort employee, led the class onto an expert trail closed for avalanche danger, ignoring two radio warnings. A slide knocked Lia into a tree.
+? Discuss the claims of Jo, Kai and Lia. Lia has sued Max personally.
+---
+# Jo
+- The statute lists moguls as an inherent risk, so Peak isn't liable.
+- Primary assumption of risk gives the same answer: moguls are an obvious, inherent part of skiing.
+- The release also bars an ordinary negligence claim. Jo has no claim.
+# Kai: the statute and primary assumption of risk
+- Peak will say an obstacle on the slope is a "variation in terrain."
+- Kai's response: a man-made hydrant is not terrain, and it's a removable hazard the operator could have covered or marked with reasonable care. Inherent risks don't include hazards the operator can eliminate.
+- The better reading is that the hydrant isn't an inherent risk.
+# Kai: the release
+- The language is clear, covering Peak's own negligence, and recreational skiing isn't an essential public service, so the release likely bars an ordinary negligence claim.
+- Gross negligence: releases don't reach it. Leaving a known, unmarked metal hydrant below a ridge for a day after a patroller reported it is strong evidence of gross negligence.
+- Jury question; if gross negligence is found, Kai recovers despite the release.
+# Lia v. Max
+- The release names only "Peak Resort, Inc." Releases are strictly construed, but a release of an employer generally covers the employee.
+- The release can't cover gross negligence. Leading a class onto a trail closed for avalanche danger, after two radio warnings, is likely gross negligence.
+- The statute lists changing weather, but an instructor's deliberate choice to take students onto a closed trail isn't an inherent risk of skiing.
+- Max is personally liable, and Peak is vicariously liable for its employee acting within the scope of his job.
+! Jo has no claim. Kai and Lia both have strong arguments that their injuries came from removable or deliberately created dangers, not inherent risks, and that the release can't reach gross negligence. Max is liable to Lia, and Peak is vicariously liable for him.
+===
+name: The Roadside Animal Park
+time: 45 minutes
+areas: Wild animals; Domestic animals; Knowing and unreasonable exposure; Children; Punitive damages (Indiana cap)
+In Indiana, Rex runs a roadside animal park with a tiger and a guard dog named Duke.
+
+1. Uma, a visitor, ignored "Do Not Touch" signs, climbed over a waist-high rail, and reached through the tiger's fence to pet it. She was mauled.
+2. After closing, Vera, one of Rex's volunteers, brought her friend Will behind the fence to meet the tiger, telling him it was "a big kitten." Rex had told volunteers never to bring guests inside the enclosure. The tiger swiped Will across the chest.
+3. Duke had bitten a delivery driver the year before, which Rex knew. Xena, 6, reached over the gate of Duke's pen to pet him and was bitten.
+
+The jury awards Will $60,000 in compensatory damages and $400,000 in punitive damages against Rex, finding he had long known volunteers brought friends inside and did nothing.
+? Discuss Rex's liability to Uma, Will and Xena, and the punitive award.
+---
+# The tiger: strict liability
+- The keeper of a wild animal is strictly liable for harm from its dangerous propensities, however careful he is. A tiger's mauling is exactly such harm.
+# Uma: knowing and unreasonable exposure
+- A plaintiff who knowingly and unreasonably exposes herself to a wild animal's danger can be barred even though the keeper's liability is strict.
+- Rex's facts: the signs, the rail she climbed, and reaching into a tiger's fence. Uma's possible facts: whether visitors commonly petted the tiger, or staff allowed it.
+- On these facts the defense looks strong, but it's a jury question.
+# Will
+- Rex is strictly liable as the tiger's keeper.
+- Knowing and unreasonable exposure: Will was told the tiger was "a big kitten" by someone who worked there, so he arguably didn't knowingly accept the danger. Rex will say any adult knows tigers are dangerous.
+- Rex's other argument: Vera acted against instructions, so Will was in the enclosure without Rex's permission. Will's response: Rex's strict liability as keeper doesn't depend on Vera's authority, and Rex knew volunteers brought friends in.
+# Xena: Duke
+- Domestic animals bring strict liability only for known vicious propensities. Duke had bitten before, and Rex knew it, so Rex is strictly liable.
+- Xena's own conduct is judged by the standard of a reasonable 6-year-old, and a young child reaching to pet a dog is unlikely to be knowing and unreasonable exposure.
+- Negligence is an alternative: keeping a known biter in a pen a child could reach over.
+# Punitive damages
+- Knowing for years that volunteers brought guests near a tiger and doing nothing supports a finding of willful or wanton conduct.
+- (IN) Punitive damages are capped at the greater of three times compensatory damages or $50,000. Three times $60,000 is $180,000, so Will's punitive award is reduced from $400,000 to $180,000.
+! Rex is strictly liable for both tiger injuries and for Duke's bite. Uma's claim likely fails on knowing and unreasonable exposure; Will's and Xena's likely succeed. Will's punitive award is cut to $180,000 under Indiana's cap.
+===
+name: The Fireworks Show
+time: 30 minutes
+areas: Abnormally dangerous activities (§ 520); Res ipsa loquitur; Scope of strict liability; Pet-damages statute; Noneconomic damages cap
+The town of Lakeview hired BoomCo, a licensed pyrotechnics company, for its July 4 show over the lake. BoomCo had every permit and followed every safety rule. One shell misfired at low altitude and burst over the spectator area, 400 feet away, burning Yara. Debris landed on a farm across the road and killed Zed's dog. The noise also panicked Zed's horses, which ran through a fence; one broke a leg and had to be put down.
+
+A state statute provides:
+
+> Damages for the death of a pet caused by another's tortious act are limited to the pet's fair market value and reasonable veterinary expenses, not to exceed $10,000. No damages for emotional distress are recoverable.
+
+Another statute caps noneconomic damages in personal-injury cases at $350,000 per plaintiff. The jury awards Yara $90,000 for medical bills and $1 million for pain and suffering.
+? Discuss the claims of Yara and Zed against BoomCo.
+---
+# Strict liability: are fireworks abnormally dangerous?
+- Restatement (Second) § 520 weighs a high risk of harm, the likelihood the harm will be great, whether reasonable care can eliminate the risk, whether the activity is common, whether the place is appropriate, and whether its value outweighs its danger.
+- For strict liability: shells can misfire despite care, burns are serious, and the show was held near spectators and a farm.
+- Against: licensed operators following safety rules can control most of the risk, July 4 shows are common, and communities value them. States split on fireworks, so argue both sides and decide.
+# Negligence as the alternative
+- Res ipsa loquitur: shells don't ordinarily burst over spectators without negligence, and BoomCo had exclusive control. A jury may infer negligence even though BoomCo followed the rules.
+- BoomCo will answer that a misfire can happen despite reasonable care.
+# Zed's horses: scope of strict liability
+- Strict liability covers harm from the risk that makes the activity abnormally dangerous: explosions and falling debris.
+- Horses panicking at noise is arguably outside that risk. Zed will say startled livestock is a foreseeable effect of loud explosions near a farm.
+# Zed's dog: the pet statute
+- If BoomCo is liable for the dog, the statute limits damages to market value and vet costs, up to $10,000, and bars emotional-distress damages.
+- Does the statute cover the horse? A farm horse may be livestock, not a "pet," so the statute may not limit that claim. Argue its words.
+# Yara's damages
+- Economic damages ($90,000) aren't affected by the noneconomic cap.
+- Pain and suffering is reduced from $1 million to $350,000, for a total of $440,000.
+! Yara recovers either in strict liability, if the court treats the show as abnormally dangerous, or in negligence through res ipsa; her award is $440,000 after the noneconomic cap. Zed's recovery for the dog is limited by the pet statute, and his claim for the horse depends on whether panic from noise is within the risk.
+===
+name: The Space Heater
+time: 45 minutes
+areas: Products liability; Manufacturing, design and warning defects; Retailers; Comparative fault; Statute of repose; Punitive damages
+Abe bought a WarmCo space heater at HomeMart in 2024. The label said, "Keep combustibles 3 feet away," and the box advertised an "Auto Safety Shut-Off." The heater had a tip-over switch but no sensor to shut it off if its grille overheated, a $4 part most competitors use.
+
+One night Abe's daughter Bea, 9, draped a wet towel over the heater to dry it. Abe was asleep. The towel caught fire, and both were burned. Investigators found the heater's thermostat had been wired backwards, unlike every other unit tested from the same batch. HomeMart neither made nor altered the heater. WarmCo had received thirty complaints that its "Auto Safety Shut-Off" claim led customers to leave heaters running overnight, but never changed the label.
+
+Abe's neighbor Cal was burned in 2025 by a WarmCo heater first sold in 2011. A state statute provides:
+
+> No product liability action may be brought more than ten years after the product is first delivered to its initial user.
+
+The state applies comparative fault to products cases.
+? Discuss the claims of Abe and Bea against WarmCo and HomeMart, and Cal's claim.
+---
+# The defendants
+- Strict products liability reaches commercial sellers in the chain of distribution. WarmCo made the heater; HomeMart sold it.
+- Both are liable for a defect that existed when the heater left their hands, whether or not HomeMart could have found it.
+# Manufacturing defect
+- The thermostat was wired backwards, unlike every other unit in the batch. The heater departed from its own design: a manufacturing defect.
+- Causation: WarmCo will argue the towel, not the thermostat, caused the fire. Abe will argue a correctly wired thermostat would have kept the heater from overheating the towel. Jury question.
+# Design defect
+- Risk-utility: a $4 overheat sensor that competitors use would have reduced the risk at trivial cost without making the heater less useful.
+- Consumer expectations: a buyer told the heater has an "Auto Safety Shut-Off" expects it to shut off when it overheats.
+# Warning defect
+- The label said nothing about using the heater while sleeping or covering it with fabric, both foreseeable uses.
+- The shut-off claim could mislead users into leaving it on overnight, and thirty complaints show WarmCo knew it did.
+# Comparative fault
+- Abe left the heater on while he slept, and Bea draped a towel over it. Both can be assigned fault: Bea judged as a reasonable 9-year-old, and Abe as a parent who left a heater running.
+- Comparative fault reduces their recovery but doesn't bar it, and draping clothes on a heater is the kind of foreseeable misuse the warning should have addressed.
+# Cal: the statute of repose
+- The heater was first delivered in 2011, so the ten-year period ran out in 2021, before Cal was hurt.
+- A statute of repose runs from a fixed event and can bar a claim before any injury occurs, so Cal's claim is barred however promptly he sued.
+# Punitive damages
+- Ignoring thirty complaints that the label misled users into overnight use supports a finding of willful and wanton conduct by WarmCo.
+- HomeMart had no such knowledge.
+! WarmCo and HomeMart are strictly liable to Abe and Bea on manufacturing, design and warning theories, with recovery reduced by each one's share of fault, and WarmCo faces punitive damages for ignoring the complaints. Cal's claim is barred by the statute of repose.

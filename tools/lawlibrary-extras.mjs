@@ -57,7 +57,7 @@ const SRC = path.join(HERE, 'lawlibrary-extras');
 const GROUP = 'Practice Exams';
 // Courses whose extras join an existing orbit ring instead of getting their own (key = the vault folder of that ring).
 // Contracts: the innermost, gold (citrine) ring, next to the study guides.
-const JOIN_RING = { contracts: 'Formal Notes/Study Guides', property: 'Formal Notes/Study Guides' };
+const JOIN_RING = { contracts: 'Formal Notes/Study Guides', property: 'Formal Notes/Study Guides', torts: 'Formal Notes/Study Guides' };
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
 const inline = (s) => esc(s).replace(/\*([^*\n]+)\*/g, '<em>$1</em>');
@@ -382,6 +382,7 @@ const KINDS = [
   { ext: '.txt', parse: parseExam, render: renderExam, tag: 'practice-exam',
     meta: (e) => ({ type: 'practice exam', coverage: `${e.questions.length} multiple-choice questions` }),
     desc: (e, course) => {
+      if (e.description) return e.description;
       const topics = new Set(e.questions.map((q) => q.topic).filter(Boolean)).size;
       return `${course.name} practice exam: ${e.questions.length} multiple-choice questions ${topics ? `on ${topics} topics` : 'across the whole course'}.`;
     },

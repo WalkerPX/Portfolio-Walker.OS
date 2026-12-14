@@ -1,0 +1,430 @@
+{
+  "title": "Essay Flowchart",
+  "intro": "One path through any Torts fact pattern. It starts with the call of the question, then asks one question per part of the course in syllabus order (intentional torts, property torts and privileges, negligence duty and breach, causation, defenses and limits, strict liability and who pays) and sends you to the checklist for each part the facts raise. The last steps show how to write each issue and how to run the same path on a long multiple-choice stem.",
+  "description": "Torts essay flowchart: a step-by-step path through any Torts fact pattern, from the call of the question through each unit's checklist to the final check, with Indiana rules flagged.",
+  "start": "call",
+  "phases": [
+    {"id": "read", "name": "1 · Read and plan"},
+    {"id": "int", "name": "2 · Intentional torts to the person"},
+    {"id": "prop", "name": "3 · Property torts and privileges"},
+    {"id": "duty", "name": "4 · Negligence: duty and breach"},
+    {"id": "cause", "name": "5 · Negligence: causation"},
+    {"id": "def", "name": "6 · Defenses and limits"},
+    {"id": "strict", "name": "7 · Strict liability and who pays"},
+    {"id": "write", "name": "8 · Write and check"}
+  ],
+  "nodes": [
+    {
+      "id": "call", "phase": "read", "type": "start",
+      "title": "Start: read the call of the question first",
+      "body": [
+        "Before the facts, read the last sentence. It tells you what kind of answer you owe.",
+        "- Who can recover from whom? Then you need every plaintiff against every defendant, each claim, and each defense.",
+        "- What claims does she have? Then list every tort the facts support, even the weak ones, and say which is strongest.",
+        "- What is the defendant's best argument? Then argue one side, but still say why it should win.",
+        "- Advise someone? Then end with a recommendation."
+      ],
+      "write": "Nothing yet. Underline the verbs and the parties in the call (who may recover, against whom, advise) so your answer does what they ask.",
+      "next": "facts"
+    },
+    {
+      "id": "facts", "phase": "read", "type": "step",
+      "title": "Read the facts twice and mark them up",
+      "body": [
+        "Torts questions turn on who did what, knowing what. On the second read, mark:",
+        "- Every act and who did it, in time order",
+        "- What each actor knew, wanted or expected (purpose, knowledge, recklessness, carelessness)",
+        "- Every touch, threat, locked door, and entry onto land",
+        "- Every injury, and every event between the act and the injury",
+        "- Relationships: employer and employee, carrier and passenger, therapist and patient, host and guest, parent and child",
+        "- Statutes, signs, warnings and releases, word for word",
+        "- Ages, jobs and skills (children, professionals), and anything the plaintiff did wrong",
+        "Facts that seem oddly specific are usually there for a reason."
+      ],
+      "write": "Nothing yet. A quick time line in the margin keeps the parties and events straight.",
+      "next": "juris"
+    },
+    {
+      "id": "juris", "phase": "read", "type": "decision",
+      "title": "Does the question say which state's law applies?",
+      "ask": "Does the question name Indiana, or give you a statute or a rule to apply?",
+      "body": [
+        "Fault rules, immunities and damages caps vary by state. When the question names a state or hands you a statute, that rule controls over the general rule."
+      ],
+      "branches": [{"label": "Yes", "to": "juris-yes"}, {"label": "No", "to": "issues"}]
+    },
+    {
+      "id": "juris-yes", "phase": "read", "type": "step", "side": true,
+      "title": "Use that rule, and say you're using it",
+      "body": [
+        "The Indiana rules this course flagged:",
+        "- Battery: a knowing or intentional touching in a rude, insolent or angry manner",
+        "- IIED: the requirements are rigorous",
+        "- Land entrants: the invitee, licensee and trespasser categories still control",
+        "- Sudden emergency: not available to an actor whose own negligence created the emergency",
+        "- Proximate cause: a natural and probable consequence that should have been foreseen",
+        "- Comparative fault: damages reduced by the plaintiff's share; barred if her fault is greater than everyone else's combined; nonparties can be assigned fault; the Act doesn't apply to governmental defendants",
+        "- Two-year limitations period for personal injury, with the discovery rule",
+        "- Parental immunity for negligence, with an exception for felonious conduct",
+        "- Punitive damages capped at the greater of three times compensatory damages or $50,000",
+        "If the question gives you a statute, quote its key words and apply them element by element."
+      ],
+      "next": "issues"
+    },
+    {
+      "id": "issues", "phase": "read", "type": "step",
+      "title": "Build an issue list: run the whole course",
+      "body": [
+        "Go down the units in order and jot every issue a fact triggers. One or two words each.",
+        "- Intentional torts: battery, assault, false imprisonment, IIED",
+        "- Property torts: trespass to land, trespass to chattels, conversion",
+        "- Privileges: consent, self-defense, defense of others, defense of property, necessity",
+        "- Negligence: duty, breach (including negligence per se and res ipsa), factual cause, proximate cause, harm",
+        "- Defenses and limits: the plaintiff's fault, assumption of risk, limitations, immunities",
+        "- Strict liability: animals, abnormally dangerous activities, products",
+        "- Who pays: vicarious liability, damages, caps and punitive damages",
+        "The same act can support several torts against several defendants. List each pairing."
+      ],
+      "write": "Pat v. Dan: battery, assault, IIED. Pat v. Store: respondeat superior; premises negligence. Dan's defenses: consent, self-defense.",
+      "next": "prioritize"
+    },
+    {
+      "id": "prioritize", "phase": "read", "type": "step",
+      "title": "Rank the issues and set the order",
+      "body": [
+        "Organize by plaintiff against defendant, then claim by claim, with each defense right after the claim it answers.",
+        "- Major issues are the elements really in dispute. They get full analysis with both sides.",
+        "- Minor issues get a rule, the key fact and a conclusion.",
+        "- Non-issues get skipped, or one line if the facts plainly invite them.",
+        "Spend about a fifth of your time reading and outlining. Leave a few minutes to check."
+      ],
+      "next": "int-q"
+    },
+    {
+      "id": "int-q", "phase": "int", "type": "decision",
+      "title": "Did someone intentionally touch, threaten, confine or torment another?",
+      "ask": "Is there a deliberate act aimed at a person: a contact, a threat, a confinement, or conduct meant (or certain) to upset someone?",
+      "body": [
+        "Intent means purpose, or knowledge that the result is substantially certain. Intent to harm isn't required, and motive and age don't excuse it."
+      ],
+      "branches": [{"label": "Yes", "to": "person"}, {"label": "No", "to": "prop-q"}]
+    },
+    {
+      "id": "person", "phase": "int", "type": "step",
+      "title": "Battery, assault and transferred intent",
+      "body": [
+        "- Battery: an act, intent to cause a harmful or offensive contact, and that contact. Intent to contact is enough; no intent to harm. Offensive means it offends a reasonable sense of dignity, and the ordinary contacts of daily life are impliedly accepted. Contact with things held or attached counts. Children are liable if they had the intent. (IN) A touching in a rude, insolent or angry manner.",
+        "- Assault: an act, intent, and reasonable apprehension of an imminent harmful or offensive contact. The plaintiff must be aware at the time; apprehension isn't fear. No contact is needed. Threats of future harm, or from far away, aren't imminent.",
+        "- Transferred intent: works across victims and across the five trespass torts (battery, assault, false imprisonment, trespass to land, trespass to chattels), but not into IIED.",
+        "- Damages: the eggshell plaintiff rule applies; nominal and punitive damages are available."
+      ],
+      "write": "Dan intended to grab Pat's arm, and a grab by a stranger offends a reasonable sense of dignity, so the battery is complete even though Dan meant no harm. Pat never saw Dan coming, so there's no assault: she had no apprehension before the contact.",
+      "next": "confine"
+    },
+    {
+      "id": "confine", "phase": "int", "type": "step",
+      "title": "False imprisonment",
+      "body": [
+        "- Intent to confine, an actual confinement within boundaries the defendant fixed, and a plaintiff who was aware of it or harmed by it.",
+        "- Confinement can be by walls, a moving car, physical force, threats, or a claim of authority.",
+        "- A known, reasonable, safe exit defeats confinement; a dangerous or unknown one doesn't.",
+        "- Consent limits the claim: a passenger who boards consents to the trip's ordinary limits.",
+        "- Ask who did the confining. The employee and the employer can both be liable."
+      ],
+      "write": "Pat was confined: the office door was locked, and the only other way out was a second-story window, which isn't a reasonable exit. She knew she was locked in, so the awareness element is met even though she wasn't physically hurt.",
+      "next": "iied"
+    },
+    {
+      "id": "iied", "phase": "int", "type": "step",
+      "title": "Intentional infliction of emotional distress",
+      "body": [
+        "- Extreme and outrageous conduct, intent or recklessness, causation, and severe emotional distress.",
+        "- Outrage factors: abuse of power or position, a pattern over time, threats of violence, and a vulnerability the defendant knew about. Ordinary insults, ordinary employment decisions and lawful acts done curtly don't qualify.",
+        "- Severity: distress no reasonable person should have to endure; medical treatment and diagnoses help. (IN) The requirements are rigorous.",
+        "- No physical injury is needed, and transferred intent doesn't apply: each plaintiff needs her own showing."
+      ],
+      "write": "Two years of threats, ending with mock graves on the property line, go beyond insults into a campaign of intimidation. With Pat's diagnosed anxiety and months of treatment, a jury could find every element.",
+      "next": "prop-q"
+    },
+    {
+      "id": "prop-q", "phase": "prop", "type": "decision",
+      "title": "Did someone enter land or interfere with another's things?",
+      "ask": "Did anyone go onto land, or take, use, damage or keep someone else's property?",
+      "body": [
+        "These torts protect possession, not just ownership, so check who was in possession."
+      ],
+      "branches": [{"label": "Yes", "to": "land"}, {"label": "No", "to": "def-q"}]
+    },
+    {
+      "id": "land", "phase": "prop", "type": "step",
+      "title": "Trespass to land, trespass to chattels and conversion",
+      "body": [
+        "- Trespass to land: an intentional entry onto land in another's possession, causing a thing or person to enter, or staying after permission ends. No harm is needed, a mistake about the boundary is no defense, and nominal damages vindicate the right.",
+        "- Trespass to chattels: a dispossession, or an intermeddling that causes actual harm (damage, impairment, or loss of use for a substantial time). A harmless touch isn't enough.",
+        "- Conversion: an interference so serious the defendant should pay full value, a forced sale. It's a matter of degree: weigh how long, how much harm, good or bad faith, and inconvenience. Selling, destroying, or keeping it over demands points to conversion.",
+        "- Punitive damages are available for malice, and an owner can be vicariously liable for an agent's conduct."
+      ],
+      "write": "Keeping the trailer for eight months, over repeated demands, and refusing to return it without a fee he had no right to charge is serious dominion. This is conversion, so Dan owes the trailer's full value, not just the cost of its use.",
+      "next": "def-q"
+    },
+    {
+      "id": "def-q", "phase": "prop", "type": "decision",
+      "title": "Does the defendant have a justification for an intentional tort?",
+      "ask": "Did the plaintiff agree, or was the defendant protecting himself, someone else, property, or the public?",
+      "body": [
+        "Privileges are complete defenses to intentional torts, except private necessity, which still requires paying for damage."
+      ],
+      "branches": [{"label": "Yes", "to": "privileges"}, {"label": "No", "to": "neg-q"}]
+    },
+    {
+      "id": "privileges", "phase": "prop", "type": "step",
+      "title": "Consent, defense of self, others and property, and necessity",
+      "body": [
+        "- Consent: express, or implied by conduct or custom. It covers only conduct within its scope; in sports, contacts within the rules and usages of the game.",
+        "- Self-defense and defense of others: reasonable force against what reasonably appears to be an imminent threat. Proportion matters: deadly force only against a threat of death or serious harm. Once the threat ends, more force is retaliation.",
+        "- Defense of property: reasonable, non-deadly force, usually after a request to leave. No traps or devices that cause serious harm.",
+        "- Private necessity: the actor may use another's property to avoid serious harm, the owner can't resist, and the actor pays for actual damage.",
+        "- Public necessity: destroying property to avert a public disaster is a complete privilege."
+      ],
+      "write": "Even if the shed was worth protecting, a spring gun is deadly force, and deadly force can't be used to protect property alone, in person or by a device. Owen's privilege fails, and his willful conduct supports punitive damages.",
+      "next": "neg-q"
+    },
+    {
+      "id": "neg-q", "phase": "duty", "type": "decision",
+      "title": "Did someone carelessly cause physical harm?",
+      "ask": "Was anyone hurt, or was property damaged, by conduct that wasn't meant to cause it?",
+      "body": [
+        "Run the five elements in order: duty, breach, factual cause, proximate cause, harm. Don't skip an element because it seems obvious; say in a sentence that it's met."
+      ],
+      "branches": [{"label": "Yes", "to": "duty"}, {"label": "No", "to": "strict-q"}]
+    },
+    {
+      "id": "duty", "phase": "duty", "type": "step",
+      "title": "Duty: risk creation, rescue and special relationships",
+      "body": [
+        "- General rule: reasonable care when your own conduct creates a risk of physical harm. Courts may find no duty in a category of cases only for stated policy reasons.",
+        "- Misfeasance vs. nonfeasance: there's no general duty to rescue or protect a stranger.",
+        "- Exceptions: a special relationship (carrier and passenger, business and customer, employer and employee, school and student, therapist and patient), a voluntary undertaking (don't leave the person worse off), or a peril the defendant created, even innocently.",
+        "- Common carriers owe passengers a heightened duty, including protection against foreseeable harm from others aboard.",
+        "- A therapist must use reasonable care to protect an identifiable victim of a patient's serious threat."
+      ],
+      "write": "Mo had no general duty to help a stranger, but once he moved Pat into his car and drove off, he undertook to help her. Leaving her unconscious where no one could see her left her worse off than before, which breaches the duty his undertaking created.",
+      "next": "premises"
+    },
+    {
+      "id": "premises", "phase": "duty", "type": "step",
+      "title": "Duty: land entrants",
+      "body": [
+        "- (IN) The traditional categories control. Invitees (customers, public invitees) are owed reasonable care, including reasonable inspection. Licensees (social guests) are owed a warning of hidden dangers the owner knows about. Trespassers are owed only freedom from willful or wanton injury.",
+        "- Status turns on the purpose of the visit, not on whether the person buys anything.",
+        "- Some states have abolished the categories and apply reasonable care under all the circumstances, with status as one factor.",
+        "- Traps and devices meant to cause serious harm are willful, even against trespassers."
+      ],
+      "write": "Pat came to the party as a social guest, so under Indiana's categories she was a licensee. The host knew the deck board was rotten and didn't warn her, which breaches the duty owed to licensees.",
+      "next": "breach"
+    },
+    {
+      "id": "breach", "phase": "duty", "type": "step",
+      "title": "Breach: the standard of care",
+      "body": [
+        "- The reasonable person under the circumstances, an objective standard. Doing your honest best isn't enough. Precautions need not guard against extraordinary events.",
+        "- Children: a reasonable child of like age, intelligence and experience, but adult activities (driving, boating, snowmobiling) get the adult standard.",
+        "- Professionals: the skill and knowledge of a reasonable member of the profession.",
+        "- Sudden emergency: judged as a reasonable person in that emergency, but not if the actor's own negligence created it.",
+        "- Argue breach with specific facts: what precaution was missing, how cheap or easy it was, and how likely and serious the harm was."
+      ],
+      "write": "Kip was fourteen, but driving a jet ski in a swimming area is an adult activity, so he's held to the adult standard. A reasonable adult wouldn't run a jet ski at speed through swimmers, so he breached.",
+      "next": "nps"
+    },
+    {
+      "id": "nps", "phase": "duty", "type": "step",
+      "title": "Breach: negligence per se and res ipsa loquitur",
+      "body": [
+        "- Negligence per se: the statute or regulation must require the conduct, protect the class the plaintiff belongs to, and target the kind of harm and the hazard that occurred. Check each requirement separately. Its effect varies (conclusive, a presumption, or evidence), and a minor's violation is often only evidence. A rule that doesn't require the conduct sets no standard.",
+        "- Res ipsa loquitur: the event ordinarily doesn't happen without negligence, the instrumentality was in the defendant's control (several defendants can share control, as with an unconscious patient), and the plaintiff didn't contribute. In most courts it's an inference the jury may draw, enough to get to a jury."
+      ],
+      "write": "The ordinance requires bicycle lights to prevent nighttime collisions, and Kit was hit at night, so the class, kind of harm and hazard all fit. But Kit is twelve, so in most courts the violation is only evidence of negligence, weighed under the child standard.",
+      "next": "butfor"
+    },
+    {
+      "id": "butfor", "phase": "cause", "type": "step",
+      "title": "Factual cause",
+      "body": [
+        "- But-for: more likely than not, the harm wouldn't have happened without the breach. Match the counterfactual to each specific breach.",
+        "- A missing warning isn't a cause if the plaintiff already knew the danger.",
+        "- Even a slight causal connection can be enough to reach a jury.",
+        "- Two sufficient causes: each is a factual cause.",
+        "- Increased risk: if the breach was negligent because it raised the risk of this harm, and the harm happened, the factfinder may infer causation.",
+        "- Alternative liability: when all the possible negligent actors are defendants, each must prove he didn't cause the harm.",
+        "- Market share: a fungible product whose maker can't be identified, where the state has adopted it; liability follows share of the market."
+      ],
+      "write": "A warning sign wouldn't have changed anything: Pat had swum in that quarry for years and knew where the ledge was. So the failure to warn isn't a but-for cause. The missing fence is different: a fence would have kept her off the ledge.",
+      "next": "prox"
+    },
+    {
+      "id": "prox", "phase": "cause", "type": "step",
+      "title": "Proximate cause",
+      "body": [
+        "- The harm must be within the scope of the risk that made the conduct negligent: the right type of harm, to a foreseeable plaintiff. Describe the risk at a sensible level of generality.",
+        "- The defendant's negligence need only be a proximate cause, not the only one.",
+        "- Intervening acts: foreseeable ones (ordinary negligence, medical malpractice, the very crime a precaution was meant to stop) don't break the chain. Extraordinary acts operating independently of the risk the defendant created are superseding.",
+        "- Eggshell plaintiff: if the type of harm was foreseeable, the defendant pays for its full extent.",
+        "- (IN) A natural and probable consequence that, in light of the circumstances, should have been foreseen.",
+        "- Usually a jury question unless reasonable minds couldn't differ."
+      ],
+      "write": "The landlord's failure to fix the lock was negligent precisely because intruders could get in. The assault is the very risk that made the conduct negligent, so the intruder's crime isn't a superseding cause.",
+      "next": "fault"
+    },
+    {
+      "id": "fault", "phase": "def", "type": "step",
+      "title": "The plaintiff's fault",
+      "body": [
+        "- Contributory negligence (a few states): any fault bars recovery. Last clear chance lets a negligent plaintiff recover if the defendant could still have avoided the harm with ordinary care.",
+        "- Comparative fault (most states): damages are reduced by the plaintiff's share.",
+        "- (IN) Modified comparative fault: barred only if the plaintiff's fault is greater than the fault of all others combined. Nonparties can be assigned fault, and each defendant pays its own share. The Act doesn't apply to governmental defendants, where contributory negligence can still bar recovery.",
+        "- Do the math: state each percentage, check the bar, then reduce."
+      ],
+      "write": "Under Indiana's Act the jury can assign fault to the driver who fled. Pat's 30% isn't greater than the others' combined 70%, so she isn't barred, but the bus company pays only its own 40% share.",
+      "next": "aor"
+    },
+    {
+      "id": "aor", "phase": "def", "type": "step",
+      "title": "Assumption of risk",
+      "body": [
+        "- Express: a release is enforced if its language clearly covers the defendant's negligence, it doesn't affect the public interest (an essential, regulated service open to all, superior bargaining power, an adhesion contract, a plaintiff under the defendant's control), and the conduct wasn't grossly negligent. Releases are strictly construed, though a release of an employer usually covers its employees.",
+        "- Primary: participants accept the inherent, obvious risks of an activity, not hidden or removable hazards.",
+        "- Statutory: ski, equine, rafting and similar statutes bar claims for an activity's inherent risks. Read the statute's words and exceptions."
+      ],
+      "write": "The release clearly covers the company's negligence, and recreational skydiving isn't an essential public service, so it bars Pat's ordinary negligence claim. But packing the chute after being told the canopy was torn is gross negligence, which the release can't reach.",
+      "next": "lim-q"
+    },
+    {
+      "id": "lim-q", "phase": "def", "type": "decision",
+      "title": "Is there a time bar or an immunity?",
+      "ask": "Was suit filed long after the injury, or is the defendant a government, a judge or a parent?",
+      "body": [
+        "These defenses can end a claim however strong the merits are, so check them before you finish."
+      ],
+      "branches": [{"label": "Yes", "to": "limits"}, {"label": "No", "to": "strict-q"}]
+    },
+    {
+      "id": "limits", "phase": "def", "type": "step",
+      "title": "Limitations and immunities",
+      "body": [
+        "- (IN) Two years for personal injury. Under the discovery rule, the claim accrues when the plaintiff knew or should have known of the injury and that someone else caused it. A statute of repose runs from a fixed event and can bar a claim before any injury.",
+        "- Sovereign immunity: the FTCA and state tort claims acts waive it, but not for discretionary functions grounded in policy. A mandatory rule leaves no discretion.",
+        "- Judicial immunity: absolute for judicial acts, even malicious or mistaken ones, but not for administrative acts like firing staff.",
+        "- (IN) Parental immunity bars an unemancipated child's negligence claims against a parent, with an exception for felonious conduct."
+      ],
+      "write": "Pat's surgery was in 2023, but she had no reason to suspect a retained sponge until the X-ray in March 2026. Under the discovery rule the two-year period started then, so her suit filed that summer is timely.",
+      "next": "strict-q"
+    },
+    {
+      "id": "strict-q", "phase": "strict", "type": "decision",
+      "title": "Did the harm come from an animal, a dangerous activity, or a product?",
+      "ask": "Was anyone hurt by a wild or domestic animal, an activity like blasting or fireworks, or a defective product?",
+      "body": [
+        "Strict liability doesn't require fault, so even a careful defendant can be liable. Still check the defenses."
+      ],
+      "branches": [{"label": "Yes", "to": "strict"}, {"label": "No", "to": "emp-q"}]
+    },
+    {
+      "id": "strict", "phase": "strict", "type": "step",
+      "title": "Animals and abnormally dangerous activities",
+      "body": [
+        "- Wild animals: strict liability for harm from the animal's dangerous propensities, however careful the keeper. A plaintiff who knowingly and unreasonably exposes himself to the danger can be barred.",
+        "- Domestic animals: strict liability only for known vicious propensities; otherwise, negligence. New York changed course in 2025 to allow negligence claims for domestic animals.",
+        "- Abnormally dangerous activities (Restatement (Second) § 520): a high risk of great harm that reasonable care can't eliminate, not a common activity, an inappropriate location, and danger that outweighs value. Blasting and storing explosives in crowded areas are classic examples; states split on fireworks."
+      ],
+      "write": "A tiger is a wild animal, so Rex is strictly liable for the mauling however strong his fence was. His best defense is that Pat knowingly and unreasonably reached through the fence after being warned, which a jury could find.",
+      "next": "products"
+    },
+    {
+      "id": "products", "phase": "strict", "type": "step",
+      "title": "Products liability",
+      "body": [
+        "- Elements: a commercial seller (maker, distributor or retailer, and businesses that supply products for public use), a defect when the product left the defendant's hands, no substantial change, actual and proximate cause, and injury.",
+        "- Manufacturing defect: the product departs from its own design. Circumstantial proof works: failure in normal use with other causes ruled out.",
+        "- Design defect: risk-utility (a reasonable alternative design would have reduced the risk at acceptable cost) or consumer expectations.",
+        "- Warning defect: inadequate warnings or instructions about foreseeable risks of use, including foreseeable misuse.",
+        "- Always discuss comparative fault: the plaintiff's own misuse or carelessness can reduce recovery."
+      ],
+      "write": "A $50 sensor that stops the blade on contact would have prevented the injury without making the saw less useful, so under risk-utility the design is defective. Pat removed the guard, so comparative fault reduces her recovery but doesn't bar it.",
+      "next": "emp-q"
+    },
+    {
+      "id": "emp-q", "phase": "strict", "type": "decision",
+      "title": "Is someone being sued for another person's tort?",
+      "ask": "Is the plaintiff suing an employer, a business or an owner for what its worker or agent did?",
+      "body": [
+        "Vicarious liability is in addition to the actor's own liability: the employee is still liable too."
+      ],
+      "branches": [{"label": "Yes", "to": "vicarious"}, {"label": "No", "to": "damages"}]
+    },
+    {
+      "id": "vicarious", "phase": "strict", "type": "step",
+      "title": "Vicarious liability",
+      "body": [
+        "- Respondeat superior: an employer is liable for an employee's torts within the scope of employment, including intentional torts the job makes likely (a bouncer's force).",
+        "- There must be an underlying tort. If the employee isn't liable, neither is the employer.",
+        "- Independent contractors: the hirer generally isn't vicariously liable. The key is the right to control how the work is done.",
+        "- Principals can be liable for agents acting on their behalf, and a corporation can owe punitive damages for a manager's malicious act."
+      ],
+      "write": "Removing rowdy patrons was Bo's job, so the force he used doing it was within the scope of his employment, and the bar is vicariously liable. Bo remains personally liable too.",
+      "next": "damages"
+    },
+    {
+      "id": "damages", "phase": "strict", "type": "step",
+      "title": "Damages",
+      "body": [
+        "- Compensatory: economic (medical bills, lost wages) and noneconomic (pain and suffering), assessed for each plaintiff on that plaintiff's own proof.",
+        "- Nominal damages for intentional torts like trespass to land.",
+        "- Punitive damages for willful, wanton or malicious conduct. (IN) Capped at the greater of three times compensatory damages or $50,000.",
+        "- Caps on noneconomic damages and pet-damages statutes can limit recovery. Read what the cap covers and how it applies (per plaintiff, per death or per case).",
+        "- Eggshell plaintiff: the full extent of a foreseeable type of harm."
+      ],
+      "write": "The jury awarded $40,000 in compensatory damages and $500,000 in punitive damages. Indiana's cap is the greater of $120,000 (three times $40,000) or $50,000, so Pat keeps $120,000 in punitive damages.",
+      "next": "bottom"
+    },
+    {
+      "id": "bottom", "phase": "write", "type": "step",
+      "title": "Write each issue: rule, facts, both sides, conclusion",
+      "body": [
+        "- Lead with a one-line answer to the call, then take each plaintiff against each defendant.",
+        "- State the rule precisely, element by element, and say when you're using Indiana's.",
+        "- Apply each element to specific facts: who knew what, what was said, ages, percentages, dollars.",
+        "- On close elements, give the best argument on each side, then pick one and say why.",
+        "- Put each defense right after the claim it answers, and end with what the plaintiff recovers and from whom."
+      ],
+      "write": "Pat can recover from Dan for battery and from the store under respondeat superior. Dan's consent defense fails because a tackle was outside anything Pat agreed to, and the store is liable because removing customers was part of Dan's job.",
+      "next": "mcq"
+    },
+    {
+      "id": "mcq", "phase": "write", "type": "step",
+      "title": "On multiple-choice questions: same path, faster",
+      "body": [
+        "Use the chart as a sorting step for long stems.",
+        "- Read the call first and name its type: who wins, which tort, best argument, which fact matters most, which element is missing, or what changes the result.",
+        "- Find the unit and the one element in doubt. For \"which fact\" questions, that element is what the right answer proves or disproves.",
+        "- Predict the answer before reading the choices.",
+        "- Cross off choices that state a wrong rule, state the right rule for the wrong facts, overstate (\"always,\" \"never\"), or answer a different element.",
+        "- Between two plausible choices, prefer the one whose reason matches the rule's own test."
+      ],
+      "next": "final"
+    },
+    {
+      "id": "final", "phase": "write", "type": "end",
+      "title": "Final check, then stop",
+      "body": [
+        "Before you hand it in:",
+        "- Did I answer the question asked, for every plaintiff and every defendant it names?",
+        "- Did I run every element of every tort, not just the interesting ones?",
+        "- Did I put each defense right after the claim it answers?",
+        "- Did I check vicarious liability for every employer or principal?",
+        "- Did I discuss comparative fault in every negligence and products claim?",
+        "- Did I state Indiana's rule wherever the question names Indiana?",
+        "- Did I end with who recovers what, from whom?"
+      ]
+    }
+  ]
+}
