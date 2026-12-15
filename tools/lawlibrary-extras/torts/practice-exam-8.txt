@@ -1,0 +1,523 @@
+title: Practice Exam 8: Peter Pan
+intro: Built in the style of Prof. Bishop's final exams. Each question opens with a scene from J. M. Barrie's *Peter Pan*, retold with creative liberties: accept every fact as true, and use only the facts given. Treat Peter, Wendy, the Lost Boys, the pirates, Tinker Bell and the mermaids as people. Nana is an ordinary dog, and the crocodile is a wild animal. Neverland follows American common law and the majority approach unless a question names a state. Four parts, like the real exam: intentional torts (16), negligence (12), strict liability, products and assumption of risk (6), and procedure (6). Pick the best answer by elimination; most take 1 to 3 minutes.
+description: Practice Exam 8 for Torts: 40 multiple-choice questions set in Neverland, in the four-part style of Prof. Bishop's final exams, with an explanation for every choice.
+===
+topic: Part I · The Flying Dagger: transferred intent
+THE FLYING DAGGER. On the deck of the Jolly Roger, Captain Hook hurls a dagger at Peter Pan. Peter ducks, and the dagger's handle strikes Smee, who was standing behind Peter, bruising his shoulder.
+
+Is Hook liable to Smee for BATTERY?
+A) No, because Hook never meant to hit Smee.
+= Incorrect. Under transferred intent, intent aimed at one person carries over when the act strikes another.
+B) No, because Smee is Hook's loyal crew member and impliedly consented.
+= Incorrect. Serving on Hook's crew is not consent to having daggers thrown near you.
+C*) Yes, because Hook's intent toward Peter transfers to Smee.
+= Correct. Hook intended a harmful contact with Peter. Transferred intent applies when the act hits an unintended victim, so Hook is liable to Smee.
+D) Yes, but only if Smee's bruise required medical treatment.
+= Incorrect. A harmful or offensive contact is enough. Battery doesn't require an injury serious enough to need treatment.
+===
+topic: Part I · The Pirate's Swipe: offensive contact
+THE PIRATE'S SWIPE. As Wendy is marched aboard, a pirate swats her bonnet off her head and laughs. The pirate never touches her hair or skin, and Wendy is unhurt but humiliated.
+
+Is the pirate liable to Wendy for BATTERY?
+A*) Yes, because swatting off her bonnet is an offensive contact.
+= Correct. Contact with something closely attached to the body, like a hat or a plate in hand, counts as contact with the person (*Fisher v. Carrousel Motor Hotel*). Offensive contact needs no injury.
+B) No, because the pirate never touched Wendy's body or hair.
+= Incorrect. Battery protects the "extended personality." Things held or worn count.
+C) No, because Wendy suffered no physical injury from the swipe.
+= Incorrect. Battery covers offensive as well as harmful contacts. Humiliation is compensable.
+D) Yes, but only if the bonnet was damaged when it hit the deck.
+= Incorrect. Damage to the bonnet would matter for a property claim. The battery is the offensive contact itself.
+===
+topic: Part I · Parting Words: assault
+PARTING WORDS. As his ship sails away from the Lost Boys' cove, Hook shakes his hook over the railing and bellows to Peter on the shore, "Next time we meet, I'll run you through!"
+
+Has Hook ASSAULTED Peter?
+A) Yes, because Hook intended to frighten Peter.
+= Incorrect. Intent to frighten isn't enough. The plaintiff must apprehend an imminent contact.
+B) Yes, because Hook is well known across Neverland to be violent.
+= Incorrect. A reputation for violence doesn't make a threat of future harm imminent.
+C) No, because Hook never touched Peter on the shore.
+= Incorrect. Assault never requires contact. The problem here is imminence.
+D*) No, because "next time we meet" isn't an imminent threat.
+= Correct. Assault requires apprehension of an imminent contact. A threat about some later meeting, made from a departing ship, isn't imminent.
+===
+topic: Part I · The Sleeping Boy: assault
+THE SLEEPING BOY. Hook creeps into the Lost Boys' underground home while Peter sleeps. He raises his hook over Peter, thinks better of it, and slips out. Peter sleeps through it and learns what happened only the next morning, when Tinker Bell tells him.
+
+Has Hook ASSAULTED Peter?
+A) Yes, because raising a hook over a sleeping boy is outrageous.
+= Incorrect. Outrageousness is an IIED element. Assault turns on the plaintiff's apprehension.
+B*) No, because Peter wasn't aware of the threat at the time.
+= Correct. Assault requires that the plaintiff apprehend the imminent contact when the threat is made. Learning about it later doesn't count.
+C) No, because Hook changed his mind before striking.
+= Incorrect. Abandoning the attack doesn't erase an assault that has already happened. The problem is that Peter was asleep.
+D) Yes, because Peter was terrified when Tinker Bell told him.
+= Incorrect. Fear felt after the fact doesn't satisfy assault, which requires awareness at the time of the threat.
+===
+topic: Part I · Walk the Plank: false imprisonment
+WALK THE PLANK. Wendy stands on the open deck of the Jolly Roger. There are no ropes, chains or locked doors. Hook tells her, "Step off this ship and Smee shoots your brothers," and Smee points a pistol at John and Michael, who are tied to the mast nearby.
+
+Has Hook FALSELY IMPRISONED Wendy?
+A) No, because nothing physically stops Wendy from leaving the deck.
+= Incorrect. Confinement doesn't require walls or ropes. Threats of force can confine just as well.
+B) No, because the threat is aimed at her brothers, not at Wendy.
+= Incorrect. A threat of immediate force against members of the plaintiff's family who are present can confine her.
+C*) Yes, because threats of force against her brothers confine her.
+= Correct. False imprisonment can be accomplished by barriers, force, threats or duress. A credible threat to shoot her brothers on the spot if she leaves confines Wendy.
+D) Yes, because Hook is a pirate and has no lawful authority.
+= Incorrect. Lack of authority matters only when confinement is done by asserting legal authority. Here the threats are what confine her.
+===
+topic: Part I · Go to Your Room: false imprisonment
+GO TO YOUR ROOM. Mr. Darling tells John and Michael that they may not leave the nursery until they apologize to Nana. The door is unlocked, Mr. Darling goes downstairs, and nobody threatens the boys with any force.
+
+Has Mr. Darling FALSELY IMPRISONED the boys?
+A) Yes, because the boys felt they could not possibly disobey their own father.
+= Incorrect. Feeling obligated to obey isn't confinement. Moral pressure without force, threats or barriers doesn't confine.
+B*) No, because an instruction without force or barriers isn't confinement.
+= Correct. A parent's instruction backed by nothing but authority and moral pressure doesn't confine. The door was unlocked and no force was threatened.
+C) Yes, because Mr. Darling intended to keep the boys in the nursery.
+= Incorrect. Intent alone isn't enough. There must actually be confinement.
+D) No, because parents may confine children for any reason at all.
+= Incorrect. That overstates any parental privilege. The claim fails because there was no confinement.
+===
+topic: Part I · The Mock Execution: IIED
+THE MOCK EXECUTION. To entertain his crew, Hook blindfolds the captured Lost Boys, lines them up at the rail and has the pirates fire pistols loaded only with blanks. Hook doesn't care one way or the other whether the boys are terrified. The boys suffer months of nightmares and panic attacks.
+
+Which statement about Hook's mental state for IIED is MOST accurate?
+A) It is not enough, because Hook's purpose was entertainment, not distress.
+= Incorrect. Purpose isn't required. IIED is satisfied by intent or recklessness as to the distress.
+B) It is not enough, because the guns held only blanks.
+= Incorrect. The blanks don't change Hook's mental state, and staging a fake execution is plainly outrageous.
+C) It is enough, because Hook was negligent in risking their distress.
+= Incorrect. Negligence isn't enough for IIED. The standard is intent or recklessness.
+D*) It is enough, because recklessness satisfies IIED.
+= Correct. IIED requires intent or recklessness. Callously disregarding a known danger of causing severe emotional distress is reckless.
+===
+topic: Part I · The Mock Execution: damages
+THE MOCK EXECUTION. The Lost Boys win their IIED claim. They have no medical bills, but each testifies about months of nightmares and panic.
+
+How will their damages for emotional distress be measured?
+A*) The jury has broad discretion to set a fair amount.
+= Correct. Non-economic damages like emotional distress have no fixed formula. The jury has broad discretion to award a fair amount, subject to review for excessiveness.
+B) Only by the cost of any therapy the boys actually received.
+= Incorrect. Recovery isn't limited to out-of-pocket costs. Distress itself is compensable.
+C) Nothing, because emotional harm without physical injury is never compensable.
+= Incorrect. IIED exists precisely to compensate severe emotional distress, even without physical injury.
+D) By a statutory table set by the legislature for each kind of fear.
+= Incorrect. No such table exists. Some states cap non-economic damages, but the jury sets the amount.
+===
+topic: Part I · Wendy's Sewing Basket: conversion
+WENDY'S SEWING BASKET. Smee takes Wendy's sewing basket from the tree house "to mend the captain's coat." He keeps it on the Jolly Roger for three months, uses up all the thread, and loses the silver thimble.
+
+What MOST determines whether Smee committed CONVERSION rather than only trespass to chattels?
+A) Whether Smee knew the basket belonged to Wendy.
+= Incorrect. Good faith doesn't defeat conversion, though it is one factor. The core question is how serious the interference was.
+B) Whether Wendy ever asked Smee to return the basket.
+= Incorrect. A demand can matter in some cases, but it isn't the test that separates the two torts.
+C*) How serious the interference was.
+= Correct. The difference is "primarily one of degree" (*Grosch*). The Restatement factors (duration, harm, good faith, the defendant's use) ask whether the interference is serious enough to make him pay full value.
+D) Whether the basket was worth more than a set dollar amount.
+= Incorrect. Value doesn't divide the torts. Conversion turns on the seriousness of the interference.
+===
+topic: Part I · Michael's Teddy: trespass to chattels
+MICHAEL'S TEDDY. On deck, Hook kicks Michael's teddy bear across the planks to make the pirates laugh. The bear rips along a seam. Michael picks it up immediately, and it can be sewn back up.
+
+Is Hook liable for TRESPASS TO CHATTELS?
+A) No, because Michael got the bear back right away.
+= Incorrect. Prompt return doesn't help when the chattel was damaged. Harm to the thing is enough.
+B*) Yes, because he intentionally interfered with it and damaged it.
+= Correct. Trespass to chattels requires intentional intermeddling plus harm (or a substantial loss of use). The ripped seam is that harm.
+C) Yes, and Hook must pay the bear's full value.
+= Incorrect. Full value is the remedy for conversion. A repairable rip supports trespass to chattels and the cost of the damage.
+D) No, because Hook never intended to rip the bear's seam open.
+= Incorrect. The intent required is intent to interfere with the chattel. Hook meant to kick the bear.
+===
+topic: Part I · Tea in the Tree House: trespass to land
+TEA IN THE TREE HOUSE. Wendy invites Hook, under a truce, to tea in the Lost Boys' tree house. After tea, Hook starts insulting the boys, and Wendy tells him to leave. Hook puts his feet up and stays another hour.
+
+When, if ever, did Hook TRESPASS on the tree house?
+A) When he first entered, because he is the boys' enemy.
+= Incorrect. Hook entered by invitation. Consent to enter defeats trespass at the time of entry.
+B) Never, because he entered with permission.
+= Incorrect. Permission can be withdrawn. Remaining after being told to leave is a trespass.
+C) Only if Hook damaged something in the tree house.
+= Incorrect. Trespass to land doesn't require damage.
+D*) When he refused to leave after Wendy told him to go.
+= Correct. A visitor who enters with permission becomes a trespasser by staying after the possessor revokes that permission.
+===
+topic: Part I · Flying Lessons: trespass to land
+FLYING LESSONS. Peter gives daily flying lessons over the mermaids' private lagoon. He knows from experience that every single lesson ends with at least one tired boy tumbling into the lagoon, but he keeps holding the lessons there.
+
+Is Peter liable to the mermaids for TRESPASS?
+A*) Yes, because Peter knows their entry is substantially certain.
+= Correct. Intent for trespass includes knowledge to a substantial certainty that entry will occur. Peter knows every lesson ends with someone in the lagoon.
+B) No, because Peter doesn't want any of the boys to fall in.
+= Incorrect. Intent isn't limited to purpose. Knowing that entry is substantially certain is enough.
+C) No, because Peter himself never enters the lagoon.
+= Incorrect. Causing other people or things to enter can be a trespass when done with the required intent.
+D) Yes, but only if the falling boys damage the lagoon.
+= Incorrect. Trespass to land is actionable without damage.
+===
+topic: Part I · Swordplay: consent
+SWORDPLAY. The Lost Boys play their usual game of pretend sword fighting with wooden sticks, where light taps are part of the fun. In the middle of the game, Slightly swaps his stick for an iron bar and cracks Tootles on the arm.
+
+Is Slightly liable to Tootles for BATTERY?
+A) No, because Tootles consented by joining the sword game.
+= Incorrect. Consent covers only the contact within the game's rules and usages, not every contact during it.
+B) No, because it was all in fun and Slightly meant no harm.
+= Incorrect. Intent to harm isn't required. Slightly intended the contact.
+C*) Yes, because the iron bar exceeded the scope of consent.
+= Correct. Consent is limited to its scope. Joining a game of light taps with sticks isn't consent to a blow with an iron bar (compare *Koffman v. Garnett*).
+D) Yes, because children cannot consent to games involving contact.
+= Incorrect. Children can consent to ordinary play. The problem is the scope of the consent.
+===
+topic: Part I · Shadows in the Nursery: self-defense
+SHADOWS IN THE NURSERY. In the dark nursery, John sees a large figure lunge toward Michael's bed holding something long and shiny. John reasonably believes it is a pirate with a knife and whacks the figure with his umbrella. It is actually Smee, who had come in kindly to return Michael's lost knitting needle.
+
+If Smee sues John for BATTERY, what is the likely result?
+A*) John is privileged, because his mistaken belief was reasonable.
+= Correct. Self-defense and defense of others turn on a reasonable belief in an imminent threat. A reasonable mistake doesn't destroy the privilege, if the force was proportionate.
+B) John is liable, because Smee posed no actual threat to anyone.
+= Incorrect. The test is reasonable belief, not actual danger. Reasonable mistakes are protected.
+C) John is liable, because only adults may defend others.
+= Incorrect. Nothing limits defense of others to adults.
+D) John is privileged, because any force is allowed against an intruder.
+= Incorrect. The privilege covers only reasonable, proportionate force, not any force at all.
+===
+topic: Part I · The Booby-Trapped Chest: defense of property
+THE BOOBY-TRAPPED CHEST. Tired of pirates stealing their treasure, the Lost Boys rig a spring-loaded cannon inside their treasure chest that fires at anyone who opens the lid. Smee sneaks in to steal the treasure, opens the chest, and is badly injured.
+
+Are the Lost Boys liable to Smee?
+A) No, because Smee was a trespasser and a thief.
+= Incorrect. Even a trespassing thief is protected from deadly force used only to protect property.
+B) No, because they posted no warning and so had no duty to warn.
+= Incorrect. A warning wouldn't fix the problem. Deadly traps to protect property are never privileged.
+C*) Yes, because deadly traps can't be used to protect property.
+= Correct. Defense of property allows only reasonable, non-deadly force. A device that can kill or seriously injure is not privileged (*Katko v. Briney*).
+D) Yes, but only if Smee had not been warned about the trap.
+= Incorrect. A warning doesn't make a deadly trap privileged when the only interest protected is property.
+===
+topic: Part I · Forest Fire: necessity
+FOREST FIRE. A wildfire races through the Neverland forest toward the village. To create a firebreak and save the village, the villagers tear down Hook's empty storage hut, which stands in the fire's path.
+
+Must the villagers pay Hook for the hut?
+A) Yes, because they intentionally destroyed his property.
+= Incorrect. Public necessity privileges the destruction even though it was intentional.
+B) Yes, because private necessity requires paying for actual damage.
+= Incorrect. That's the rule for private necessity. Acting to save the whole village is public necessity.
+C) No, because the empty hut would have burned down in the fire anyway.
+= Incorrect. Whether the hut would have burned isn't the test. Public necessity is a complete privilege either way.
+D*) No, because public necessity is a complete privilege here.
+= Correct. Destroying property to protect the community from disaster is privileged by public necessity, and no compensation is owed (*Surocco v. Geary*).
+===
+topic: Part II · The Lagoon: no duty to rescue
+THE LAGOON. Smee is fishing from a rowboat when he sees Wendy, a stranger to him, struggling in deep water a few yards away. He could easily toss her the rope at his feet, but he keeps fishing. A mermaid eventually pulls Wendy out, but she is hurt.
+
+Is Smee liable to Wendy in NEGLIGENCE?
+A) Yes, because a reasonable person would have thrown the rope.
+= Incorrect. Breach doesn't matter unless there is a duty, and the common law imposes no general duty to rescue.
+B*) No, because there is no general duty to rescue a stranger.
+= Correct. Absent a special relationship, a voluntary undertaking, or having created the peril, there is no duty to rescue, even when rescue would be easy (*Sidwell v. McVay*).
+C) Yes, because rescue would have cost Smee nothing.
+= Incorrect. The ease of rescue doesn't create a duty at common law.
+D) No, because Wendy was trespassing in the lagoon.
+= Incorrect. Her status isn't why Smee escapes liability. There is simply no duty to rescue.
+===
+topic: Part II · The Lagoon: created peril
+THE LAGOON. Suppose instead that Smee carelessly swung his oar and knocked Wendy off the dock into the deep water, then rowed away without helping.
+
+Does Smee owe Wendy a DUTY to help?
+A*) Yes, because he created the peril she is in.
+= Correct. A person whose own conduct created the danger has a duty to take reasonable steps to help (compare *Farwell v. Keaton*). This is misfeasance, not mere nonfeasance.
+B) No, because there is still no special relationship between them.
+= Incorrect. A special relationship is only one source of duty. Creating the peril is another.
+C) No, because Wendy could have learned to swim.
+= Incorrect. That might go to comparative fault. It doesn't eliminate Smee's duty.
+D) Yes, but only if Smee is a trained lifeguard.
+= Incorrect. Training isn't required. The duty arises from creating the peril.
+===
+topic: Part II · The Ferry: common carriers
+THE FERRY. Hook runs a ferry service on the Jolly Roger, carrying villagers across the bay for a fee. A drunk passenger shoves another passenger overboard while two crew members watch and do nothing.
+
+What duty did Hook's ferry owe the injured passenger?
+A) No duty, because the drunk passenger, not the crew, did the shoving.
+= Incorrect. A common carrier's duty extends to protecting passengers from foreseeable harm by other passengers.
+B) Only the ordinary care that any stranger owes another.
+= Incorrect. Common carriers owe more than ordinary care to their passengers.
+C) No duty, unless the passenger bought a first-class fare.
+= Incorrect. The duty runs to every passenger the carrier accepts for a fare.
+D*) The highest care, including protection from other riders.
+= Correct. Common carriers owe their passengers the utmost care, including reasonable protection from foreseeable attacks by other passengers (*Maison v. New Jersey Transit*).
+===
+topic: Part II · The Rotten Step: premises liability
+THE ROTTEN STEP. Wendy invites her friend Tiger Lily to the tree house for a purely social visit. Wendy knows that the third step of the ladder is rotten, but she forgets to mention it. The step breaks, and Tiger Lily is hurt.
+
+Under the traditional categories, what duty did Wendy owe Tiger Lily?
+A) The duty owed to an invitee: inspect, then make safe or warn.
+= Incorrect. A social guest is a licensee, not an invitee. Invitees are typically customers or visitors on business.
+B*) The duty owed to a licensee: warn of known dangers.
+= Correct. A social guest is a licensee. The possessor must warn of (or make safe) dangerous conditions she knows about. Wendy knew of the rotten step.
+C) Only the duty not to injure her willfully or wantonly.
+= Incorrect. That's the limited duty owed to trespassers. Tiger Lily was invited.
+D) No duty, because the tree house belongs to the Lost Boys.
+= Incorrect. Wendy possessed the tree house and invited Tiger Lily. The categories apply to possessors.
+===
+topic: Part II · The Motorboat: standard of care for children
+THE MOTORBOAT. John, age 12, takes the pirates' motorboat for a spin around the bay and carelessly crashes into a canoe, injuring the canoeist.
+
+What standard of care applies to John?
+A) A reasonable 12-year-old of John's age, intelligence and experience.
+= Incorrect. That's the usual standard for children, but it has an exception for adult activities.
+B) No standard, because children cannot be negligent.
+= Incorrect. Children can be negligent. The question is which standard applies.
+C*) A reasonable adult, because boating is an adult activity.
+= Correct. A child engaged in an adult or inherently dangerous activity, like driving a motorboat or snowmobile, is held to the adult standard (*Robinson v. Lindsay*).
+D) The standard of a professional boat captain.
+= Incorrect. Nothing makes John a professional. The adult-activity rule applies the ordinary reasonable adult standard.
+===
+topic: Part II · The Crocodile Charges: emergency
+THE CROCODILE CHARGES. Smee is rowing carefully across the bay when the crocodile suddenly surfaces and charges his boat. With seconds to react, Smee swerves hard and clips a canoe.
+
+How will a jury judge whether Smee BREACHED his duty?
+A*) As a reasonable person in the same sudden emergency.
+= Correct. The emergency doctrine asks what a reasonable person would do in a sudden emergency that the actor didn't create. A split-second choice isn't judged with hindsight.
+B) As if Smee had all the time he needed to think it through.
+= Incorrect. The circumstances, including a sudden emergency not of his making, are part of the reasonable-person test.
+C) Strictly, because the crocodile is a wild animal.
+= Incorrect. Smee doesn't keep the crocodile, so strict liability for wild animals doesn't reach him.
+D) Leniently in every case, because emergencies excuse all carelessness.
+= Incorrect. The emergency is one circumstance. The jury still asks what a reasonable person would have done, and it doesn't help if the actor caused the emergency.
+===
+topic: Part II · Two Campfires: multiple sufficient causes
+TWO CAMPFIRES. Two pirates, acting separately, each carelessly leave a campfire burning. Either fire alone would have been enough to burn down the Lost Boys' tree. The two fires merge and destroy it.
+
+Can the Lost Boys hold the pirates liable even though neither fire was a but-for cause?
+A) No, because each pirate can say the tree would have burned anyway.
+= Incorrect. Allowing each to escape this way would let both escape. Courts reject that result.
+B*) Yes, because each fire was a sufficient cause of the harm.
+= Correct. When two independent causes are each sufficient to produce the harm, each is treated as a factual cause (*Kingston v. Chicago & Northwestern Railway*).
+C) Yes, but only the pirate whose fire reached the tree first.
+= Incorrect. The fires merged. Each was sufficient, so neither escapes by timing.
+D) No, because the fires merged before reaching the tree.
+= Incorrect. Merging doesn't break causation. It is exactly the situation the sufficient-cause rule addresses.
+===
+topic: Part II · Two Pistols: alternative liability
+TWO PISTOLS. Two pirates carelessly fire their pistols at a seagull at the same moment. One bullet hits Tootles, but it is impossible to tell whose gun fired it.
+
+How does the law handle causation here?
+A) Tootles loses, because he can't prove which pirate shot him.
+= Incorrect. That would let two careless defendants escape because their own conduct made proof impossible.
+B) Each pirate automatically pays exactly half, whatever the evidence later shows.
+= Incorrect. The burden shifts, but a pirate who proves his bullet didn't hit Tootles escapes.
+C*) Each pirate must prove he didn't cause the harm.
+= Correct. Under alternative liability (*Summers v. Tice*), when two negligent defendants could have caused the harm and the plaintiff can't tell which, each must prove he did not.
+D) Tootles must sue the seagull's owner instead.
+= Incorrect. The seagull has nothing to do with it. Alternative liability addresses the causation problem.
+===
+topic: Part II · The Fragile Lost Boy: eggshell plaintiff
+THE FRAGILE LOST BOY. Smee carelessly backs into Slightly while carrying a barrel. A bump like that would only bruise an ordinary boy, but Slightly has a rare bone condition, and his leg breaks in three places.
+
+How much is Smee liable for?
+A) Only a bruise, because that is all a reasonable person would expect.
+= Incorrect. Foreseeability limits the type of harm, not its extent. Smee takes his victim as he finds him.
+B) Nothing, because Slightly's condition was the real cause.
+= Incorrect. A pre-existing vulnerability doesn't break causation. Smee's carelessness was a cause of the broken leg.
+C) Half, because the bone condition contributed equally.
+= Incorrect. No apportionment for the plaintiff's frailty. The eggshell rule makes the defendant liable for the full harm.
+D*) The full broken leg, because he takes his victim as he finds him.
+= Correct. Under the eggshell plaintiff rule, a defendant is liable for the full extent of the harm, even if it is far worse than expected because of the plaintiff's hidden condition.
+===
+topic: Part II · The Open Window: parental immunity
+THE OPEN WINDOW. In Indiana, Michael sues his father, Mr. Darling, for negligent supervision after Mr. Darling leaves the nursery window open, chains Nana outside, and Michael flies off and is hurt.
+
+What is Mr. Darling's BEST defense?
+A) Michael assumed the risk of flying.
+= Incorrect. A young child's appreciation of risk is doubtful, and this isn't the strongest defense in Indiana.
+B*) Indiana's parental immunity bars the claim.
+= Correct. Indiana still recognizes parental immunity for unemancipated children's claims, with an exception only for felonious conduct (*Cooley v. Hosier*).
+C) Peter Pan, not Mr. Darling, is the only cause of Michael's injury.
+= Incorrect. Leaving the window open could still be a cause. More than one person can cause a harm.
+D) Mr. Darling owed no duty to supervise his own child.
+= Incorrect. Parents generally owe children care. In Indiana the claim fails because of immunity, not lack of duty.
+===
+topic: Part II · Fault on Both Sides: pure comparative fault
+FAULT ON BOTH SIDES. Tootles carelessly climbs the rigging during a storm, and a pirate carelessly drops a pulley on him. In a PURE comparative fault jurisdiction, the jury finds Tootles 70% at fault and the pirate 30% at fault, with $10,000 in damages.
+
+What does Tootles recover?
+A) Nothing, because Tootles was more than 50% at fault.
+= Incorrect. That's the rule in modified comparative fault states. Pure comparative fault never bars recovery.
+B) $7,000, matching Tootles's own share of fault.
+= Incorrect. The award is reduced by the plaintiff's share, not set equal to it.
+C*) $3,000, the pirate's 30% share.
+= Correct. Pure comparative fault reduces the award by the plaintiff's percentage, however large. Tootles recovers 30% of $10,000.
+D) $10,000, because the pirate was negligent too.
+= Incorrect. Under any comparative system, the plaintiff's own fault reduces his recovery.
+===
+topic: Part II · The Harbor Dock: suing the government in Indiana
+THE HARBOR DOCK. In Indiana, the town harbor authority, a government entity, carelessly leaves a loose plank on its public dock. Tootles, running while looking back over his shoulder, trips on it. The jury finds the harbor authority 90% at fault and Tootles 10% at fault.
+
+What does Tootles recover from the harbor authority?
+A) 90% of his damages, under Indiana's comparative fault statute.
+= Incorrect. Indiana's Comparative Fault Act doesn't apply to governmental entities, so its reduce-by-percentage rule isn't available here.
+B) All of his damages, because the government was mostly at fault.
+= Incorrect. No rule gives full recovery to a plaintiff who was partly at fault.
+C*) Nothing, because contributory negligence still bars claims against the government.
+= Correct. Because the Comparative Fault Act doesn't cover government defendants, the common-law contributory negligence rule applies, and any fault by Tootles bars recovery.
+D) Nothing, because the government is always immune from suit.
+= Incorrect. The Indiana Tort Claims Act allows many claims against the government. Immunity covers specific categories, like discretionary functions.
+===
+topic: Part III · Nana the Dog: domestic animals
+NANA THE DOG. Nana, the Darlings' gentle Newfoundland, has never bitten or threatened anyone. One afternoon, without warning, she bites a delivery boy at the door.
+
+Are the Darlings STRICTLY LIABLE for the bite?
+A) Yes, because owners are strictly liable for any harm their pets cause.
+= Incorrect. Strict liability for domestic animals applies only when the owner knew of the animal's dangerous propensity.
+B) Yes, because Newfoundlands are large and powerful dogs.
+= Incorrect. Size isn't the test. The owner's knowledge of a vicious tendency is.
+C) No, because a dog bite is never a tort.
+= Incorrect. A bite can support strict liability (with known viciousness) or negligence.
+D*) No, unless they knew of a dangerous propensity.
+= Correct. For domestic animals, strict liability requires the owner's knowledge of the animal's vicious propensity. Without it, the delivery boy must prove negligence.
+===
+topic: Part III · Nana the Dog: domestic animals
+NANA THE DOG. Suppose instead that Nana had bitten two delivery boys earlier that year, and the Darlings knew it. They kept her behind a gate that day, but she jumped it and bit a third.
+
+Are the Darlings liable?
+A*) Yes, strictly, because they knew she was dangerous.
+= Correct. An owner who knows a domestic animal has a vicious propensity is strictly liable for harm resulting from it, regardless of precautions.
+B) No, because they used a gate and took reasonable care.
+= Incorrect. With known viciousness, reasonable care is no defense to strict liability.
+C) Only if the delivery boy proves the gate was too low for a dog that size.
+= Incorrect. He doesn't need to prove negligence once the owners knew of the propensity.
+D) No, because only wild animals give rise to strict liability.
+= Incorrect. Domestic animals with known dangerous propensities do too.
+===
+topic: Part III · Pixie Dust: failure to warn
+PIXIE DUST. Tinker Bell's shop sells "Pixie Dust" in sealed jars. It works as promised, but its effect wears off without warning after exactly one hour, and several buyers have fallen from the sky. The jar says nothing about the time limit.
+
+Which theory of PRODUCT LIABILITY best fits these injuries?
+A) Manufacturing defect, because the dust stopped working mid-flight.
+= Incorrect. Every jar behaves the same way. Nothing departed from the intended product.
+B) No liability, because the dust works exactly as designed.
+= Incorrect. A product that works as designed can still be defective if its risks aren't adequately warned about.
+C*) Failure to warn about the one-hour limit.
+= Correct. A product can be defective for lack of an adequate warning about a non-obvious danger. A simple label about the time limit would have prevented the falls.
+D) Abnormally dangerous activity, because flying is risky.
+= Incorrect. That doctrine covers activities like blasting, not selling a product.
+===
+topic: Part III · The Cannon Explodes: privity
+THE CANNON EXPLODES. A foundry sells a cannon to Hook. Because of a defect, it explodes during a salute and injures a villager standing on the dock nearby. The villager never bought or touched the cannon.
+
+Can the villager recover from the foundry in STRICT PRODUCTS LIABILITY?
+A) No, because only the buyer can sue for a defective product.
+= Incorrect. Privity isn't required in strict products liability.
+B*) Yes, because injured bystanders can recover without privity.
+= Correct. Strict products liability extends to anyone foreseeably injured by the defect. As the Johnson casebook puts it, the plaintiff "could even be an injured bystander."
+C) No, because the villager chose to stand near the cannon.
+= Incorrect. Standing nearby is not assumption of the risk of a hidden defect.
+D) Yes, but only if the foundry acted negligently.
+= Incorrect. Strict products liability doesn't require proof of negligence. The defect is enough.
+===
+topic: Part III · The Flying Cow: misuse
+PIXIE DUST. A farmer sprinkles a whole jar of Pixie Dust on his cow to "save on fencing." The cow floats over the village and falls on a cart. The label clearly says "For use by people only."
+
+What is Tinker Bell's BEST defense to a products claim over the cart?
+A) The cart owner never bought any Pixie Dust.
+= Incorrect. Privity isn't required, so this isn't a strong defense.
+B) Tinker Bell didn't intend anyone to be hurt.
+= Incorrect. Strict products liability doesn't turn on intent.
+C) Pixie Dust is too magical to be a product.
+= Incorrect. It's sold commercially in jars. It is a product.
+D*) Unforeseeable misuse of the product.
+= Correct. A seller isn't liable for injuries caused by a use that is unforeseeable and contrary to clear instructions. Dusting a cow to avoid building fences is such a misuse.
+===
+topic: Part III · The Rope Swing: implied assumption of risk
+THE ROPE SWING. At Mermaid Lagoon, the mermaids run a rope swing for a fee. Falling into the water is an obvious, built-in part of the fun. But a large stump sits just under the surface where swingers land. The mermaids know about it and could easily remove it. A swinger lands on the stump and is injured.
+
+Does primary assumption of the risk bar the swinger's claim?
+A) Yes, because everyone knows that swinging into water is risky.
+= Incorrect. Swingers accept the obvious, built-in risks, but not a hidden one the operator could remove.
+B*) No, because a hidden, removable stump isn't an inherent risk.
+= Correct. Participants assume inherent, obvious risks (*Murphy v. Steeplechase*), not hidden dangers the operator could reasonably eliminate (*Sunday v. Stratton Corp.*).
+C) Yes, because the swinger paid a fee and chose to swing.
+= Incorrect. Paying and choosing to take part shows acceptance only of the activity's inherent risks.
+D) No, because assumption of the risk applies only to signed waivers.
+= Incorrect. Assumption of risk can be express (waivers) or implied from the activity.
+===
+topic: Part IV · Darling v. Hook: amendment
+DARLING v. HOOK. Wendy sues Hook. Her complaint describes the attack on the Jolly Roger in detail but leaves out any allegation that she was harmed. Hook moves to dismiss.
+
+What is the MOST likely result?
+A) The case goes to trial, and Wendy can prove her harm there.
+= Incorrect. A complaint must allege facts for every element, including harm, before the case moves forward.
+B) The case is dismissed forever, with no second chance.
+= Incorrect. Courts usually give a plaintiff at least one chance to fix a complaint that simply left something out.
+C*) The motion is granted, but Wendy usually gets a chance to amend.
+= Correct. A complaint missing an element fails to state a claim. But a plaintiff who merely left something out is ordinarily allowed to amend.
+D) The motion is denied, because Hook obviously attacked her.
+= Incorrect. The motion tests whether the complaint alleges every element. Hook's obvious wrongdoing doesn't fill the gap.
+===
+topic: Part IV · Darling v. Hook: discovery
+DARLING v. HOOK. Wendy amends her complaint. Her lawyer now wants to question Smee under oath, before trial, about what he saw on deck.
+
+What is this step of the case called?
+A) A motion for summary judgment.
+= Incorrect. Summary judgment is a request for the judge to decide undisputed issues. It isn't a way to gather testimony.
+B*) Discovery, through a deposition.
+= Correct. In discovery, both sides gather evidence through interrogatories, document requests and depositions (questioning witnesses under oath).
+C) Jury instructions.
+= Incorrect. Instructions tell the jury the law at trial. They don't gather evidence.
+D) A post-trial motion.
+= Incorrect. Nothing has been tried yet. This is pretrial evidence gathering.
+===
+topic: Part IV · Darling v. Hook: summary judgment
+DARLING v. HOOK. After discovery, Hook moves for summary judgment. Wendy's sworn testimony says Hook pushed her. Smee's sworn testimony says Hook never touched her.
+
+How should the judge rule?
+A) Grant the motion, because Smee's account is more believable.
+= Incorrect. A judge doesn't weigh credibility on summary judgment. That is the jury's job.
+B) Grant the motion, because Wendy has the burden of proof.
+= Incorrect. Having the burden doesn't mean losing when the evidence conflicts. The dispute must go to trial.
+C) Deny the motion and enter judgment for Wendy instead.
+= Incorrect. Conflicting evidence means neither side gets judgment without a trial.
+D*) Deny the motion, because a key fact is genuinely disputed.
+= Correct. Summary judgment resolves only cases with no genuine dispute of material fact. Conflicting sworn accounts of whether Hook pushed Wendy must be resolved at trial.
+===
+topic: Part IV · Darling v. Hook: bench trial
+DARLING v. HOOK. Both sides agree to try the case to the judge, with no jury.
+
+What must the judge do at the end of this bench trial?
+A*) Make findings of fact and conclusions of law.
+= Correct. In a bench trial, the judge plays both roles, finding the facts and applying the law.
+B) Ask a jury to decide the facts afterward.
+= Incorrect. The parties chose a bench trial. No jury decides the facts.
+C) Send the case to the appellate court for a verdict.
+= Incorrect. Appellate courts review decisions. They don't conduct trials or issue verdicts.
+D) Decide only the law, leaving the facts unresolved.
+= Incorrect. Someone must find the facts. In a bench trial, that is the judge.
+===
+topic: Part IV · Darling v. Hook: post-trial motions
+DARLING v. HOOK. Suppose instead the case went to a jury, which found for Wendy. Hook believes the jury simply got it wrong and asks the trial judge to set the verdict aside and try the case again.
+
+What is Hook filing?
+A) A motion to dismiss for failure to state a claim.
+= Incorrect. That motion tests the complaint at the start of the case.
+B*) A motion for a new trial.
+= Correct. After a verdict, the losing side may argue the jury got it wrong through a motion for a new trial, or a renewed JMOL (JNOV) if no reasonable jury could have so found.
+C) A motion for summary judgment.
+= Incorrect. Summary judgment comes before trial.
+D) A petition for certiorari.
+= Incorrect. Certiorari is asked of the highest court, after an appeal. It isn't a request to the trial judge.
+===
+topic: Part IV · Darling v. Hook: petition
+DARLING v. HOOK. Hook loses his appeal. He now asks the state supreme court to hear the case.
+
+Which statement is MOST accurate?
+A) The supreme court must hear the appeal, because Hook lost below.
+= Incorrect. Review by the highest court is usually discretionary.
+B) The supreme court will hold a new trial.
+= Incorrect. A supreme court reviews the record and the law. It doesn't hold trials.
+C) Hook must first refile his complaint.
+= Incorrect. The case is far past the pleading stage. Refiling plays no part in seeking review.
+D*) The supreme court may grant or deny his petition.
+= Correct. After an appellate decision, a party may petition the highest court, which may certify (grant) or deny the request to hear the appeal.
