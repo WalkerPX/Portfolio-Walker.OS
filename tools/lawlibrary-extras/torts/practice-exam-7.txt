@@ -1,0 +1,523 @@
+title: Practice Exam 7: Alice in Wonderland
+intro: Built in the style of Prof. Bishop's final exams. Each question opens with a scene from *Alice's Adventures in Wonderland*, retold with creative liberties: accept every fact as true, and use only the facts given. Treat the Rabbit, the Hatter, the March Hare, the Dormouse, the Caterpillar, the card soldiers and every other talking creature as a person; the hedgehogs and flamingos are ordinary animals. Wonderland follows American common law and the majority approach unless a question names a state. Four parts, like the real exam: intentional torts (16), negligence (12), strict liability, products and waivers (6), and procedure (6). Pick the best answer by elimination; most take 1 to 3 minutes.
+description: Practice Exam 7 for Torts: 40 multiple-choice questions set in Wonderland, in the four-part style of Prof. Bishop's final exams, with an explanation for every choice.
+===
+topic: Part I · Too Big for the House: battery
+TOO BIG FOR THE HOUSE. Inside the White Rabbit's house, Alice eats a small cake she finds on a table. She has no idea what it will do. She suddenly grows so large that her elbow smashes through the window and strikes Bill the Lizard, who is standing outside on a ladder.
+
+Does Alice's conduct satisfy the elements of BATTERY against Bill?
+A) Yes, because Alice's elbow made harmful contact with Bill's body.
+= Incorrect. Contact is only one element. Battery also needs intent to cause the contact, and that is missing here.
+B) Yes, because eating an unknown cake was reckless.
+= Incorrect. Recklessness isn't enough for battery. The intent element needs purpose or knowledge to a substantial certainty that a contact will result.
+C*) No, because Alice didn't intend or know that a touch would result.
+= Correct. Battery needs intent: the purpose to cause a contact, or knowledge that a contact is substantially certain. Alice didn't know what the cake would do, so the contact with Bill was an accident.
+D) No, because Bill was not seriously hurt by the elbow.
+= Incorrect. Battery doesn't require serious injury. A harmful OR offensive contact is enough, and an elbow through a window would qualify. The problem is intent.
+===
+topic: Part I · Too Big for the House: battery
+TOO BIG FOR THE HOUSE. Inside the White Rabbit's house, Alice eats a small cake she finds on a table. She grows so large that her elbow smashes through the window and strikes Bill the Lizard, who is standing outside on a ladder.
+
+Which additional fact would BEST STRENGTHEN Bill's battery claim?
+A) Bill broke his tail when he fell off the ladder, and his medical bills were large.
+= Incorrect. A worse injury raises damages, but it doesn't supply the missing element: intent.
+B*) The cake's label said "YOU WILL FILL THE HOUSE," and Alice saw Bill at the window.
+= Correct. Now Alice knew to a substantial certainty that her body would burst out where Bill stood. That knowledge satisfies battery's intent element, which was the gap in the original facts.
+C) The cake belonged to the White Rabbit, who had not invited Alice into his house.
+= Incorrect. Whose cake it was might matter to a claim by the Rabbit, but it says nothing about whether Alice intended a contact with Bill.
+D) Alice did not apologize to Bill afterward.
+= Incorrect. Rudeness after the fact is irrelevant. Battery is judged by Alice's intent when she acted.
+===
+topic: Part I · Off With Her Head: assault
+OFF WITH HER HEAD. At the croquet ground, the Queen of Hearts points at Alice and screams, "Off with her head!" Two card soldiers raise their pikes and march straight at Alice. Alice stumbles backward, sure that the blades are about to reach her.
+
+Has an ASSAULT been committed against Alice?
+A) No, because the Queen used only words.
+= Incorrect. Words alone usually aren't enough, but here the words came with conduct: armed soldiers advancing on Alice.
+B) No, because neither the Queen nor any soldier ever actually touched Alice.
+= Incorrect. Assault needs no contact. It protects against the apprehension of an imminent contact, not the contact itself.
+C) Yes, because the Queen's order was insulting and humiliating.
+= Incorrect. Insult or humiliation isn't the test for assault. The question is whether Alice reasonably expected an imminent harmful or offensive contact.
+D*) Yes, because Alice reasonably expected the pikes to reach her imminently.
+= Correct. Assault requires intent plus a reasonable apprehension of an imminent harmful or offensive contact. Armed soldiers marching at Alice on the Queen's order satisfy both.
+===
+topic: Part I · Off With Her Head: assault
+OFF WITH HER HEAD. The Queen screams "Off with his head!" at the Hatter from across the croquet ground. The Hatter keeps sipping his tea. He has heard the Queen give that order hundreds of times, and the King always quietly pardons everyone. The Hatter never believes anyone will lay a finger on him.
+
+Has an ASSAULT been committed against the Hatter?
+A*) No, because the Hatter never anticipated that any contact would occur.
+= Correct. Assault requires that the plaintiff actually be put in apprehension of an imminent contact. The Hatter never expected anyone to touch him, so the element is missing.
+B) Yes, because the Queen intended to frighten the Hatter.
+= Incorrect. Intent alone isn't enough. The Queen's purpose doesn't make up for the Hatter's lack of any apprehension.
+C) Yes, because a reasonable person would fear a royal death sentence like that.
+= Incorrect. Reasonableness is part of the test, but the plaintiff must actually experience the apprehension. The Hatter didn't.
+D) No, because a monarch's commands from the throne are privileged speech.
+= Incorrect. Nothing in the record or the rules makes a ruler's threats privileged. The claim fails for lack of apprehension.
+===
+topic: Part I · The Duchess's Kitchen: false imprisonment
+THE DUCHESS'S KITCHEN. The Duchess locks Alice in her smoky kitchen "until you learn to hold a baby properly." Alice still has a piece of the Caterpillar's mushroom in her pocket. She knows that one nibble will safely shrink her small enough to walk out under the door.
+
+Has the Duchess FALSELY IMPRISONED Alice?
+A) Yes, because the Duchess locked the only door.
+= Incorrect. A locked door doesn't confine someone who knows of a reasonable, safe way out.
+B) Yes, because the Duchess intended to keep Alice in the kitchen.
+= Incorrect. Intent is one element, but there must also be actual confinement. A known, safe means of escape defeats confinement.
+C) No, because Alice was not physically harmed while inside.
+= Incorrect. Harm isn't required when the plaintiff knows she is confined. The problem is that Alice isn't truly confined.
+D*) No, because Alice knows she can leave safely on her own.
+= Correct. There is no false imprisonment when the plaintiff knows of a reasonable means of escape, including one she can manage with her own abilities.
+===
+topic: Part I · The Duchess's Kitchen: false imprisonment
+THE DUCHESS'S KITCHEN. The Duchess has locked Alice in the kitchen. Seeing Alice reach for the shrinking mushroom in her pocket, the Cook snatches it and throws it into the boiling soup. Alice has no other way out.
+
+Now has Alice been FALSELY IMPRISONED?
+A) No, because Alice can still call through the door for help.
+= Incorrect. Being able to call for help isn't a means of escape. Alice is still locked inside.
+B) No, because the Cook, not the Duchess, took the mushroom.
+= Incorrect. The Duchess locked the door intending to confine Alice, and the Cook joined in by removing her way out. Either way, Alice is now confined.
+C*) Yes, because her only known way out is now gone.
+= Correct. Once her known escape route is gone, Alice is confined within boundaries the defendants set, and she knows it. That is false imprisonment.
+D) Yes, because the Cook destroyed Alice's property.
+= Incorrect. Destroying the mushroom might be a property tort, but that isn't what makes this false imprisonment. Confinement is.
+===
+topic: Part I · The Mad Tea Party: IIED
+THE MAD TEA PARTY. Every afternoon for a month, the Hatter tells Alice that her hair wants cutting, that she is the rudest guest he has ever had, and that nobody wants her at the table. Alice goes home and cries each night.
+
+Is the Hatter liable for INTENTIONAL INFLICTION OF EMOTIONAL DISTRESS?
+A*) No, because rudeness, even repeated, isn't extreme and outrageous.
+= Correct. IIED requires conduct beyond all bounds of decency. Insults, indignities and ordinary unkindness don't qualify, even when repeated.
+B) Yes, because the Hatter chose his hurtful words intentionally each day.
+= Incorrect. Intent is only one element. The conduct must also be extreme and outrageous, and the distress severe.
+C) Yes, because Alice cried every night after the tea parties.
+= Incorrect. Upset alone doesn't establish severe distress, and it can't make ordinary rudeness outrageous.
+D) No, because Alice could have stopped going to the tea party.
+= Incorrect. Whether Alice could avoid the Hatter isn't the test. The claim fails because the conduct isn't outrageous.
+===
+topic: Part I · The Mad Tea Party: IIED
+THE MAD TEA PARTY. The Dormouse has a terror of cats so severe that the court physician has warned everyone it could stop his heart. Knowing this, the Queen orders the Cheshire Cat to appear grinning at the foot of the Dormouse's bed every night for a month. The Dormouse stops sleeping and is hospitalized.
+
+Which fact MOST helps show the Queen's conduct was EXTREME AND OUTRAGEOUS?
+A) The Cheshire Cat never actually touched the Dormouse during any of the visits.
+= Incorrect. The lack of contact doesn't help the IIED claim. IIED doesn't require contact, and this fact points the other way if anything.
+B) The Dormouse sleeps through most of the Hatter's tea parties anyway.
+= Incorrect. This fact has nothing to do with the outrageousness of the Queen's conduct.
+C) The Queen did not personally enter the Dormouse's bedroom.
+= Incorrect. Acting through someone else doesn't make conduct less outrageous, and it doesn't strengthen the claim.
+D*) The Queen knew the Dormouse's special vulnerability and exploited it nightly.
+= Correct. Exploiting a known vulnerability, abusing power, and repeating the conduct are classic outrage factors. Together they push this past ordinary meanness.
+===
+topic: Part I · The Hatter's Watch: trespass to chattels
+THE HATTER'S WATCH. The March Hare picks up the Hatter's pocket watch, dips it into his teacup "to see if it tells tea-time," wipes it dry, and hands it back a minute later. The watch works perfectly.
+
+Is the March Hare liable for TRESPASS TO CHATTELS?
+A) Yes, because he intentionally handled the Hatter's watch without asking permission.
+= Incorrect. Intentional handling isn't enough for trespass to chattels. Intermeddling also requires actual harm or a meaningful loss of use.
+B*) No, because the watch was not harmed and the Hatter lost its use only briefly.
+= Correct. Trespass to chattels needs damage to the thing or a dispossession for a substantial time. No harm, no foul: a brief, harmless handling isn't actionable.
+C) Yes, because tea could have damaged the watch.
+= Incorrect. A risk of harm isn't harm. The chattel must actually be damaged, or the owner deprived of its use for a meaningful time.
+D) No, because a watch is too small to be a chattel.
+= Incorrect. Any item of personal property is a chattel. The claim fails for lack of harm, not size.
+===
+topic: Part I · The Hatter's Watch: conversion
+THE HATTER'S WATCH. This time the March Hare pries the watch open and packs it with "the best butter." The gears seize, and the watchmaker says it can never run again.
+
+What is the Hatter's BEST claim, and what can he recover?
+A) Trespass to chattels, for the cost of cleaning the butter out.
+= Incorrect. Cleaning won't help: the watch can never run again. Destroying a chattel is serious enough for conversion, which pays its full value.
+B) No claim, because the March Hare was trying to help.
+= Incorrect. Intent to help is no defense. The March Hare intended to put butter in the watch, and that intentional act destroyed it.
+C*) Conversion, for the full value of the watch.
+= Correct. Conversion is an interference so serious that the defendant must pay the chattel's full value, a forced sale. Permanently destroying the watch qualifies.
+D) IIED, because the Hatter was deeply attached to the watch.
+= Incorrect. Ruining a watch isn't extreme and outrageous conduct. The fitting tort is conversion.
+===
+topic: Part I · The Duchess's Garden: trespass to land
+THE DUCHESS'S GARDEN. Alice walks through an open gate into the Duchess's walled rose garden, honestly believing it is a public park. She stays on the path and harms nothing.
+
+Is Alice liable for TRESPASS TO LAND?
+A*) Yes, because she intentionally entered land the Duchess possessed.
+= Correct. Trespass requires only an intentional entry onto land in another's possession. Mistake about ownership is no defense, and no harm is needed: the Duchess can recover nominal damages.
+B) No, because Alice honestly believed the garden was public.
+= Incorrect. An honest mistake about whose land it is doesn't defeat the intent element. Alice meant to walk where she walked.
+C) No, because Alice did not damage anything.
+= Incorrect. Trespass to land is actionable without harm. The remedy may be only nominal damages, but liability exists.
+D) Yes, but only if the Duchess had posted a "no trespassing" sign at the gate.
+= Incorrect. Signs aren't required. Entry without permission is enough.
+===
+topic: Part I · Croquet Gone Wrong: trespass to land
+CROQUET GONE WRONG. Furious after losing a game, Alice picks up a croquet ball and deliberately hurls it over the wall into the Duchess's garden. Alice herself never leaves the croquet ground.
+
+Is Alice liable for TRESPASS TO LAND?
+A) No, because Alice herself never set foot on the Duchess's land.
+= Incorrect. Personal entry isn't required. Intentionally causing an object to enter another's land is a trespass.
+B) No, because the ball did not damage the garden.
+= Incorrect. Trespass to land needs no damage.
+C) Yes, but only if the ball landed on and damaged the Duchess's prize roses.
+= Incorrect. Damage affects the amount of recovery, not liability. The intentional entry of the ball is enough.
+D*) Yes, because she intentionally sent an object onto the Duchess's land.
+= Correct. Trespass covers intentionally causing a thing to cross the boundary. Alice threw the ball over the wall on purpose.
+===
+topic: Part I · The Lobster Quadrille: consent
+THE LOBSTER QUADRILLE. On the beach, the Gryphon and the Mock Turtle form a dance line. Alice steps into the line without a word, and the Mock Turtle takes her hand and swings her around in time to the music.
+
+Is the Mock Turtle liable to Alice for BATTERY?
+A) Yes, because Alice never said out loud that she agreed to be touched.
+= Incorrect. Consent needn't be spoken. Stepping into a dance line manifests consent to the dance's ordinary touching.
+B*) No, because joining the line impliedly consented to its contact.
+= Correct. Consent can be implied from conduct. Joining a dance whose steps involve hand-holding and swinging shows consent to that contact.
+C) No, because the swinging did not injure Alice.
+= Incorrect. Lack of injury isn't the reason: an offensive contact can be a battery without injury. Consent is what defeats the claim.
+D) Yes, because the Mock Turtle intended to touch her.
+= Incorrect. Intended contact is battery only if it is unconsented. Here Alice consented by her conduct.
+===
+topic: Part I · The Lobster Quadrille: consent
+THE LOBSTER QUADRILLE. Halfway through the dance, Alice turns pale, says "Please let go, I'd like to stop," and tries to pull her hand free. The Mock Turtle tightens his grip and swings her around twice more, laughing.
+
+Is the Mock Turtle liable to Alice for BATTERY now?
+A) No, because Alice consented when she joined the dance.
+= Incorrect. Consent can be withdrawn. Once Alice asked to stop and pulled away, her earlier consent no longer covered continued contact.
+B) No, because the extra swings lasted only a few seconds and caused no injury.
+= Incorrect. Duration doesn't matter. Any intentional, unconsented harmful or offensive contact can be a battery.
+C*) Yes, because Alice withdrew her consent and the contact continued.
+= Correct. Revoking consent by words and conduct ends the privilege. Holding her tighter and swinging her again is an intentional, unconsented contact.
+D) Yes, because dancing is inherently dangerous.
+= Incorrect. The danger of dancing has nothing to do with it. The claim rests on withdrawn consent.
+===
+topic: Part I · The Dormouse in Danger: defenses
+THE DORMOUSE IN DANGER. A card soldier raises his pike to strike the Dormouse, who has fallen asleep in the Queen's path. Alice shoves the soldier aside, and he falls into a rosebush. Alice uses no more force than she needs.
+
+If the soldier sues Alice for BATTERY, what is Alice's BEST defense?
+A) Alice did not intend to hurt the soldier at all, only to move him out of the way.
+= Incorrect. Intent to harm isn't required for battery. Alice intended the contact, so this argument fails.
+B) The soldier was only following the Queen's orders.
+= Incorrect. Orders might matter to the soldier's own liability, but they don't give Alice a defense.
+C) The soldier's conduct toward the sleeping Dormouse was extreme and outrageous.
+= Incorrect. That's an IIED element, not a defense to battery.
+D*) Alice reasonably feared for the Dormouse and used proportionate force.
+= Correct. Defense of others privileges reasonable, proportionate force to protect a third person from a reasonably perceived threat.
+===
+topic: Part I · The Pool of Tears: necessity
+THE POOL OF TEARS. As the Pool of Tears floods the hall, Alice and the Mouse break the lock on the Dodo's boathouse and climb into his boat to keep from drowning. They are saved, but the lock costs 3 crowns to replace.
+
+If the Dodo sues for TRESPASS, which statement is MOST accurate?
+A) Alice owes nothing, because the flood forced her to take shelter.
+= Incorrect. Necessity privileges the entry, but private necessity doesn't excuse the actual damage done.
+B*) Alice must pay for the broken lock.
+= Correct. Private necessity lets Alice enter to save herself, and the Dodo couldn't lawfully keep her out. But she must pay for the actual damage, as in *Vincent v. Lake Erie*.
+C) Alice is fully liable, because necessity never applies to intentional torts.
+= Incorrect. Necessity is precisely a privilege for intentional torts like trespass.
+D) Alice owes nothing, because she meant no harm to the lock.
+= Incorrect. Intent to harm isn't the issue. She intentionally entered, and private necessity requires paying for damage.
+===
+topic: Part II · Late for the Duchess: duty
+LATE FOR THE DUCHESS. Running late, the White Rabbit dashes through a crowded lane carrying an armful of umbrellas he can't see over. He knocks down a hedgehog-seller he never noticed, who breaks her wrist.
+
+Which statement BEST describes the White Rabbit's duty to the hedgehog-seller?
+A) He owed no duty, because he did not know she was there.
+= Incorrect. Duty doesn't depend on seeing the particular victim. It extends to anyone foreseeably endangered by his conduct.
+B) He owed no duty, because they had no special relationship.
+= Incorrect. A special relationship matters for a duty to protect or rescue. When your own conduct creates the risk, the general duty applies.
+C*) He owed a duty of reasonable care to those foreseeably in his path.
+= Correct. Anyone whose conduct creates a risk of physical harm owes a general duty of reasonable care to those foreseeably endangered.
+D) He owed no duty, because people in a crowded lane accept being bumped.
+= Incorrect. People accept ordinary jostling, not being run down by someone who can't see where he is going.
+===
+topic: Part II · The Caterpillar's Mushrooms: standard of care
+THE CATERPILLAR'S MUSHROOMS. The Caterpillar is the leading expert on Wonderland mushrooms and knows things no ordinary person knows. He sells Alice a slice from a mushroom he knows can cause dizziness, without telling her. She grows dizzy, falls and is hurt.
+
+What standard of care applies in deciding whether the Caterpillar was negligent?
+A*) A reasonable person in the circumstances, with the knowledge he actually has.
+= Correct. The standard is objective, but a defendant with superior knowledge or skill must use it. A reasonable person who knew what the Caterpillar knew would have warned Alice.
+B) An all-knowing botanist who could foresee every possible effect.
+= Incorrect. The law doesn't demand perfection or omniscience. It asks what a reasonable person with the Caterpillar's knowledge would do.
+C) Strict liability, because mushrooms are inherently dangerous.
+= Incorrect. Selling mushrooms isn't an abnormally dangerous activity. The question asks about the negligence standard.
+D) An ordinary person's knowledge, ignoring what the Caterpillar personally knows.
+= Incorrect. A defendant can't hide behind the average person's ignorance when he actually knows more.
+===
+topic: Part II · Pepper and Pans: breach
+PEPPER AND PANS. Every day, the Cook throws pots and pans around the Duchess's kitchen while she cooks, and they often fly near the open window. One afternoon a frying pan sails out the window and hits the Gryphon, who is walking past.
+
+In deciding whether the Cook BREACHED her duty of care, what is MOST relevant?
+A) Whether the Cook was substantially certain that a pan would hit someone passing by.
+= Incorrect. Substantial certainty is the test for intent. Breach asks only whether a reasonable person would have foreseen the risk.
+B*) Whether a reasonable cook would have foreseen pans flying out the open window.
+= Correct. Breach compares the defendant's conduct with what a reasonable person would do given the foreseeable risk. Daily pan-throwing near an open window makes that risk plain.
+C) Whether the Cook was acting within the scope of her job.
+= Incorrect. Scope of employment matters to whether the Duchess is vicariously liable, not to whether the Cook breached her own duty.
+D) Whether the frying pan was especially valuable.
+= Incorrect. The pan's value is irrelevant to breach.
+===
+topic: Part II · The Runaway Teapot: factual cause
+THE RUNAWAY TEAPOT. The March Hare carelessly knocks the teapot off the table. It rolls down the hill and knocks over the gardeners' bucket of red paint. The paint flows into the well that supplies the palace laundry and ruins fifty of the Queen's white tablecloths.
+
+Is the March Hare's carelessness an ACTUAL (factual) cause of the ruined tablecloths?
+A) No, because the March Hare never touched the tablecloths themselves.
+= Incorrect. Factual cause doesn't require direct contact. It asks whether the harm would have happened without his conduct.
+B) No, because the gardeners should have covered their paint bucket.
+= Incorrect. Others' carelessness may make them concurrent causes, but it doesn't stop the March Hare's conduct from being a but-for cause.
+C) Yes, because the March Hare acted recklessly.
+= Incorrect. The degree of fault doesn't decide causation. The but-for test does.
+D*) Yes, because but for the falling teapot the cloths wouldn't be ruined.
+= Correct. But-for causation is met: without the teapot falling, the chain of events never starts.
+===
+topic: Part II · The Runaway Teapot: proximate cause
+THE RUNAWAY TEAPOT. After the paint ruins the tablecloths, a laundry maid, furious at being blamed, deliberately sets the tablecloths on fire. The fire spreads and burns down the palace stables.
+
+Is the March Hare's carelessness a PROXIMATE cause of the burned stables?
+A) Yes, because his carelessness started the whole chain of events.
+= Incorrect. Starting the chain shows factual cause. Proximate cause also requires that the harm fall within the risks that made his conduct careless.
+B) Yes, because property damage was a foreseeable result of spilled tea.
+= Incorrect. Some property damage was foreseeable, but not a stable fire set on purpose by an angry maid.
+C*) No, because a deliberate fire set by the maid was not foreseeable.
+= Correct. An extraordinary, independent intervening act, like an intentional arson, can be a superseding cause. A burned stable is outside the risks of knocking over a teapot.
+D) No, because the March Hare is not an actual cause of the fire.
+= Incorrect. He is a but-for cause: without the teapot, no paint and no fire. The problem is proximate cause, not factual cause.
+===
+topic: Part II · The Falling Chandelier: res ipsa loquitur
+THE FALLING CHANDELIER. At the Queen's banquet, a chandelier falls and lands on Alice's chair, injuring her. Only the palace staff ever touch the chandelier. Alice has no evidence of why it fell.
+
+Can Alice rely on RES IPSA LOQUITUR?
+A) No, because Alice cannot identify what the staff did wrong.
+= Incorrect. That's exactly the situation res ipsa is for: the plaintiff can't show the specific negligent act.
+B*) Yes, if chandeliers don't usually fall without negligence.
+= Correct. Res ipsa applies when the accident ordinarily doesn't happen without negligence, the thing was in the defendant's exclusive control, and the plaintiff didn't cause it. All three fit.
+C) No, because res ipsa loquitur applies only to medical malpractice.
+= Incorrect. Res ipsa began with a falling flour barrel in *Byrne v. Boadle*. It isn't limited to medical cases.
+D) Yes, because the palace is strictly liable for its fixtures.
+= Incorrect. Res ipsa is a way to infer negligence, not a rule of strict liability.
+===
+topic: Part II · The Lantern Law: negligence per se
+THE LANTERN LAW. A Wonderland ordinance says every "vehicle" on a public road after dark must carry a lantern, to protect pedestrians. The White Rabbit rides his tricycle at night without a lantern and knocks down a pedestrian.
+
+Can the pedestrian use NEGLIGENCE PER SE against the White Rabbit?
+A*) It depends on whether the judge reads "vehicle" to include a tricycle.
+= Correct. The pedestrian is in the class the ordinance protects, against the hazard it targets. The threshold question is whether the ordinance covers this conduct at all, and interpreting it is a question of law for the judge.
+B) It depends on whether the jury thinks the Rabbit was careful enough at night.
+= Incorrect. Under negligence per se, the statute supplies the standard of care. The jury doesn't reweigh carefulness if the statute applies.
+C) It depends on whether the Rabbit actually knew about the ordinance.
+= Incorrect. Ignorance of the ordinance isn't an excuse. Excuses are things like incapacity or emergency.
+D) No, because ordinances cannot set the standard of care.
+= Incorrect. A statute or ordinance can set the standard of care if it protects the plaintiff's class against this kind of harm.
+===
+topic: Part II · The Knave's Tarts: respondeat superior
+THE KNAVE'S TARTS. The Knave of Hearts is the Queen's pastry chef. Rushing to carry hot tarts into the banquet hall, he trips over his own shoelaces and drops a tray of scalding jam onto a guest.
+
+Can the guest hold the QUEEN liable for her burns?
+A) No, because the Knave, not the Queen, dropped the tray.
+= Incorrect. Under respondeat superior, the employer is liable for an employee's torts even though the employer did nothing wrong herself.
+B) No, because the Queen never intended for anyone to be burned.
+= Incorrect. Vicarious liability doesn't require any intent or fault by the employer.
+C) Yes, but only if the Queen had also failed to train the Knave properly.
+= Incorrect. Failure to train would be the Queen's own negligence, a separate theory. Respondeat superior needs only the Knave's tort within the scope of his job.
+D*) Yes, because the Knave was negligent while doing his job.
+= Correct. An employer is vicariously liable for an employee's negligence committed within the scope of employment. Carrying tarts to the banquet is plainly his job.
+===
+topic: Part II · The Card Gardeners: damages
+THE CARD GARDENERS. A runaway royal carriage, carelessly driven, crashes through the rose garden. The Two of Spades has medical bills, misses six weeks of paid work, and now panics whenever he hears wheels. He also pays a lawyer to bring his lawsuit.
+
+For which items can the Two of Spades recover COMPENSATORY damages?
+A) Medical bills and lost wages only.
+= Incorrect. Compensatory damages also cover non-economic harm such as pain, fear and emotional distress.
+B*) Medical bills, lost wages and his ongoing fear, but not his lawyer's fees.
+= Correct. Compensatory damages cover economic losses (bills, wages) and non-economic losses (distress). Under the American rule, each side pays its own attorney's fees.
+C) Medical bills, lost wages, his fear and his lawyer's fees.
+= Incorrect. Attorney's fees generally aren't recoverable as compensatory damages under the American rule.
+D) Only his medical bills, unless he can prove the driver meant to hit him with the carriage.
+= Incorrect. Lost wages and distress are recoverable in negligence. No intent is required.
+===
+topic: Part II · The Card Gardeners: punitive damages
+THE CARD GARDENERS. The Two of Spades also asks the jury to award punitive damages against the carriage driver.
+
+Under what circumstances might PUNITIVE damages be awarded?
+A) Whenever the plaintiff proves compensatory damages.
+= Incorrect. Punitive damages aren't automatic. They require especially blameworthy conduct.
+B) Only if the driver's conduct was intentional rather than merely careless.
+= Incorrect. Intent isn't required. Willful or wanton, reckless conduct can be enough.
+C*) If the driver acted with willful or reckless disregard for safety.
+= Correct. Punitive damages punish and deter willful, wanton or reckless conduct, not ordinary carelessness.
+D) If the plaintiff's losses exceed a set dollar minimum.
+= Incorrect. No dollar threshold triggers punitive damages. Some states cap them instead, like Indiana's 3× or $50,000 rule.
+===
+topic: Part II · Slippery Moss: contributory negligence
+SLIPPERY MOSS. The Caterpillar's mushroom patch is covered in slick moss. He has posted large signs: "SLIPPERY MOSS — USE THE STONE PATH." The Mock Turtle reads the signs but cuts across the moss anyway while juggling teacups. He slips and breaks his flipper.
+
+In a pure CONTRIBUTORY NEGLIGENCE jurisdiction (such as Maryland), what is the likely outcome if the Mock Turtle sues the Caterpillar?
+A) The Mock Turtle recovers in full, because the Caterpillar let the moss grow.
+= Incorrect. Even if the Caterpillar was careless, contributory negligence bars any plaintiff who was careless too.
+B) The Mock Turtle's damages are reduced by his share of fault.
+= Incorrect. That's comparative fault. Contributory negligence is all-or-nothing.
+C) The Mock Turtle recovers only if the Caterpillar was at least 50% at fault.
+= Incorrect. That's a modified comparative fault rule, not contributory negligence.
+D*) The Mock Turtle recovers nothing, because he was careless too.
+= Correct. Under contributory negligence, any negligence by the plaintiff that helped cause the harm is a complete bar, as Maryland reaffirmed in *Coleman*.
+===
+topic: Part II · Slippery Moss: comparative fault in Indiana
+SLIPPERY MOSS. Indiana's statute says a claimant is barred only if his fault "is greater than" the fault of all others whose fault contributed. An Indiana jury finds the Mock Turtle 50% at fault and the Caterpillar 50% at fault, with $8,000 in total damages.
+
+What does the Mock Turtle recover?
+A*) $4,000, because his fault isn't greater than the Caterpillar's.
+= Correct. Indiana bars recovery only when the plaintiff's fault is greater than everyone else's combined. At 50/50 it isn't, so he recovers the Caterpillar's 50% share: $4,000.
+B) Nothing, because he was at least 50% at fault for his own fall.
+= Incorrect. That's the "50% bar" version of modified comparative fault. Indiana bars only fault greater than the others'.
+C) $8,000, because the Caterpillar was negligent.
+= Incorrect. Comparative fault reduces the award by the plaintiff's share. He doesn't recover in full.
+D) Nothing, because he read the warning signs.
+= Incorrect. Under Indiana's comparative fault statute, reading the signs goes to his share of fault, not to an automatic bar.
+===
+topic: Part III · The Bandersnatch: strict liability for animals
+THE BANDERSNATCH. The King keeps a frumious Bandersnatch, a wild beast, in a locked iron cage behind the palace. He inspects the lock daily and takes every reasonable precaution. One night the Bandersnatch escapes anyway and mauls a passing baker.
+
+Is the King liable for the baker's injuries?
+A) No, because the King took every reasonable precaution.
+= Incorrect. Reasonable care is no defense to strict liability for wild animals.
+B) No, unless the baker proves the King was careless with the cage.
+= Incorrect. The baker doesn't need to prove negligence. Keeping a wild animal triggers strict liability.
+C*) Yes, because keepers of wild animals are strictly liable.
+= Correct. A keeper of a wild animal is liable for harm from its dangerous propensities regardless of the precautions taken.
+D) Yes, but only if the King knew this Bandersnatch had attacked someone before.
+= Incorrect. Prior knowledge of viciousness is the rule for domestic animals. A wild animal's danger is presumed.
+===
+topic: Part III · Gunpowder for the Cannons: abnormally dangerous activities
+GUNPOWDER FOR THE CANNONS. For the Queen's birthday salute, the palace stores barrels of gunpowder in a shed beside the busy croquet ground. Despite every reasonable safety measure, a barrel explodes and injures several players.
+
+Under what theory is the palace MOST likely liable?
+A) Negligence, because the palace should have known gunpowder is dangerous.
+= Incorrect. The facts say every reasonable safety measure was taken, so negligence will be hard to prove.
+B) An intentional tort, because the palace meant to store the gunpowder.
+= Incorrect. Intending to store gunpowder isn't intending a harmful contact.
+C) No liability, because the palace took all reasonable precautions.
+= Incorrect. Reasonable precautions don't defeat strict liability for an abnormally dangerous activity.
+D*) Strict liability, if this storage is an abnormally dangerous activity.
+= Correct. Under the Restatement § 520 factors (high risk, serious harm, risk care can't eliminate, uncommon, inappropriate location), this storage may be abnormally dangerous, so care is no defense.
+===
+topic: Part III · The Hatter's Hats: design defect
+THE HATTER'S HATS. The Hatter sells a "Self-Adjusting Top Hat" that tightens itself in the rain. Every hat of that model squeezes so hard in a downpour that several wearers have fainted.
+
+Which theory of PRODUCT LIABILITY best fits these injuries?
+A*) Design defect, because every hat of the model shares the danger.
+= Correct. When the whole line carries the same danger because of how it was designed, the claim is a design defect, judged by risk-utility or consumer expectations.
+B) Manufacturing defect, because the hats didn't work as the Hatter intended.
+= Incorrect. A manufacturing defect is one unit that departs from the design. Here every hat is built to the design.
+C) Failure to warn, because the hats came with no instructions.
+= Incorrect. A warning might help, but the danger is built into the design itself, so design defect fits best.
+D) Abnormally dangerous activity, because hat-making is risky.
+= Incorrect. Abnormally dangerous activities are things like blasting, not selling hats.
+===
+topic: Part III · The Hatter's Hats: manufacturing defect
+THE HATTER'S HATS. One ordinary top hat leaves the workshop with a sewing needle accidentally left inside the lining. The buyer's scalp is badly cut.
+
+Which theory of PRODUCT LIABILITY best fits this injury?
+A) Design defect, because hats with needles are dangerous.
+= Incorrect. The design doesn't call for a needle. Only this one hat departs from it.
+B) Failure to warn, because the buyer wasn't told about the needle.
+= Incorrect. Nobody knew the needle was there, and the real problem is that this hat wasn't made as designed.
+C*) Manufacturing defect, because this one hat departed from the design.
+= Correct. A manufacturing defect exists when a particular unit departs from the intended design. The forgotten needle is a classic example.
+D) No liability, because the Hatter didn't put the needle there on purpose.
+= Incorrect. Strict products liability doesn't depend on intent or fault. A commercial seller is liable for a defective product that causes injury.
+===
+topic: Part III · The Sea Excursion: express assumption of risk
+THE SEA EXCURSION. Before the Gryphon's guided swim, Alice signs a clear waiver: "I understand that sea swimming involves risks including waves, currents and collisions. I assume all risks and release the Gryphon from liability for injuries." During the swim, a large wave knocks Alice into a rock and breaks her wrist.
+
+Is the waiver likely to bar Alice's NEGLIGENCE claim?
+A) No, because waivers can never release a business from liability for negligence.
+= Incorrect. A clear, fair waiver of ordinary negligence for a recreational activity is generally enforceable.
+B*) Yes, because Alice expressly assumed the risks of sea swimming.
+= Correct. Express assumption of risk by a clear waiver bars claims for ordinary negligence within its scope, unless public policy forbids it (the *Tunkl* factors). A recreational swim usually raises no such concern.
+C) Yes, because a guide owes no duty to paying customers.
+= Incorrect. The guide does owe a duty. The waiver releases the claim; it doesn't erase the duty.
+D) No, because Alice didn't foresee the specific broken wrist.
+= Incorrect. The waiver named waves and collisions. She needn't have foreseen the exact injury.
+===
+topic: Part III · The Sea Excursion: limits on waivers
+THE SEA EXCURSION. Suppose instead the Gryphon sees a violent storm rolling in. He knows the lesson should stop, but he orders the beginners into the surf anyway "to toughen them up." Alice is hurt.
+
+Does the waiver bar this claim?
+A) Yes, because Alice expressly assumed all of the risks of the open sea.
+= Incorrect. A waiver doesn't reach the Gryphon's deliberate, reckless choice to expose swimmers to a known danger.
+B*) No, because recklessness and gross negligence can't be waived.
+= Correct. Public policy bars enforcing a waiver against reckless or grossly negligent conduct, as in *Boyce v. West*.
+C) Yes, because storms are a known risk of swimming.
+= Incorrect. Storms may be a known risk, but deliberately sending beginners into one is reckless, and recklessness can't be waived.
+D) No, because of respondeat superior.
+= Incorrect. Respondeat superior is about an employer's liability for an employee. It doesn't decide whether a waiver is enforceable.
+===
+topic: Part IV · The Trial of the Knave: motion to dismiss
+THE TRIAL OF THE KNAVE. Alice sues the Queen for the croquet-ground attack. Soon after the complaint is filed, the Queen's lawyer argues that even if everything Alice alleges is true, the law gives her no remedy.
+
+What motion is the Queen's lawyer most likely filing?
+A) A motion for summary judgment before any discovery begins.
+= Incorrect. Summary judgment usually comes after discovery and rests on the evidence, not just the allegations.
+B) A motion for a new trial.
+= Incorrect. A new trial motion comes after a verdict.
+C*) A motion to dismiss for failure to state a claim.
+= Correct. A Rule 12(b)(6) motion (a demurrer) says "So what?": even if the facts alleged are true, they don't state a claim.
+D) A motion for judgment as a matter of law.
+= Incorrect. JMOL is made at trial, after a party has been fully heard.
+===
+topic: Part IV · The Trial of the Knave: motion to dismiss
+THE TRIAL OF THE KNAVE. The judge must now rule on the Queen's motion to dismiss Alice's complaint.
+
+How must the judge treat the facts Alice alleged?
+A) The judge must ask whether Alice can prove each of them by a preponderance.
+= Incorrect. Proof comes later. At the pleading stage, the judge doesn't weigh evidence.
+B*) The judge must accept them as true and ask whether they state a claim.
+= Correct. On a motion to dismiss, the plaintiff's allegations are taken as true. The only question is whether those facts, if proved, would entitle her to relief.
+C) The judge must weigh them against the Queen's version of events.
+= Incorrect. Weighing competing versions is the factfinder's job at trial, not the judge's on a motion to dismiss.
+D) The judge must send them to the jury.
+= Incorrect. The motion tests the legal sufficiency of the complaint. No jury is involved.
+===
+topic: Part IV · The Trial of the Knave: judge and jury
+THE TRIAL OF THE KNAVE. The case survives. The Queen argues that a monarch owes no duty of care at all to people at her croquet ground.
+
+Who decides whether the Queen owed Alice a DUTY?
+A*) The judge, because duty is a question of law.
+= Correct. Duty is decided by the court as a matter of law. Breach and causation usually go to the jury.
+B) The jury, because duty depends on the facts of the case.
+= Incorrect. Facts can inform duty, but whether a duty exists is a legal question for the judge.
+C) The King, because he presides over the court.
+= Incorrect. Roles in the story don't change the legal rule: the court decides duty as a matter of law.
+D) Nobody; duty is presumed whenever someone is injured.
+= Incorrect. Duty is an element the plaintiff must establish. It isn't presumed from injury.
+===
+topic: Part IV · The Trial of the Knave: jury instructions
+THE TRIAL OF THE KNAVE. The judge instructs the jury: "In deciding whether the Queen was negligent, compare her conduct to that of the most careful person in all of Wonderland." The jury finds for Alice.
+
+What is the procedural consequence of this instruction?
+A) The instruction is correct, because royalty must meet a higher standard.
+= Incorrect. Status doesn't raise the standard. The test is the reasonable person under the circumstances.
+B) The instruction is harmless, because juries ignore instructions anyway.
+= Incorrect. Juries are presumed to follow instructions. An instruction that misstates the core standard is not harmless.
+C) The instruction is correct, because negligence asks what could have prevented the harm.
+= Incorrect. Negligence asks what a reasonable person would have done, not what the most careful person possible would have done.
+D*) The instruction is reversible error, because it misstates the standard of care.
+= Correct. The standard is the ordinary reasonable person, not the most careful one. An instruction that misstates the governing standard is reversible error.
+===
+topic: Part IV · The Trial of the Knave: judgment as a matter of law
+THE TRIAL OF THE KNAVE. At trial, Alice rests her case. The Queen's lawyer argues that Alice offered no evidence at all that the soldiers' pikes caused her injuries, so no reasonable jury could find causation.
+
+What motion is the Queen's lawyer making?
+A) A motion to dismiss for failure to state a claim.
+= Incorrect. That motion tests the pleadings at the start of the case, not the evidence at trial.
+B) A motion for summary judgment.
+= Incorrect. Summary judgment comes before trial.
+C*) A motion for judgment as a matter of law.
+= Correct. JMOL asks the judge to decide because the evidence wouldn't let a reasonable jury find otherwise. After a verdict, the same argument is a renewed JMOL (JNOV).
+D) A petition for certiorari.
+= Incorrect. Certiorari asks the highest court to hear an appeal. It isn't a trial motion.
+===
+topic: Part IV · The Trial of the Knave: remand
+THE TRIAL OF THE KNAVE. On appeal, the appellate court holds that the trial judge applied the wrong legal rule and reverses. Some factual questions were never decided under the correct rule.
+
+What happens next?
+A) The appellate court holds a new trial itself.
+= Incorrect. Appellate courts don't hold trials. They review the record.
+B) The case ends, because a reversal on appeal is always final.
+= Incorrect. When facts remain to be decided, a reversal usually leads to further proceedings, not the end of the case.
+C) The parties must start over with a new complaint.
+= Incorrect. The case continues where it was. A new complaint isn't required.
+D*) It is remanded to the trial judge for further proceedings.
+= Correct. An appellate court that finds error and reverses may remand to the trial court to proceed under the correct rule.
