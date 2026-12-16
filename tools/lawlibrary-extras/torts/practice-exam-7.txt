@@ -249,21 +249,21 @@ C) Whether the Cook was acting within the scope of her job.
 D) Whether the frying pan was especially valuable.
 = Incorrect. The pan's value is irrelevant to breach.
 ===
-topic: Part II · The Runaway Teapot: factual cause
-THE RUNAWAY TEAPOT. The March Hare carelessly knocks the teapot off the table. It rolls down the hill and knocks over the gardeners' bucket of red paint. The paint flows into the well that supplies the palace laundry and ruins fifty of the Queen's white tablecloths.
+topic: Part II · The Royal Carriage: negligent infliction
+THE ROYAL CARRIAGE. In Indiana, the Knave of Hearts carelessly drives the royal carriage much too fast along the garden path and seriously injures the Duchess's young son. The Duchess, standing a few yards away, sees it happen. She is not touched, but she suffers severe emotional distress and is unable to sleep or eat for months.
 
-Is the March Hare's carelessness an ACTUAL (factual) cause of the ruined tablecloths?
-A) No, because the March Hare never touched the tablecloths themselves.
-= Incorrect. Factual cause doesn't require direct contact. It asks whether the harm would have happened without his conduct.
-B) No, because the gardeners should have covered their paint bucket.
-= Incorrect. Others' carelessness may make them concurrent causes, but it doesn't stop the March Hare's conduct from being a but-for cause.
-C) Yes, because the March Hare acted recklessly.
-= Incorrect. The degree of fault doesn't decide causation. The but-for test does.
-D*) Yes, because but for the falling teapot the cloths wouldn't be ruined.
-= Correct. But-for causation is met: without the teapot falling, the chain of events never starts.
+Can the Duchess recover from the Knave for NEGLIGENT INFLICTION of emotional distress?
+A) No, because Indiana does not recognize negligent infliction of emotional distress.
+= Incorrect. Indiana does recognize it, through the direct impact rule and the bystander rule.
+B) No, because the carriage never physically touched her.
+= Incorrect. Direct impact is one route, but not the only one. A bystander can also recover.
+C) Yes, but only if she proves the Knave meant to cause her distress.
+= Incorrect. Intent or recklessness is required for IIED. Negligent infliction needs only negligence.
+D*) Yes, because she witnessed her child's serious injury caused by his negligence.
+= Correct. Under Indiana's bystander rule, a plaintiff who actually witnesses, or comes on the scene soon after, the death or severe injury of a close relative (such as a child) caused by the defendant's negligence may recover.
 ===
 topic: Part II · The Runaway Teapot: proximate cause
-THE RUNAWAY TEAPOT. After the paint ruins the tablecloths, a laundry maid, furious at being blamed, deliberately sets the tablecloths on fire. The fire spreads and burns down the palace stables.
+THE RUNAWAY TEAPOT. The March Hare carelessly knocks the teapot off the table. It rolls down the hill, tips the gardeners' red paint into the palace well, and ruins fifty of the Queen's white tablecloths. A laundry maid, furious at being blamed, deliberately sets the tablecloths on fire. The fire spreads and burns down the palace stables.
 
 Is the March Hare's carelessness a PROXIMATE cause of the burned stables?
 A) Yes, because his carelessness started the whole chain of events.
