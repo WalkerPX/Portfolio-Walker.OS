@@ -431,18 +431,18 @@ C) Pixie Dust is too magical to be a product.
 D*) Unforeseeable misuse of the product.
 = Correct. A seller isn't liable for injuries caused by a use that is unforeseeable and contrary to clear instructions. Dusting a cow to avoid building fences is such a misuse.
 ===
-topic: Part III · The Rope Swing: implied assumption of risk
-THE ROPE SWING. At Mermaid Lagoon, the mermaids run a rope swing for a fee. Falling into the water is an obvious, built-in part of the fun. But a large stump sits just under the surface where swingers land. The mermaids know about it and could easily remove it. A swinger lands on the stump and is injured.
+topic: Part III · The Crocodile Pen: wild animal defenses
+THE CROCODILE PEN. In Indiana, Smee keeps a full-grown crocodile in a stout pen on the dock as an attraction. Signs on every side read "DANGER: DO NOT REACH IN," and Smee personally warns the Twins, both adults, to stay back. While Smee is away, the Twins climb over the rail and poke the crocodile with a stick to make it snap. It bites one of them.
 
-Does primary assumption of the risk bar the swinger's claim?
-A) Yes, because everyone knows that swinging into water is risky.
-= Incorrect. Swingers accept the obvious, built-in risks, but not a hidden one the operator could remove.
-B*) No, because a hidden, removable stump isn't an inherent risk.
-= Correct. Participants assume inherent, obvious risks (*Murphy v. Steeplechase*), not hidden dangers the operator could reasonably eliminate (*Sunday v. Stratton Corp.*).
-C) Yes, because the swinger paid a fee and chose to swing.
-= Incorrect. Paying and choosing to take part shows acceptance only of the activity's inherent risks.
-D) No, because assumption of the risk applies only to signed waivers.
-= Incorrect. Assumption of risk can be express (waivers) or implied from the activity.
+What is Smee's BEST defense to a strict liability claim?
+A) Smee used the utmost care to keep the crocodile confined.
+= Incorrect. Strict liability for a wild animal applies "although the possessor has exercised the utmost care" (Restatement (Second) § 507). Care is beside the point.
+B*) The Twin knowingly and unreasonably exposed himself to the risk.
+= Correct. Indiana follows the Restatement here (*Irvine v. Rare Feline Breeding Center*): a plaintiff who knowingly and unreasonably puts himself within reach of a wild animal, or assumes the risk by teasing it, has a defense to strict liability (§ 515).
+C) Indiana's Comparative Fault Act reduces the award by the Twin's share of fault.
+= Incorrect. *Irvine* held that the Comparative Fault Act governs only fault-based claims, so it doesn't apply to strict liability. The defense comes from the Restatement instead.
+D) A crocodile is a reptile, not a wild animal subject to strict liability.
+= Incorrect. A crocodile is a classic wild animal with dangerous propensities characteristic of its class.
 ===
 topic: Part IV · Darling v. Hook: amendment
 DARLING v. HOOK. Wendy sues Hook. Her complaint describes the attack on the Jolly Roger in detail but leaves out any allegation that she was harmed. Hook moves to dismiss.
